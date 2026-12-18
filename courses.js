@@ -3238,3 +3238,261 @@ This project demonstrates your ability to combine HTML and CSS.
       summary: "Fish nutrition explains how fish obtain and use nutrients for energy, growth, tissue repair and health. Understanding proteins, fats, carbohydrates, vitamins, minerals, digestion and feed management is essential for responsible aquaculture."
     },
 
+    {
+      id: "fish-processing",
+      title: "Fish Processing",
+      faculty: "Fisheries",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "An introduction to fish handling, processing, preservation, packaging, storage, hygiene, quality control and marketing.",
+
+      objectives: [
+        "Understand the meaning and importance of fish processing.",
+        "Identify common methods of fish preservation.",
+        "Understand basic fish handling and hygiene.",
+        "Explain the principles of fish smoking and drying.",
+        "Understand freezing and refrigeration.",
+        "Identify fish packaging and storage methods.",
+        "Understand fish quality control and food safety.",
+        "Explain the economic importance of fish processing."
+      ],
+
+      lessons: [
+        {
+          title: "1. Introduction to Fish Processing",
+          explanation: "Fish processing refers to activities carried out after fish are harvested to prepare them for consumption, storage, transportation or sale. Fresh fish can deteriorate quickly because of natural biological and chemical processes. Processing helps improve usability, reduce losses, increase shelf life and create products with different forms and market values. Common processing activities include cleaning, filleting, smoking, drying, freezing and packaging.",
+          keyTerms: [
+            "Fish processing: Preparing fish for consumption, storage or sale.",
+            "Harvesting: Collecting fish from a production system.",
+            "Shelf life: The period food remains suitable under specified storage conditions.",
+            "Value addition: Improving a product to increase its usefulness or market value."
+          ],
+          example: "Turning fresh catfish into properly smoked fish is an example of fish processing.",
+          activity: "List five fish products commonly sold in Nigerian markets.",
+          questions: [
+            {
+              question: "What is fish processing?",
+              answer: "Preparing fish for consumption, storage, transportation or sale."
+            },
+            {
+              question: "Mention two benefits of fish processing.",
+              answer: "It reduces losses and increases product shelf life."
+            }
+          ]
+        },
+
+        {
+          title: "2. Fish Handling and Hygiene",
+          explanation: "Fish handling involves the activities used to move, receive, sort and prepare fish after harvesting. Good hygiene is essential because contamination can occur through dirty equipment, unsafe water, poor handling surfaces and unclean hands. Food handlers should maintain personal cleanliness, use clean equipment and prevent contact between raw fish and contaminated materials. Proper handling protects consumers and helps maintain product quality.",
+          keyTerms: [
+            "Hygiene: Practices that maintain cleanliness and protect health.",
+            "Contamination: The introduction of unwanted harmful substances or organisms.",
+            "Food handler: A person involved in handling food.",
+            "Sanitation: Maintaining clean and hygienic conditions.",
+            "Cross-contamination: Transfer of contaminants from one surface or food to another."
+          ],
+          example: "Using clean food-grade containers helps reduce contamination during fish transportation.",
+          activity: "Prepare a checklist of ten hygiene practices for a small fish processing business.",
+          questions: [
+            {
+              question: "Why is hygiene important in fish processing?",
+              answer: "It helps prevent contamination and protect consumers."
+            },
+            {
+              question: "What is cross-contamination?",
+              answer: "The transfer of contaminants from one surface or food to another."
+            }
+          ]
+        },
+
+        {
+          title: "3. Fish Cleaning and Preparation",
+          explanation: "Fish preparation includes activities that make fish suitable for further processing or cooking. Depending on the product, preparation may involve sorting, washing with safe water, removing unwanted parts, portioning and filleting. These activities require clean equipment and suitable working surfaces. Different fish species and market requirements influence the type of preparation used.",
+          keyTerms: [
+            "Sorting: Separating fish according to selected characteristics.",
+            "Filleting: Removing suitable portions of flesh from a fish.",
+            "Portioning: Dividing a product into smaller serving or sale units.",
+            "Food-grade equipment: Equipment suitable for contact with food."
+          ],
+          example: "A fish seller may separate fish according to species and size before packaging.",
+          activity: "Draw a flowchart showing the general stages between receiving fresh fish and packaging a prepared fish product.",
+          questions: [
+            {
+              question: "What is filleting?",
+              answer: "Removing suitable portions of flesh from a fish."
+            },
+            {
+              question: "Why is sorting useful?",
+              answer: "It separates products according to species, size or quality."
+            }
+          ]
+        },
+
+        {
+          title: "4. Fish Smoking and Drying",
+          explanation: "Smoking and drying are traditional preservation methods used in many communities. Drying reduces moisture in fish, while smoking exposes fish to smoke and heat under controlled processing conditions. These methods can help slow spoilage when carried out hygienically and with appropriate food safety controls. Final product quality depends on the condition of the raw fish, processing environment, equipment, moisture control and storage.",
+          keyTerms: [
+            "Smoking: A processing method involving exposure to smoke.",
+            "Drying: Removing moisture from a product.",
+            "Moisture: Water present in a food product.",
+            "Preservation: Methods used to slow food deterioration.",
+            "Spoilage: Deterioration that makes food unsuitable."
+          ],
+          example: "Smoked fish is a common processed food product sold in many Nigerian markets.",
+          activity: "Compare smoking and drying by explaining their basic principles and benefits.",
+          questions: [
+            {
+              question: "What happens during drying?",
+              answer: "Moisture is removed from the product."
+            },
+            {
+              question: "Why are smoking and drying used?",
+              answer: "They help slow spoilage and extend product shelf life when properly carried out."
+            }
+          ]
+        },
+
+        {
+          title: "5. Refrigeration and Freezing",
+          explanation: "Refrigeration and freezing are temperature-based preservation methods. Refrigeration keeps fish chilled to slow the growth of many microorganisms and reduce deterioration. Freezing stores fish at much lower temperatures, allowing longer storage when the cold chain is maintained. These methods require suitable equipment, monitoring and hygienic handling. Temperature control is important throughout transportation and storage.",
+          keyTerms: [
+            "Refrigeration: Keeping food chilled.",
+            "Freezing: Preserving food at freezing temperatures.",
+            "Cold chain: Maintaining suitable low temperatures throughout handling and distribution.",
+            "Microorganism: A microscopic living organism.",
+            "Temperature monitoring: Checking and recording temperature conditions."
+          ],
+          example: "A fish distributor may use a refrigerated vehicle to transport chilled fish.",
+          activity: "Explain why maintaining the cold chain is important when transporting fish.",
+          questions: [
+            {
+              question: "What is refrigeration?",
+              answer: "Keeping food chilled to slow deterioration."
+            },
+            {
+              question: "What is the cold chain?",
+              answer: "Maintaining suitable low temperatures throughout storage and distribution."
+            }
+          ]
+        },
+
+        {
+          title: "6. Fish Packaging and Storage",
+          explanation: "Packaging protects processed fish from physical damage, contamination and unsuitable environmental conditions. Appropriate packaging depends on the product, storage method and intended market. Food packaging should be clean, suitable for food contact and properly labelled where required. Storage conditions should match the preservation method. Good storage management helps maintain product quality and reduce losses.",
+          keyTerms: [
+            "Packaging: Materials used to protect and contain a product.",
+            "Labelling: Providing product information on its package.",
+            "Storage: Keeping products under suitable conditions.",
+            "Food-grade material: Material suitable for contact with food.",
+            "Product quality: The characteristics that determine product suitability."
+          ],
+          example: "Properly labelled frozen fish packages can show product identity and storage instructions.",
+          activity: "Design a sample label for a packaged smoked fish product.",
+          questions: [
+            {
+              question: "What is the purpose of packaging?",
+              answer: "To protect and contain a product."
+            },
+            {
+              question: "Why is labelling important?",
+              answer: "It provides useful information about the product."
+            }
+          ]
+        },
+
+        {
+          title: "7. Fish Quality Control and Food Safety",
+          explanation: "Quality control involves checking whether fish products meet established quality and safety requirements. Important considerations include freshness, cleanliness, packaging condition, storage history and signs of deterioration. Food safety systems help identify and control possible hazards during processing. Businesses should follow applicable food safety regulations and seek guidance from relevant authorities. Unsafe products should not be sold or consumed.",
+          keyTerms: [
+            "Quality control: Checking whether products meet required standards.",
+            "Food safety: Practices that protect consumers from food-related hazards.",
+            "Hazard: Something that may cause harm.",
+            "Freshness: The condition of a product in relation to its quality and deterioration.",
+            "Inspection: Careful examination of a product or process."
+          ],
+          example: "A processor who checks storage records and packaging condition is carrying out quality control.",
+          activity: "List five checks that can help a business maintain fish product quality.",
+          questions: [
+            {
+              question: "What is quality control?",
+              answer: "Checking whether products meet required quality standards."
+            },
+            {
+              question: "What is food safety?",
+              answer: "Practices that protect consumers from food-related hazards."
+            }
+          ]
+        },
+
+        {
+          title: "8. Fish Processing Business and Marketing",
+          explanation: "Fish processing can create business opportunities for individuals and communities. Processed products may include smoked fish, dried fish, frozen fish and packaged fish portions. Business owners need to understand customer demand, production costs, packaging, transportation, pricing and marketing. Accurate financial records help determine profitability. Successful businesses must also maintain hygiene, quality and compliance with applicable regulations.",
+          keyTerms: [
+            "Marketing: Activities involved in promoting and selling products.",
+            "Customer: A person or organisation that purchases goods or services.",
+            "Production cost: Expenses involved in producing a product.",
+            "Profit: Revenue remaining after expenses are deducted.",
+            "Market research: Collecting information about customers and market conditions."
+          ],
+          example: "A small business that packages and sells hygienically processed smoked fish is participating in fish value addition.",
+          activity: "Prepare a simple business idea for selling processed fish in your community.",
+          questions: [
+            {
+              question: "What is market research?",
+              answer: "Collecting information about customers and market conditions."
+            },
+            {
+              question: "How is profit calculated?",
+              answer: "Total revenue minus total expenses."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define fish processing.",
+          answer: "Preparing fish for consumption, storage, transportation or sale."
+        },
+        {
+          question: "Mention three benefits of fish processing.",
+          answer: "Reduced losses, longer shelf life and value addition."
+        },
+        {
+          question: "What is cross-contamination?",
+          answer: "Transfer of contaminants from one surface or food to another."
+        },
+        {
+          question: "Define filleting.",
+          answer: "Removing suitable portions of flesh from a fish."
+        },
+        {
+          question: "What is drying?",
+          answer: "Removing moisture from a product."
+        },
+        {
+          question: "What is refrigeration?",
+          answer: "Keeping food chilled to slow deterioration."
+        },
+        {
+          question: "Explain the cold chain.",
+          answer: "Maintaining suitable low temperatures throughout storage and distribution."
+        },
+        {
+          question: "Why is packaging important?",
+          answer: "It protects products from damage and contamination."
+        },
+        {
+          question: "What is quality control?",
+          answer: "Checking whether products meet required standards."
+        },
+        {
+          question: "Mention two business opportunities in fish processing.",
+          answer: "Smoked fish production and packaged frozen fish sales."
+        }
+      ],
+
+      summary: "Fish processing helps transform harvested fish into products suitable for consumption, storage and sale. Good handling, hygiene, preservation, packaging, storage and quality control are essential for protecting consumers and creating profitable fisheries businesses."
+    }
+
