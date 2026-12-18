@@ -3,232 +3,349 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HG ACADEMY | Learn, Create & Earn</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HG ACADEMY | Learn Create Earn</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f7f6;color:#172b29}
-header{background:#102d29;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:23px;font-weight:bold;color:#e8c66a}
-nav button{background:transparent;color:white;border:0;padding:9px;cursor:pointer}
-.hero{background:#103b32;color:white;padding:65px 7%;text-align:center}
-.hero h1{font-size:38px;margin:10px}
-.hero p{color:#d8e7df}
-.btn{background:#d9b75d;color:#17332c;border:0;padding:12px 20px;border-radius:7px;font-weight:bold;cursor:pointer}
-section{padding:35px 6%}
-h2{color:#174c3c}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
-.card,.panel{background:white;border-radius:12px;padding:20px;box-shadow:0 3px 14px #0000000c}
-.card h3{color:#174c3c}
-.card p{color:#64736d;line-height:1.5}
-.panel{max-width:450px;margin:25px auto}
-input{width:100%;padding:13px;margin:8px 0;border:1px solid #ccd7d2;border-radius:7px}
-button{cursor:pointer}
+body{margin:0;background:#f3f6f4;color:#18352e;font-family:Arial,sans-serif}
+header{background:#103b32;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{color:#e9c66c;font-size:22px;font-weight:bold}
+nav{display:flex;gap:7px;flex-wrap:wrap}
+button{cursor:pointer;border:0;border-radius:7px;padding:11px 15px}
+nav button{background:#225448;color:white}
+.primary{background:#d9b65b;color:#15372e;font-weight:bold}
+.hero{background:linear-gradient(120deg,#103b32,#17634c);color:white;text-align:center;padding:65px 15px}
+.hero h1{font-size:38px;margin:8px}
+.hero p{line-height:1.7}
+section{padding:28px 5%}
+h2{color:#174d3d}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:white;padding:19px;border-radius:12px;box-shadow:0 3px 15px #0000000b}
+.card h3{color:#185744}
+.card p{line-height:1.5;color:#64736d}
+.tag{font-size:12px;background:#e4f1e9;padding:6px 9px;border-radius:20px;display:inline-block;margin:3px}
+.paid{background:#fff0d5}
+.panel{background:white;max-width:450px;margin:30px auto;padding:25px;border-radius:12px}
+input,select{width:100%;padding:13px;margin:8px 0;border:1px solid #ccd7d2;border-radius:7px}
 .hidden{display:none!important}
-#message{padding:10px;color:#a33}
-footer{background:#102d29;color:white;text-align:center;padding:25px}
+#message{color:#a33;overflow-wrap:anywhere}
+footer{background:#103b32;color:white;text-align:center;padding:25px}
+.small{font-size:13px;color:#65766e}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">HG ACADEMY</div>
-  <nav>
-    <button onclick="showHome()">Home</button>
-    <button onclick="showAuth()">Student Login</button>
-  </nav>
+<div class="logo">HG ACADEMY</div>
+<nav>
+<button onclick="showHome()">Home</button>
+<button onclick="showCourses()">Courses</button>
+<button onclick="showAuth()">Login</button>
+<button onclick="showMyCourses()">My Courses</button>
+</nav>
 </header>
 
 <div id="home">
-  <div class="hero">
-    <h1>Learn. Create. Earn.</h1>
-    <p>Digital Education, Professional Skills and Innovation.</p>
-    <p>Build your knowledge. Create solutions. Develop your future.</p>
-    <button class="btn" onclick="showAuth()">Join HG Academy</button>
-  </div>
+<div class="hero">
+<h1>Learn. Create. Earn.</h1>
+<p>Digital Education, Professional Skills and Innovation.</p>
+<p>Learn new skills. Create solutions. Build your future.</p>
+<button class="primary" onclick="showCourses()">Explore Courses</button>
+</div>
+<section>
+<h2>Welcome to HG ACADEMY</h2>
+<p>Discover professional learning opportunities across seven faculties.</p>
+<div class="grid" id="homeFaculties"></div>
+</section>
+<section>
+<div class="card">
+<h2>Innovation & Entrepreneurship Hub</h2>
+<p>Turn your knowledge into practical projects, products and business opportunities.</p>
+<button class="primary" onclick="showCourses()">Start Learning</button>
+</div>
+</section>
+</div>
 
-  <section>
-    <h2>Our Faculties</h2>
-    <div class="grid" id="faculties"></div>
-  </section>
-
-  <section>
-    <div class="card">
-      <h2>Innovation & Entrepreneurship Hub</h2>
-      <p>Learn practical skills, develop projects, create products and build businesses.</p>
-    </div>
-  </section>
+<div id="coursesPage" class="hidden">
+<section>
+<h2>Course Catalogue</h2>
+<p>Explore our seven academic faculties.</p>
+<select id="facultyFilter" onchange="renderCourses()">
+<option value="all">All Faculties</option>
+<option>Computer Engineering</option>
+<option>Fisheries</option>
+<option>Agriculture</option>
+<option>Nursing</option>
+<option>Medicine</option>
+<option>Pharmacy</option>
+<option>Economics</option>
+</select>
+<select id="priceFilter" onchange="renderCourses()">
+<option value="all">All Courses</option>
+<option value="free">Free Courses</option>
+<option value="paid">Paid Courses</option>
+</select>
+<div class="grid" id="courseList"></div>
+</section>
 </div>
 
 <div id="auth" class="hidden">
-  <div class="panel">
-    <h2>Student Registration</h2>
-    <form id="signupForm">
-      <input id="name" placeholder="Full Name" required>
-      <input id="signupEmail" type="email" placeholder="Email Address" required>
-      <input id="signupPassword" type="password" placeholder="Password (minimum 6 characters)" minlength="6" required>
-      <button class="btn" type="submit">Create Account</button>
-    </form>
-
-    <hr>
-    <h2>Student Login</h2>
-    <form id="loginForm">
-      <input id="loginEmail" type="email" placeholder="Email Address" required>
-      <input id="loginPassword" type="password" placeholder="Password" required>
-      <button class="btn" type="submit">Login</button>
-    </form>
-    <p id="message"></p>
-    <button onclick="showHome()">Back to Home</button>
-  </div>
+<div class="panel">
+<h2>Student Registration</h2>
+<form id="signupForm">
+<input id="name" placeholder="Full Name" required>
+<input id="signupEmail" type="email" placeholder="Email Address" required>
+<input id="signupPassword" type="password" minlength="6" placeholder="Password (minimum 6 characters)" required>
+<button class="primary">Create Account</button>
+</form>
+<hr>
+<h2>Student Login</h2>
+<form id="loginForm">
+<input id="loginEmail" type="email" placeholder="Email Address" required>
+<input id="loginPassword" type="password" placeholder="Password" required>
+<button class="primary">Login</button>
+</form>
+<p id="message"></p>
+</div>
 </div>
 
 <div id="dashboard" class="hidden">
-  <section>
-    <h2>Student Dashboard</h2>
-    <div class="card">
-      <h3 id="welcome">Welcome Student</h3>
-      <p>Welcome to HG ACADEMY. Your learning journey starts here.</p>
-      <p id="studentEmail"></p>
-      <button class="btn" onclick="logout()">Logout</button>
-    </div>
-    <h2>Available Faculties</h2>
-    <div class="grid" id="studentFaculties"></div>
-  </section>
+<section>
+<h2>Student Dashboard</h2>
+<div class="card">
+<h3 id="welcome">Welcome Student</h3>
+<p id="studentEmail"></p>
+<button class="primary" onclick="showCourses()">Browse Courses</button>
+<button onclick="logout()">Logout</button>
+</div>
+<h2>My Enrolled Courses</h2>
+<div class="grid" id="myCourses"></div>
+</section>
+</div>
+
+<div id="courseDetails" class="hidden">
+<section>
+<button onclick="showCourses()">← Back to Courses</button>
+<div class="card" id="courseInfo"></div>
+</section>
 </div>
 
 <footer>
-  <h3>HG ACADEMY</h3>
-  <p>Learn Today. Build Tomorrow.</p>
-  <p>© 2026 HG ACADEMY</p>
+<h3>HG ACADEMY</h3>
+<p>Learn Today. Build Tomorrow.</p>
+<p>Learn • Create • Earn</p>
+© 2026 HG ACADEMY
 </footer>
 
 <script type="module">
-import {initializeApp} from
-"https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
 
 import {
- getAuth,
- createUserWithEmailAndPassword,
- signInWithEmailAndPassword,
- onAuthStateChanged,
- signOut,
- updateProfile
+getAuth,createUserWithEmailAndPassword,
+signInWithEmailAndPassword,onAuthStateChanged,
+signOut,updateProfile
 } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
 
 import {
- getFirestore,
- doc,
- setDoc,
- getDoc,
- serverTimestamp
+getFirestore,doc,setDoc,getDoc,
+collection,query,where,getDocs,serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
 
-const firebaseConfig = {
- apiKey: "AIzaSyBm0ROr9cdTdlfpIeB459fZVVGNbwkGBd4",
- authDomain: "hg-academy-49add.firebaseapp.com",
- projectId: "hg-academy-49add",
- storageBucket: "hg-academy-49add.firebasestorage.app",
- messagingSenderId: "831617686785",
- appId: "1:831617686785:web:c252d11b14f59dd9a44f00",
- measurementId: "G-GY6V6PHGNM"
+const firebaseConfig={
+apiKey:"AIzaSyBm0ROr9cdTdlfpIeB459fZVVGNbwkGBd4",
+authDomain:"hg-academy-49add.firebaseapp.com",
+projectId:"hg-academy-49add",
+storageBucket:"hg-academy-49add.firebasestorage.app",
+messagingSenderId:"831617686785",
+appId:"1:831617686785:web:c252d11b14f59dd9a44f00",
+measurementId:"G-GY6V6PHGNM"
 };
 
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const db = getFirestore(app);
+const app=initializeApp(firebaseConfig);
+const auth=getAuth(app);
+const db=getFirestore(app);
 
-const faculties = [
- "Computer Engineering",
- "Fisheries",
- "Agriculture",
- "Nursing",
- "Medicine",
- "Pharmacy",
- "Economics"
+const courses=[
+["Computer Engineering","Computer Fundamentals","4 weeks","free"],
+["Computer Engineering","Computer Hardware","6 weeks","paid"],
+["Computer Engineering","HTML and CSS","6 weeks","free"],
+["Computer Engineering","JavaScript Programming","8 weeks","paid"],
+["Computer Engineering","Networking Fundamentals","6 weeks","paid"],
+["Computer Engineering","Software Engineering","8 weeks","paid"],
+
+["Fisheries","Introduction to Fisheries","4 weeks","free"],
+["Fisheries","Fish Farming","8 weeks","paid"],
+["Fisheries","Aquaculture","8 weeks","paid"],
+["Fisheries","Fish Processing","5 weeks","paid"],
+["Fisheries","Fisheries Management","6 weeks","free"],
+
+["Agriculture","Introduction to Agriculture","4 weeks","free"],
+["Agriculture","Crop Production","8 weeks","paid"],
+["Agriculture","Animal Husbandry","8 weeks","paid"],
+["Agriculture","Soil Science","6 weeks","paid"],
+["Agriculture","Irrigation Management","5 weeks","paid"],
+["Agriculture","Agribusiness","6 weeks","free"],
+
+["Nursing","Introduction to Nursing","4 weeks","free"],
+["Nursing","Human Anatomy Fundamentals","6 weeks","free"],
+["Nursing","Human Physiology","6 weeks","paid"],
+["Nursing","Patient Care Principles","6 weeks","paid"],
+["Nursing","Community Health Education","5 weeks","free"],
+
+["Medicine","Introduction to Medical Sciences","4 weeks","free"],
+["Medicine","Human Anatomy","8 weeks","paid"],
+["Medicine","Human Physiology","8 weeks","paid"],
+["Medicine","Public Health","6 weeks","free"],
+["Medicine","Medical Research Fundamentals","5 weeks","paid"],
+
+["Pharmacy","Introduction to Pharmacy","4 weeks","free"],
+["Pharmacy","Pharmaceutical Sciences","8 weeks","paid"],
+["Pharmacy","Pharmacology Fundamentals","8 weeks","paid"],
+["Pharmacy","Drug Safety Education","5 weeks","free"],
+["Pharmacy","Pharmacy Management","6 weeks","paid"],
+
+["Economics","Introduction to Economics","4 weeks","free"],
+["Economics","Microeconomics","6 weeks","paid"],
+["Economics","Macroeconomics","6 weeks","paid"],
+["Economics","Business Economics","5 weeks","free"],
+["Economics","Development Economics","6 weeks","paid"]
 ];
 
-function renderFaculties(id){
- document.getElementById(id).innerHTML = faculties.map((f,i)=>`
- <div class="card">
- <h3>${i+1}. ${f}</h3>
- <p>Explore learning materials, professional knowledge and practical projects.</p>
- </div>`).join("");
+let currentCourse=null;
+let currentUser=null;
+
+function page(id){
+["home","coursesPage","auth","dashboard","courseDetails"].forEach(x=>{
+document.getElementById(x).classList.toggle("hidden",x!==id);
+});
 }
-renderFaculties("faculties");
-renderFaculties("studentFaculties");
 
-window.showHome=()=>{
- document.getElementById("home").classList.remove("hidden");
- document.getElementById("auth").classList.add("hidden");
- document.getElementById("dashboard").classList.add("hidden");
+window.showHome=()=>page("home");
+window.showAuth=()=>page("auth");
+window.showCourses=()=>{renderCourses();page("coursesPage")};
+window.showMyCourses=()=>{
+if(!currentUser){showAuth();return;}
+loadMyCourses();
+page("dashboard");
 };
 
-window.showAuth=()=>{
- document.getElementById("home").classList.add("hidden");
- document.getElementById("auth").classList.remove("hidden");
- document.getElementById("dashboard").classList.add("hidden");
+function cardHTML(name,description){
+return `<div class="card"><h3>${name}</h3><p>${description}</p></div>`;
+}
+
+document.getElementById("homeFaculties").innerHTML=[
+"Computer Engineering","Fisheries","Agriculture","Nursing",
+"Medicine","Pharmacy","Economics"
+].map(x=>cardHTML(x,"Explore professional learning and practical knowledge.")).join("");
+
+window.renderCourses=()=>{
+const faculty=document.getElementById("facultyFilter").value;
+const price=document.getElementById("priceFilter").value;
+const filtered=courses.map((c,i)=>({...{faculty:c[0],name:c[1],duration:c[2],price:c[3],id:"course-"+i}}))
+.filter(c=>(faculty==="all"||c.faculty===faculty)&&(price==="all"||c.price===price));
+
+document.getElementById("courseList").innerHTML=filtered.map(c=>`
+<div class="card">
+<span class="tag">${c.faculty}</span>
+<span class="tag ${c.price==="paid"?"paid":""}">${c.price==="free"?"FREE":"PAID"}</span>
+<h3>${c.name}</h3>
+<p>Duration: ${c.duration}</p>
+<button class="primary" onclick="openCourse('${c.id}')">View Course</button>
+</div>`).join("");
 };
 
-function message(text){
- document.getElementById("message").textContent=text;
+window.openCourse=id=>{
+const i=Number(id.split("-")[1]);
+currentCourse={id,faculty:courses[i][0],name:courses[i][1],duration:courses[i][2],price:courses[i][3]};
+document.getElementById("courseInfo").innerHTML=`
+<span class="tag">${currentCourse.faculty}</span>
+<h2>${currentCourse.name}</h2>
+<p>Duration: ${currentCourse.duration}</p>
+<p>Access: ${currentCourse.price==="free"?"Free":"Paid"}</p>
+<p>This course is part of the HG ACADEMY learning catalogue.</p>
+<p class="small">Course lessons and assessments will be added through the academic management system.</p>
+<button class="primary" id="enrollButton">Enroll Now</button>`;
+document.getElementById("enrollButton").onclick=enroll;
+page("courseDetails");
+};
+
+async function enroll(){
+if(!currentUser){showAuth();return;}
+if(currentCourse.price==="paid"){
+alert("This is a paid course. Payment and enrollment will be enabled after the payment system is configured.");
+return;
+}
+try{
+const enrollmentId=currentUser.uid+"_"+currentCourse.id;
+await setDoc(doc(db,"enrollments",enrollmentId),{
+studentId:currentUser.uid,
+courseId:currentCourse.id,
+courseName:currentCourse.name,
+createdAt:serverTimestamp()
+});
+alert("Enrollment successful!");
+showMyCourses();
+}catch(e){alert("Enrollment error: "+e.message);}
+}
+
+async function loadMyCourses(){
+const area=document.getElementById("myCourses");
+area.innerHTML="Loading...";
+try{
+const q=query(collection(db,"enrollments"),where("studentId","==",currentUser.uid));
+const result=await getDocs(q);
+if(result.empty){
+area.innerHTML="<p>You have not enrolled in any courses yet.</p>";
+return;
+}
+area.innerHTML=result.docs.map(d=>{
+const x=d.data();
+return cardHTML(x.courseName,"Successfully enrolled. Your learning journey starts here.");
+}).join("");
+}catch(e){area.innerHTML="Unable to load courses: "+e.message;}
 }
 
 document.getElementById("signupForm").addEventListener("submit",async e=>{
- e.preventDefault();
- const name=document.getElementById("name").value.trim();
- const email=document.getElementById("signupEmail").value.trim();
- const password=document.getElementById("signupPassword").value;
-
- try{
-  const result=await createUserWithEmailAndPassword(auth,email,password);
-  await updateProfile(result.user,{displayName:name});
-
-  await setDoc(doc(db,"users",result.user.uid),{
-   fullName:name,
-   email:email,
-   role:"student",
-   createdAt:serverTimestamp()
-  });
-
-  message("Account created successfully!");
- }catch(error){
-  message(error.message);
- }
+e.preventDefault();
+const name=document.getElementById("name").value.trim();
+const email=document.getElementById("signupEmail").value.trim();
+const password=document.getElementById("signupPassword").value;
+try{
+const r=await createUserWithEmailAndPassword(auth,email,password);
+await updateProfile(r.user,{displayName:name});
+await setDoc(doc(db,"users",r.user.uid),{
+fullName:name,email,role:"student",createdAt:serverTimestamp()
+});
+document.getElementById("message").textContent="Registration successful!";
+}catch(err){document.getElementById("message").textContent=err.message;}
 });
 
 document.getElementById("loginForm").addEventListener("submit",async e=>{
- e.preventDefault();
- try{
-  await signInWithEmailAndPassword(
-   auth,
-   document.getElementById("loginEmail").value.trim(),
-   document.getElementById("loginPassword").value
-  );
- }catch(error){
-  message(error.message);
- }
+e.preventDefault();
+try{
+await signInWithEmailAndPassword(auth,
+document.getElementById("loginEmail").value.trim(),
+document.getElementById("loginPassword").value);
+}catch(err){document.getElementById("message").textContent=err.message;}
 });
 
 onAuthStateChanged(auth,async user=>{
- if(user){
-  document.getElementById("home").classList.add("hidden");
-  document.getElementById("auth").classList.add("hidden");
-  document.getElementById("dashboard").classList.remove("hidden");
-
-  const profile=await getDoc(doc(db,"users",user.uid));
-  const name=profile.exists()?profile.data().fullName:user.displayName;
-
-  document.getElementById("welcome").textContent="Welcome, "+(name||"Student");
-  document.getElementById("studentEmail").textContent=user.email;
- }else{
-  showHome();
- }
+currentUser=user;
+if(user){
+try{
+const profile=await getDoc(doc(db,"users",user.uid));
+const name=profile.exists()?profile.data().fullName:user.displayName;
+document.getElementById("welcome").textContent="Welcome, "+(name||"Student");
+document.getElementById("studentEmail").textContent=user.email;
+await loadMyCourses();
+page("dashboard");
+}catch(e){document.getElementById("message").textContent=e.message;}
+}else{page("home");}
 });
 
-window.logout=async()=>{
- await signOut(auth);
- showHome();
-};
+window.logout=async()=>{await signOut(auth);page("home");};
+
+renderCourses();
 </script>
 </body>
-  </html>
+</html>
