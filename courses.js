@@ -1060,3 +1060,299 @@ This project demonstrates your ability to combine HTML and CSS.
       ],
       summary: "This course introduces HTML and CSS. Students learn document structure, text, links, images, lists, tables, forms, selectors, typography, the box model and responsive design. The final project allows students to build a basic educational website."
     },
+
+    {
+      id: "javascript-programming",
+      title: "JavaScript Programming",
+      faculty: "Computer Engineering",
+      level: "Beginner",
+      duration: "10 Lessons",
+
+      objectives: [
+        "Understand what JavaScript is and why it is used.",
+        "Add JavaScript to HTML pages.",
+        "Work with variables, constants and data types.",
+        "Perform calculations using operators.",
+        "Use conditions and loops to control programs.",
+        "Create reusable functions.",
+        "Understand arrays and objects.",
+        "Interact with HTML elements using the DOM.",
+        "Build a simple interactive web application."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to JavaScript",
+          explanation: "JavaScript is a programming language used to make websites interactive. HTML provides the structure of a webpage, CSS controls its appearance, while JavaScript controls behaviour. For example, JavaScript can respond when a visitor clicks a button, enters information into a form or opens a menu. It is also used in server-side development, mobile applications and other software projects.",
+          keyTerms: {
+            "JavaScript": "A programming language used to create interactive features.",
+            "Browser": "Software used to open and view websites.",
+            "Interactive": "Something that responds to a user's action.",
+            "Program": "A set of instructions given to a computer."
+          },
+          example: "alert('Welcome to HG ACADEMY!');",
+          activity: "Write down three ways JavaScript can make a website more useful. Then explain the difference between HTML, CSS and JavaScript.",
+          questions: [
+            {
+              question: "What is JavaScript?",
+              answer: "It is a programming language used to create interactive and dynamic applications."
+            },
+            {
+              question: "What does JavaScript do on a website?",
+              answer: "It controls interactive behaviour and responds to user actions."
+            }
+          ]
+        },
+        {
+          title: "Lesson 2: Adding JavaScript to HTML",
+          explanation: "JavaScript can be added to an HTML document using the script element. It can be written directly inside the HTML file or placed in a separate file with a .js extension. External JavaScript files help developers organise larger projects. The script element can use the src attribute to connect an external file. When using a separate file, placing the script near the end of the body helps ensure that the page elements are available before the script runs.",
+          keyTerms: {
+            "script": "An HTML element used to include JavaScript.",
+            "External file": "A separate file connected to another document.",
+            "src": "An attribute that specifies a file location.",
+            "Extension": "The ending of a filename, such as .js."
+          },
+          example: "<script src='app.js'></script>",
+          activity: "Create an HTML file and an app.js file. Connect app.js to the HTML file and write a console message inside it.",
+          questions: [
+            {
+              question: "Which HTML element connects JavaScript?",
+              answer: "The script element."
+            },
+            {
+              question: "What is the extension of a JavaScript file?",
+              answer: ".js"
+            }
+          ]
+        },
+        {
+          title: "Lesson 3: Variables and Constants",
+          explanation: "Variables are used to store information that a program may need later. JavaScript provides let and const for declaring variables. Use let when a value may need to change. Use const when a variable should not be reassigned. Variable names should be meaningful and should not contain spaces. Good names make programs easier to understand and maintain.",
+          keyTerms: {
+            "Variable": "A named place used to store a value.",
+            "let": "A keyword for declaring a variable that can be reassigned.",
+            "const": "A keyword for declaring a variable that cannot be reassigned.",
+            "Assignment": "Giving a value to a variable."
+          },
+          example: "let studentName = 'Hassan';\nlet score = 75;\nconst academy = 'HG ACADEMY';\nscore = 85;\nconsole.log(studentName, score, academy);",
+          activity: "Create variables for your name, age and favourite subject. Use const for a value that should not be reassigned.",
+          questions: [
+            {
+              question: "What is a variable?",
+              answer: "A named place for storing information in a program."
+            },
+            {
+              question: "What is the difference between let and const?",
+              answer: "A let variable can be reassigned, while a const variable cannot be reassigned."
+            }
+          ]
+        },
+        {
+          title: "Lesson 4: JavaScript Data Types",
+          explanation: "A data type describes the kind of value stored in a variable. Common JavaScript data types include strings, numbers, booleans, undefined, null, objects and arrays. A string represents text and is written inside quotation marks. Numbers represent numerical values. A boolean has only two possible values: true or false. Understanding data types helps developers select the correct operations for their information.",
+          keyTerms: {
+            "String": "Text written inside quotation marks.",
+            "Number": "A numerical value.",
+            "Boolean": "A value that is either true or false.",
+            "Undefined": "A variable that has been declared but has no assigned value.",
+            "Null": "An intentional representation of no value.",
+            "Array": "An ordered collection of values.",
+            "Object": "A collection of related information stored as properties."
+          },
+          example: "let name = 'Amina';\nlet age = 20;\nlet registered = true;\nlet result;\nlet emptyValue = null;\nconsole.log(typeof name);\nconsole.log(typeof age);\nconsole.log(typeof registered);",
+          activity: "Create five variables using different data types. Use console.log() to display their values and typeof to examine their types.",
+          questions: [
+            {
+              question: "What data type represents text?",
+              answer: "String."
+            },
+            {
+              question: "What are the two Boolean values?",
+              answer: "true and false."
+            }
+          ]
+        },
+        {
+          title: "Lesson 5: Operators and Calculations",
+          explanation: "Operators are symbols used to perform actions on values. Arithmetic operators perform calculations such as addition, subtraction, multiplication and division. Comparison operators compare two values and produce a Boolean result. Logical operators combine or reverse conditions. JavaScript also supports assignment operators for giving or updating variable values. These tools are useful for calculating prices, checking scores and building application features.",
+          keyTerms: {
+            "Arithmetic operator": "A symbol used for mathematical calculations.",
+            "Comparison operator": "An operator used to compare values.",
+            "Logical operator": "An operator used to combine conditions.",
+            "Addition": "Combining two numerical values.",
+            "Remainder": "The value left after division."
+          },
+          example: "let price = 500;\nlet quantity = 3;\nlet total = price * quantity;\nconsole.log(total);\nconsole.log(10 > 5);\nconsole.log(10 === 10);",
+          activity: "Create a simple shopping calculation using price, quantity and total. Display the result in the console.",
+          questions: [
+            {
+              question: "Which operator is used for multiplication?",
+              answer: "The asterisk (*) operator."
+            },
+            {
+              question: "What does === do?",
+              answer: "It checks whether two values are equal in value and type."
+            }
+          ]
+        },
+        {
+          title: "Lesson 6: Conditional Statements",
+          explanation: "Conditional statements allow a program to make decisions. The if statement runs a block of code when a condition is true. The else statement provides another action when the condition is false. The else if statement allows a program to test additional conditions. Conditions are useful in registration systems, examination applications and other software. For example, a program can check whether a student's score meets a defined pass mark.",
+          keyTerms: {
+            "Condition": "A statement that can be evaluated as true or false.",
+            "if": "A keyword used to test a condition.",
+            "else": "A block used when an earlier condition is false.",
+            "else if": "A way to test another condition."
+          },
+          example: "let score = 75;\n\nif (score >= 70) {\n  console.log('Excellent');\n} else if (score >= 50) {\n  console.log('Good');\n} else {\n  console.log('Keep practising');\n}",
+          activity: "Write a program that checks a student's score and displays a suitable message for different score ranges.",
+          questions: [
+            {
+              question: "What is the purpose of an if statement?",
+              answer: "It allows a program to execute code when a condition is true."
+            },
+            {
+              question: "When does else run?",
+              answer: "When the preceding condition is false."
+            }
+          ]
+        },
+        {
+          title: "Lesson 7: Loops and Repetition",
+          explanation: "Loops allow a program to repeat instructions without writing the same code many times. A for loop is commonly used when the number of repetitions is known. A while loop continues as long as its condition remains true. A loop must be designed carefully so that it can eventually stop. Loops are useful for displaying lists, processing records and repeating calculations.",
+          keyTerms: {
+            "Loop": "A programming structure that repeats instructions.",
+            "for": "A loop commonly used when the number of repetitions is known.",
+            "while": "A loop that continues while a condition is true.",
+            "Iteration": "One repetition of a loop."
+          },
+          example: "for (let i = 1; i <= 5; i++) {\n  console.log('Number: ' + i);\n}",
+          activity: "Write a for loop that displays numbers from 1 to 10. Then explain how the loop starts, checks its condition and updates its counter.",
+          questions: [
+            {
+              question: "What is a loop?",
+              answer: "A structure that repeats a block of instructions."
+            },
+            {
+              question: "Why must a loop have a stopping condition?",
+              answer: "To prevent it from repeating forever unintentionally."
+            }
+          ]
+        },
+        {
+          title: "Lesson 8: Functions",
+          explanation: "A function is a reusable block of code designed to perform a particular task. Functions help developers organise programs and avoid unnecessary repetition. A function can receive information through parameters and can return a result. A function is executed when it is called. Functions are used in almost every type of application, from simple calculators to large business systems.",
+          keyTerms: {
+            "Function": "A reusable block of code.",
+            "Parameter": "A named input accepted by a function.",
+            "Argument": "The actual value supplied when calling a function.",
+            "Return": "A statement that sends a result back from a function.",
+            "Call": "The act of running a function."
+          },
+          example: "function addNumbers(a, b) {\n  return a + b;\n}\n\nlet answer = addNumbers(10, 5);\nconsole.log(answer);",
+          activity: "Create a function that receives two numbers and returns their sum. Test it with different values.",
+          questions: [
+            {
+              question: "Why are functions useful?",
+              answer: "They make code reusable, organised and easier to maintain."
+            },
+            {
+              question: "What does return do?",
+              answer: "It sends a result back from a function."
+            }
+          ]
+        },
+        {
+          title: "Lesson 9: Arrays and Objects",
+          explanation: "Arrays and objects are used to organise related information. An array stores an ordered collection of values. Each item has an index, beginning from zero. An object stores information using named properties. For example, an array can store a list of student names, while an object can store one student's name, course and level. These structures are important when developing websites and applications that manage information.",
+          keyTerms: {
+            "Array": "An ordered collection of values.",
+            "Index": "The position of an item in an array.",
+            "Object": "A collection of named properties and values.",
+            "Property": "A named piece of information inside an object.",
+            "Length": "The number of items in an array or characters in a string."
+          },
+          example: "let students = ['Amina', 'Musa', 'Hassan'];\nconsole.log(students[0]);\n\nlet student = {\n  name: 'Amina',\n  course: 'Computer Engineering',\n  level: 'Beginner'\n};\nconsole.log(student.name);",
+          activity: "Create an array containing five course names. Then create an object containing a student's name, course and learning level.",
+          questions: [
+            {
+              question: "What index does the first array item have?",
+              answer: "Index zero."
+            },
+            {
+              question: "How does an object organise information?",
+              answer: "It stores information as named properties and values."
+            }
+          ]
+        },
+        {
+          title: "Lesson 10: DOM Manipulation and Final Project",
+          explanation: "The Document Object Model, known as the DOM, represents an HTML page as a structure that JavaScript can access and modify. Developers can use document.querySelector() to select an element and change its text using textContent. JavaScript can also respond to events such as button clicks using addEventListener(). These features make it possible to build interactive websites. For the final project, students will create a simple welcome page with a button that changes a message when clicked.",
+          keyTerms: {
+            "DOM": "A programming representation of an HTML document.",
+            "document": "An object that represents the webpage.",
+            "querySelector": "A method used to select an HTML element.",
+            "textContent": "A property used to read or change an element's text.",
+            "Event": "An action or occurrence, such as a button click.",
+            "addEventListener": "A method used to respond to events."
+          },
+          example: "<p id='message'>Welcome to HG ACADEMY</p>\n<button id='changeButton'>Click Me</button>\n\n<script>\nconst message = document.querySelector('#message');\nconst button = document.querySelector('#changeButton');\n\nbutton.addEventListener('click', function() {\n  message.textContent = 'Keep learning and growing!';\n});\n</script>",
+          activity: "Build a small webpage containing a heading, a paragraph and a button. Use JavaScript so that clicking the button changes the paragraph text. Test your project in a browser.",
+          questions: [
+            {
+              question: "What does DOM mean?",
+              answer: "Document Object Model."
+            },
+            {
+              question: "Which method can respond to a button click?",
+              answer: "addEventListener()."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "What is JavaScript mainly used for on websites?",
+          answer: "Creating interactive and dynamic behaviour."
+        },
+        {
+          question: "What is the extension of a JavaScript file?",
+          answer: ".js"
+        },
+        {
+          question: "Which keyword declares a variable that can be reassigned?",
+          answer: "let"
+        },
+        {
+          question: "Which data type represents true or false?",
+          answer: "Boolean."
+        },
+        {
+          question: "Which operator performs multiplication?",
+          answer: "*"
+        },
+        {
+          question: "Which statement is used to make decisions?",
+          answer: "if"
+        },
+        {
+          question: "What is the purpose of a loop?",
+          answer: "To repeat instructions."
+        },
+        {
+          question: "What is a function?",
+          answer: "A reusable block of code."
+        },
+        {
+          question: "What is the first index of an array?",
+          answer: "Zero."
+        },
+        {
+          question: "What does DOM stand for?",
+          answer: "Document Object Model."
+        }
+      ],
+
+      summary: "This course introduces JavaScript programming from the beginning. Students learn how JavaScript works with HTML, variables, constants, data types, operators, conditions, loops, functions, arrays, objects and DOM manipulation. The final project provides an opportunity to create a simple interactive webpage."
+    },
