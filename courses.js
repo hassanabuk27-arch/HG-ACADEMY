@@ -4235,3 +4235,5885 @@ This project demonstrates your ability to combine HTML and CSS.
       summary: "Soil science helps learners understand how soil forms, what it contains, how its physical and chemical properties influence plant growth, and how it can be conserved. Proper soil management is essential for productive and sustainable agriculture."
     },
 
+    {
+      id: "animal-production",
+      title: "Animal Production",
+      faculty: "Agriculture",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces students to the principles and practices of animal production. It explains livestock management, animal nutrition, breeding, housing, health management, and the economic importance of livestock farming.",
+
+      objectives: [
+        "Understand the meaning and importance of animal production.",
+        "Identify common livestock animals and their uses.",
+        "Understand basic animal nutrition.",
+        "Learn the principles of animal breeding.",
+        "Understand livestock housing and management.",
+        "Recognize the importance of animal welfare.",
+        "Understand basic livestock health and disease prevention.",
+        "Explain the economic importance of livestock farming."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Animal Production",
+          explanation: "Animal production is a branch of agriculture concerned with raising and managing domesticated animals for useful products such as meat, milk, eggs, hides, skins, and other materials. It also provides income and employment opportunities. Common livestock animals include cattle, goats, sheep, poultry, pigs, and rabbits.",
+          keyTerms: [
+            "Livestock: Domesticated animals raised by people.",
+            "Animal production: The management of animals for useful products.",
+            "Poultry: Domesticated birds such as chickens and turkeys.",
+            "Livestock farming: Keeping animals for food and income."
+          ],
+          example: "A farmer who raises chickens to produce eggs is involved in animal production.",
+          activity: "List five livestock animals commonly raised in your community.",
+          questions: [
+            {
+              question: "What is animal production?",
+              answer: "It is the raising and management of animals for useful products and services."
+            },
+            {
+              question: "Mention three livestock animals.",
+              answer: "Cattle, goats, and sheep."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Types of Livestock and Their Importance",
+          explanation: "Livestock can be classified into different groups. Cattle provide milk, meat, hides, and sometimes farm power. Goats and sheep provide meat, milk, and skins. Poultry birds provide eggs and meat. Rabbits provide meat and can be raised on relatively small farms. Livestock also contributes to household income, food security, employment, and agricultural development.",
+          keyTerms: [
+            "Cattle: Animals such as cows and bulls.",
+            "Small ruminants: Animals such as goats and sheep.",
+            "Poultry: Domesticated birds kept for production.",
+            "Food security: Reliable access to sufficient food."
+          ],
+          example: "A household may keep goats as a source of income and food.",
+          activity: "Create a table showing four livestock animals and the products obtained from each.",
+          questions: [
+            {
+              question: "What products do poultry birds provide?",
+              answer: "Eggs and meat."
+            },
+            {
+              question: "Mention two economic benefits of livestock farming.",
+              answer: "Income generation and employment."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Animal Nutrition and Feeding",
+          explanation: "Animal nutrition deals with the food substances animals need for growth, reproduction, health, and production. Important nutrients include carbohydrates, proteins, fats, vitamins, minerals, and water. Different animals have different feeding requirements. A balanced diet provides the nutrients needed by an animal in suitable proportions. Clean water should always be available.",
+          keyTerms: [
+            "Nutrition: The process of obtaining and using nutrients.",
+            "Protein: A nutrient important for growth and body development.",
+            "Carbohydrates: Important sources of energy.",
+            "Vitamins: Nutrients needed for normal body functions.",
+            "Balanced diet: Food containing required nutrients in suitable proportions."
+          ],
+          example: "Poultry feed is formulated to provide energy, protein, vitamins, and minerals.",
+          activity: "Identify five nutrients required by livestock animals.",
+          questions: [
+            {
+              question: "Why do animals need protein?",
+              answer: "Protein supports growth and body development."
+            },
+            {
+              question: "Why is clean water important?",
+              answer: "It supports digestion, body functions, and general health."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Animal Breeding and Reproduction",
+          explanation: "Animal breeding involves selecting animals with desirable inherited characteristics for reproduction. Farmers may select animals based on health, productivity, growth, and adaptation to the environment. Reproduction allows livestock populations to continue. Responsible breeding considers animal welfare, genetic diversity, and the suitability of animals to local conditions.",
+          keyTerms: [
+            "Breeding: The process of producing offspring.",
+            "Reproduction: The biological process through which new animals are produced.",
+            "Heredity: The passing of characteristics from parents to offspring.",
+            "Genetic diversity: Variation in inherited characteristics."
+          ],
+          example: "A farmer may select healthy cattle with good milk-producing characteristics for a breeding programme.",
+          activity: "Write down four characteristics a farmer may consider when selecting breeding animals.",
+          questions: [
+            {
+              question: "What is animal breeding?",
+              answer: "It is the selection and mating of animals to produce offspring with desirable characteristics."
+            },
+            {
+              question: "What is heredity?",
+              answer: "The passing of characteristics from parents to offspring."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Livestock Housing and Management",
+          explanation: "Livestock housing provides animals with protection from harsh weather, predators, and environmental hazards. Good housing should provide enough space, ventilation, drainage, lighting, and access to clean water. Housing requirements differ according to animal species, age, and production purpose. Good management also includes proper feeding, hygiene, record keeping, and responsible handling.",
+          keyTerms: [
+            "Ventilation: The movement of fresh air through a building.",
+            "Drainage: The removal of excess water.",
+            "Hygiene: Practices that maintain cleanliness.",
+            "Livestock management: Organizing the daily care of farm animals."
+          ],
+          example: "A poultry house needs suitable ventilation and enough space for the birds.",
+          activity: "Describe four features of a good livestock house.",
+          questions: [
+            {
+              question: "Why is ventilation important in animal housing?",
+              answer: "It allows fresh air to enter and helps maintain a suitable environment."
+            },
+            {
+              question: "Mention two features of good livestock housing.",
+              answer: "Adequate space and proper drainage."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Animal Health and Welfare",
+          explanation: "Animal health management focuses on maintaining the wellbeing of livestock and reducing the risk of disease. Good practices include providing clean housing, suitable nutrition, clean water, careful observation, and seeking qualified veterinary assistance when animals appear unwell. Animal welfare means protecting animals from unnecessary suffering and providing suitable living conditions. Vaccination and other preventive measures should follow professional veterinary guidance.",
+          keyTerms: [
+            "Animal health: The physical wellbeing of an animal.",
+            "Animal welfare: The responsible treatment and care of animals.",
+            "Veterinarian: A trained professional who provides animal healthcare.",
+            "Prevention: Actions taken to reduce the risk of disease."
+          ],
+          example: "A livestock farmer who notices unusual behaviour in an animal should seek advice from a qualified veterinarian.",
+          activity: "Explain four ways farmers can support animal welfare.",
+          questions: [
+            {
+              question: "Who is a veterinarian?",
+              answer: "A trained professional who provides healthcare for animals."
+            },
+            {
+              question: "What does animal welfare mean?",
+              answer: "The responsible care and protection of animals."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Livestock Products and Marketing",
+          explanation: "Livestock products include meat, milk, eggs, hides, skins, wool, and manure. These products support food supply and other industries. Livestock marketing involves buying and selling animals and their products. Farmers should understand product quality, customer needs, transportation, storage, and market prices. Proper handling and food safety practices are important when dealing with animal products.",
+          keyTerms: [
+            "Livestock products: Useful materials obtained from farm animals.",
+            "Marketing: Activities involved in selling products.",
+            "Food safety: Practices that protect food from contamination.",
+            "Value addition: Improving a product to increase its usefulness or value."
+          ],
+          example: "A poultry farmer may sell eggs to shops, restaurants, and households.",
+          activity: "Identify five livestock products and explain how each is used.",
+          questions: [
+            {
+              question: "Mention three livestock products.",
+              answer: "Meat, milk, and eggs."
+            },
+            {
+              question: "What is livestock marketing?",
+              answer: "The activities involved in selling livestock and their products."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Challenges and Opportunities in Animal Production",
+          explanation: "Animal production offers opportunities for entrepreneurship, employment, food supply, and income generation. However, farmers may face challenges such as high feed costs, disease risks, inadequate finance, poor infrastructure, and unstable market prices. Good planning, record keeping, responsible management, access to veterinary services, and market research can help farmers make informed decisions.",
+          keyTerms: [
+            "Entrepreneurship: Starting and managing a business.",
+            "Production cost: The expenses involved in producing goods.",
+            "Market research: Collecting information about customers and markets.",
+            "Record keeping: Maintaining organized business information."
+          ],
+          example: "A farmer who records feed expenses and sales can better understand the financial performance of the farm.",
+          activity: "Identify three challenges facing livestock farmers in Nigeria and suggest possible solutions.",
+          questions: [
+            {
+              question: "Mention two challenges in animal production.",
+              answer: "High feed costs and livestock disease risks."
+            },
+            {
+              question: "Why is record keeping important?",
+              answer: "It helps farmers monitor expenses, sales, and farm performance."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define animal production.",
+          answer: "The raising and management of animals for useful products and services."
+        },
+        {
+          question: "Mention four livestock animals.",
+          answer: "Cattle, goats, sheep, and poultry."
+        },
+        {
+          question: "List four nutrients required by animals.",
+          answer: "Proteins, carbohydrates, fats, and vitamins."
+        },
+        {
+          question: "What is animal breeding?",
+          answer: "The selection and mating of animals to produce offspring with desirable characteristics."
+        },
+        {
+          question: "Mention three features of good livestock housing.",
+          answer: "Adequate space, ventilation, and proper drainage."
+        },
+        {
+          question: "Who provides professional healthcare for animals?",
+          answer: "A qualified veterinarian."
+        },
+        {
+          question: "What is animal welfare?",
+          answer: "The responsible care and protection of animals."
+        },
+        {
+          question: "Mention four livestock products.",
+          answer: "Meat, milk, eggs, and hides."
+        },
+        {
+          question: "State two challenges facing livestock farmers.",
+          answer: "High feed costs and disease risks."
+        },
+        {
+          question: "Why is record keeping important in livestock farming?",
+          answer: "It helps farmers monitor costs, sales, and farm performance."
+        }
+      ],
+
+      summary: "Animal production is an important branch of agriculture. It contributes to food security, employment, income generation, and economic development. Successful livestock farming depends on good nutrition, responsible breeding, suitable housing, animal welfare, health management, and effective marketing."
+    },
+
+    {
+      id: "agricultural-economics",
+      title: "Agricultural Economics",
+      faculty: "Agriculture",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces students to the economic principles used in agriculture. It explains agricultural resources, production costs, farm income, demand and supply, pricing, marketing, financial planning, and the role of agriculture in economic development.",
+
+      objectives: [
+        "Understand the meaning and importance of agricultural economics.",
+        "Identify the major resources used in agricultural production.",
+        "Understand agricultural production costs and revenue.",
+        "Explain demand and supply in agricultural markets.",
+        "Understand agricultural pricing and marketing.",
+        "Learn the importance of farm budgeting.",
+        "Understand agricultural finance and investment.",
+        "Explain the contribution of agriculture to economic development."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Agricultural Economics",
+          explanation: "Agricultural economics is the study of how economic principles are applied to agriculture. It examines how farmers use limited resources such as land, labour, capital, and management to produce agricultural goods and services. It also studies the distribution, marketing, and consumption of agricultural products. The subject helps farmers make better economic decisions.",
+          keyTerms: [
+            "Agricultural economics: The application of economic principles to agriculture.",
+            "Resources: Inputs used to produce goods and services.",
+            "Production: The process of creating goods and services.",
+            "Decision-making: Choosing the best available option."
+          ],
+          example: "A farmer compares the cost of growing maize with the expected income before deciding how much land to cultivate.",
+          activity: "Explain the meaning of agricultural economics in your own words.",
+          questions: [
+            {
+              question: "What is agricultural economics?",
+              answer: "It is the application of economic principles to agricultural activities."
+            },
+            {
+              question: "Why is agricultural economics important?",
+              answer: "It helps farmers use resources efficiently and make better financial decisions."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Factors of Agricultural Production",
+          explanation: "Agricultural production depends on four major factors: land, labour, capital, and entrepreneurship or management. Land includes soil, water, and natural resources. Labour refers to human effort used on the farm. Capital includes money, machinery, tools, buildings, and other assets. Entrepreneurship involves organizing resources, making decisions, and accepting business responsibilities.",
+          keyTerms: [
+            "Land: Natural resources used in production.",
+            "Labour: Human effort used in production.",
+            "Capital: Assets and funds used to support production.",
+            "Entrepreneurship: Organizing and managing a business."
+          ],
+          example: "A poultry farmer uses land for housing, labour for daily management, capital for equipment, and management skills to run the farm.",
+          activity: "Identify the four major factors of production and give one agricultural example of each.",
+          questions: [
+            {
+              question: "Mention the four factors of production.",
+              answer: "Land, labour, capital, and entrepreneurship."
+            },
+            {
+              question: "What is labour in agriculture?",
+              answer: "Human effort used to carry out agricultural activities."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Agricultural Production Costs and Revenue",
+          explanation: "Production costs are the expenses incurred when producing agricultural goods. Examples include seeds, fertilizers, animal feed, labour, transportation, and equipment maintenance. Revenue is the money received from selling agricultural products. Profit is the amount remaining after total production costs have been subtracted from total revenue. Understanding these concepts helps farmers assess the financial performance of their farms.",
+          keyTerms: [
+            "Cost: Money spent on production.",
+            "Revenue: Money received from sales.",
+            "Profit: Revenue minus total costs.",
+            "Loss: A situation where total costs exceed revenue.",
+            "Fixed cost: A cost that does not change directly with production volume in the short run.",
+            "Variable cost: A cost that changes with production volume."
+          ],
+          example: "If a farmer receives ₦200,000 from sales and spends ₦150,000 on production, the profit is ₦50,000.",
+          activity: "Calculate the profit when total revenue is ₦350,000 and total production costs are ₦275,000.",
+          questions: [
+            {
+              question: "What is revenue?",
+              answer: "The money received from selling goods or services."
+            },
+            {
+              question: "How is profit calculated?",
+              answer: "Profit = Total Revenue - Total Cost."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Demand and Supply in Agriculture",
+          explanation: "Demand refers to the quantity of a product consumers are willing and able to buy at different prices during a given period. Supply refers to the quantity producers are willing and able to sell. Generally, when the price of a product rises, quantity demanded tends to fall, while quantity supplied tends to rise, assuming other factors remain unchanged. Weather, production costs, income, consumer preferences, and transportation can also affect agricultural markets.",
+          keyTerms: [
+            "Demand: Quantity consumers are willing and able to buy.",
+            "Supply: Quantity producers are willing and able to sell.",
+            "Market: A system where buyers and sellers exchange goods.",
+            "Equilibrium: A situation where quantity demanded equals quantity supplied."
+          ],
+          example: "During a period of high tomato production, the market may experience increased supply and lower prices.",
+          activity: "Explain how a poor harvest can affect the supply and price of maize.",
+          questions: [
+            {
+              question: "What is demand?",
+              answer: "The quantity consumers are willing and able to buy at different prices."
+            },
+            {
+              question: "What may happen to prices when agricultural supply decreases?",
+              answer: "Prices may increase if demand remains unchanged."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Agricultural Marketing and Pricing",
+          explanation: "Agricultural marketing involves all activities that move farm products from producers to consumers. These activities include harvesting, grading, packaging, storage, transportation, advertising, and selling. Agricultural prices are influenced by supply, demand, quality, season, location, and market competition. Effective marketing helps farmers reach customers and receive reasonable value for their products.",
+          keyTerms: [
+            "Marketing: Activities involved in promoting and selling products.",
+            "Grading: Classifying products according to quality.",
+            "Packaging: Preparing products for protection and presentation.",
+            "Market price: The price at which a product is bought or sold."
+          ],
+          example: "A farmer packages clean, graded rice before supplying it to retail shops.",
+          activity: "Describe four activities involved in marketing agricultural products.",
+          questions: [
+            {
+              question: "What is agricultural marketing?",
+              answer: "The activities involved in moving agricultural products from producers to consumers."
+            },
+            {
+              question: "Mention two factors that influence agricultural prices.",
+              answer: "Demand and supply."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Farm Budgeting and Financial Planning",
+          explanation: "A farm budget is a financial plan that estimates expected income and expenses over a particular period. It helps farmers determine how much money may be required for production and how much income may be generated. Financial planning involves setting priorities, managing cash flow, keeping records, and preparing for unexpected expenses. A realistic budget helps reduce financial uncertainty.",
+          keyTerms: [
+            "Budget: A plan of expected income and expenses.",
+            "Cash flow: The movement of money into and out of a business.",
+            "Financial planning: Organizing money to achieve financial goals.",
+            "Record keeping: Maintaining accurate financial information."
+          ],
+          example: "A maize farmer prepares a budget for seeds, fertilizer, labour, transportation, and expected sales.",
+          activity: "Prepare a simple farm budget using five expense categories and one expected income figure.",
+          questions: [
+            {
+              question: "What is a farm budget?",
+              answer: "A financial plan showing expected farm income and expenses."
+            },
+            {
+              question: "Why is financial record keeping important?",
+              answer: "It helps farmers monitor income, expenses, and business performance."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Agricultural Finance and Investment",
+          explanation: "Agricultural finance concerns the money needed to establish, operate, and expand agricultural businesses. Sources may include personal savings, cooperatives, banks, government programmes, and private investors. Agricultural investment can involve land improvement, irrigation, machinery, storage, livestock, and processing facilities. Before accepting financing, farmers should understand the repayment conditions, risks, and expected benefits.",
+          keyTerms: [
+            "Finance: Money available for business activities.",
+            "Investment: Money or resources committed to achieve future benefits.",
+            "Loan: Money borrowed with an obligation to repay.",
+            "Cooperative: An organization owned and operated by members for shared benefits."
+          ],
+          example: "A farmers' cooperative may combine members' savings to support the purchase of shared agricultural equipment.",
+          activity: "List four possible sources of agricultural finance.",
+          questions: [
+            {
+              question: "What is agricultural finance?",
+              answer: "The money needed to establish and operate agricultural activities."
+            },
+            {
+              question: "Mention two possible sources of agricultural finance.",
+              answer: "Personal savings and cooperative societies."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Agriculture and Economic Development",
+          explanation: "Agriculture contributes to economic development by providing food, employment, raw materials, income, and export opportunities. It supports industries such as food processing, textiles, animal feed production, and transportation. Agricultural development can also improve rural infrastructure and create business opportunities. Investment in education, research, technology, storage, and transportation can strengthen the agricultural sector.",
+          keyTerms: [
+            "Economic development: Improvement in economic wellbeing and productive capacity.",
+            "Employment: Work opportunities for people.",
+            "Raw materials: Basic materials used in manufacturing.",
+            "Export: Goods sold to another country.",
+            "Value chain: The activities involved in producing and delivering a product."
+          ],
+          example: "A tomato farm can support transport workers, market traders, food processors, and retailers.",
+          activity: "Explain five ways agriculture contributes to Nigeria's economy.",
+          questions: [
+            {
+              question: "Mention three contributions of agriculture to economic development.",
+              answer: "Food supply, employment, and raw materials for industries."
+            },
+            {
+              question: "What is an agricultural value chain?",
+              answer: "The connected activities involved in producing, processing, transporting, and selling agricultural products."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define agricultural economics.",
+          answer: "The application of economic principles to agricultural activities."
+        },
+        {
+          question: "Mention the four factors of production.",
+          answer: "Land, labour, capital, and entrepreneurship."
+        },
+        {
+          question: "What is revenue?",
+          answer: "Money received from selling goods or services."
+        },
+        {
+          question: "Calculate profit when revenue is ₦500,000 and total cost is ₦380,000.",
+          answer: "₦120,000."
+        },
+        {
+          question: "Define demand.",
+          answer: "The quantity consumers are willing and able to buy at different prices."
+        },
+        {
+          question: "What is supply?",
+          answer: "The quantity producers are willing and able to sell."
+        },
+        {
+          question: "Mention three agricultural marketing activities.",
+          answer: "Packaging, transportation, and selling."
+        },
+        {
+          question: "What is a farm budget?",
+          answer: "A plan of expected farm income and expenses."
+        },
+        {
+          question: "Mention three sources of agricultural finance.",
+          answer: "Personal savings, banks, and cooperative societies."
+        },
+        {
+          question: "State four contributions of agriculture to economic development.",
+          answer: "Food supply, employment, raw materials, and export earnings."
+        }
+      ],
+
+      summary: "Agricultural economics helps farmers and agricultural businesses make informed decisions about production, costs, income, marketing, finance, and investment. Understanding economic principles improves resource management and supports agricultural growth and national development."
+    },
+
+    {
+      id: "farm-management",
+      title: "Farm Management",
+      faculty: "Agriculture",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces students to the principles of managing agricultural businesses. It explains farm planning, organization, decision-making, financial management, labour management, farm records, risk management, and evaluating farm performance.",
+
+      objectives: [
+        "Understand the meaning and importance of farm management.",
+        "Learn how to plan and organize a farm business.",
+        "Understand farm decision-making.",
+        "Identify the major resources required for farm operations.",
+        "Understand farm budgeting and financial management.",
+        "Learn the importance of farm records.",
+        "Understand agricultural risks and risk management.",
+        "Evaluate farm performance and productivity."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Farm Management",
+          explanation: "Farm management is the process of planning, organizing, directing, and controlling farm activities to achieve specific goals. It involves making decisions about the use of land, labour, capital, machinery, seeds, fertilizers, and other resources. Effective management helps farmers reduce unnecessary costs, improve productivity, and achieve better business results.",
+          keyTerms: [
+            "Farm management: Organizing and controlling farm activities.",
+            "Planning: Deciding what should be done and how.",
+            "Organization: Arranging resources and activities.",
+            "Productivity: The amount of output obtained from available resources."
+          ],
+          example: "A farmer plans the planting season, estimates expenses, organizes workers, and monitors crop production.",
+          activity: "Explain five responsibilities of a farm manager.",
+          questions: [
+            {
+              question: "What is farm management?",
+              answer: "It is the planning, organization, direction, and control of farm activities."
+            },
+            {
+              question: "What is the main purpose of farm management?",
+              answer: "To use farm resources effectively and achieve production and business goals."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Farm Planning and Organization",
+          explanation: "Farm planning involves setting objectives and deciding the activities required to achieve them. A farm plan may include the type of enterprise, land requirements, production methods, expected expenses, labour needs, and marketing arrangements. Farm organization involves assigning responsibilities and arranging resources so that activities can be completed efficiently. Good planning considers available resources, weather, market conditions, and possible challenges.",
+          keyTerms: [
+            "Farm plan: A document or arrangement describing farm activities and objectives.",
+            "Objective: A result a farmer intends to achieve.",
+            "Enterprise: A particular agricultural business activity.",
+            "Organization: Arranging people and resources to complete tasks."
+          ],
+          example: "A farmer prepares a seasonal plan showing when to prepare land, plant crops, employ workers, and sell harvested products.",
+          activity: "Prepare a simple plan for a small maize farm.",
+          questions: [
+            {
+              question: "What is farm planning?",
+              answer: "It is deciding in advance the objectives and activities of a farm."
+            },
+            {
+              question: "Why is farm organization important?",
+              answer: "It helps arrange resources and responsibilities effectively."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Farm Resources and Decision-Making",
+          explanation: "Farm resources include land, labour, capital, machinery, water, information, and management skills. Since these resources are often limited, farmers must decide how to use them. Decision-making involves identifying a problem, considering available alternatives, comparing costs and benefits, and selecting a suitable option. Good decisions should be based on reliable information and realistic farm objectives.",
+          keyTerms: [
+            "Resources: Inputs used in farm production.",
+            "Alternative: Another possible choice or solution.",
+            "Opportunity cost: The value of the next best alternative given up.",
+            "Decision-making: Selecting an option after considering available information."
+          ],
+          example: "A farmer with limited land compares the possible returns from growing maize and beans before choosing a production plan.",
+          activity: "Identify three farm resources and explain how a farmer can use each one effectively.",
+          questions: [
+            {
+              question: "What is opportunity cost?",
+              answer: "The value of the next best alternative given up when a choice is made."
+            },
+            {
+              question: "Why is decision-making important in farming?",
+              answer: "It helps farmers choose suitable ways to use limited resources."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Farm Labour and Supervision",
+          explanation: "Farm labour refers to the human effort used to carry out agricultural activities. Labour may be family-based, hired, permanent, or seasonal. Farm supervision involves assigning duties, explaining responsibilities, monitoring performance, and ensuring that workers operate in a safe and organized environment. Fair treatment, clear communication, and suitable working conditions support effective farm operations.",
+          keyTerms: [
+            "Labour: Human effort used in production.",
+            "Permanent worker: A person employed on an ongoing basis.",
+            "Seasonal worker: A person employed during a particular period.",
+            "Supervision: Monitoring and guiding work activities."
+          ],
+          example: "A farm manager assigns workers to planting, irrigation, harvesting, and packaging activities.",
+          activity: "Explain four responsibilities of a farm supervisor.",
+          questions: [
+            {
+              question: "What is farm labour?",
+              answer: "Human effort used to perform agricultural activities."
+            },
+            {
+              question: "Why is supervision important?",
+              answer: "It helps ensure that tasks are completed properly and safely."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Farm Budgeting and Financial Management",
+          explanation: "Financial management involves planning and controlling the money used in a farm business. A farm budget estimates expected income and expenses. Farmers should monitor production costs, sales revenue, cash flow, savings, and financial obligations. Financial records help identify whether a farm is operating profitably and where costs can be managed more effectively.",
+          keyTerms: [
+            "Budget: An estimate of expected income and expenses.",
+            "Cash flow: Money moving into and out of a business.",
+            "Revenue: Income received from sales.",
+            "Profit: The amount remaining after total costs are deducted from revenue."
+          ],
+          example: "A poultry farmer prepares a monthly budget for feed, labour, transport, and expected egg sales.",
+          activity: "Create a simple budget for a small agricultural business with at least four expense items.",
+          questions: [
+            {
+              question: "What is financial management?",
+              answer: "The planning, organization, and control of business finances."
+            },
+            {
+              question: "Why should farmers prepare budgets?",
+              answer: "To estimate expenses, plan income, and manage financial resources."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Farm Records and Information Management",
+          explanation: "Farm records are organized documents containing information about farm activities and performance. Important records include production records, sales records, purchase records, labour records, inventory records, and financial statements. Accurate records help farmers compare performance over time, calculate costs, plan future activities, and provide reliable information when seeking finance or business partnerships.",
+          keyTerms: [
+            "Farm records: Written or digital information about farm activities.",
+            "Inventory: A list of available supplies and assets.",
+            "Sales record: Information about products sold and money received.",
+            "Financial statement: A report showing relevant financial information."
+          ],
+          example: "A farmer records the quantity of seeds purchased, money spent, harvest obtained, and sales received.",
+          activity: "Design a simple farm sales record showing date, product, quantity, price, and total income.",
+          questions: [
+            {
+              question: "What are farm records?",
+              answer: "Organized information about farm activities, resources, and performance."
+            },
+            {
+              question: "Mention three types of farm records.",
+              answer: "Production records, sales records, and financial records."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Farm Risk Management",
+          explanation: "Farm businesses face risks that can affect production and income. These include drought, floods, pests, diseases, changing market prices, theft, and equipment failure. Risk management involves identifying possible problems, estimating their effects, and choosing ways to reduce their impact. Measures may include crop diversification, suitable storage, insurance where available, preventive maintenance, savings, and reliable market information.",
+          keyTerms: [
+            "Risk: The possibility of an event causing loss or uncertainty.",
+            "Risk management: Identifying and reducing possible losses.",
+            "Diversification: Using different enterprises or products to reduce dependence on one source.",
+            "Insurance: Financial protection against specified risks under an agreement."
+          ],
+          example: "A farmer who grows more than one crop may reduce dependence on the income from a single crop.",
+          activity: "Identify five risks facing farmers and suggest a suitable way to manage each one.",
+          questions: [
+            {
+              question: "What is farm risk management?",
+              answer: "The process of identifying and reducing risks that may affect farm activities."
+            },
+            {
+              question: "What is diversification?",
+              answer: "Using different enterprises or products to reduce dependence on one source."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Farm Evaluation and Performance",
+          explanation: "Farm evaluation is the process of examining how well a farm is achieving its objectives. Farmers can assess production levels, product quality, costs, revenue, profit, resource use, and customer satisfaction. Evaluation helps identify strengths, weaknesses, and areas requiring improvement. A farm manager can use evaluation results to improve future plans and make better decisions.",
+          keyTerms: [
+            "Evaluation: Assessing performance against objectives.",
+            "Efficiency: Achieving results while making good use of resources.",
+            "Performance indicator: A measure used to assess progress.",
+            "Improvement: Making changes to achieve better results."
+          ],
+          example: "A farmer compares this year's production costs and harvest with last year's results to identify areas for improvement.",
+          activity: "Suggest five indicators that can be used to evaluate a farm business.",
+          questions: [
+            {
+              question: "What is farm evaluation?",
+              answer: "The assessment of how well a farm is achieving its objectives."
+            },
+            {
+              question: "Mention three farm performance indicators.",
+              answer: "Production volume, total costs, and profit."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define farm management.",
+          answer: "The planning, organization, direction, and control of farm activities."
+        },
+        {
+          question: "Mention four activities involved in farm planning.",
+          answer: "Setting objectives, estimating costs, organizing resources, and scheduling activities."
+        },
+        {
+          question: "What is opportunity cost?",
+          answer: "The value of the next best alternative given up."
+        },
+        {
+          question: "Define farm labour.",
+          answer: "Human effort used in agricultural production."
+        },
+        {
+          question: "Why is farm budgeting important?",
+          answer: "It helps farmers estimate income and expenses and plan financial resources."
+        },
+        {
+          question: "Mention four types of farm records.",
+          answer: "Production, sales, purchase, and labour records."
+        },
+        {
+          question: "What is risk management?",
+          answer: "Identifying and reducing possible risks that may affect a farm."
+        },
+        {
+          question: "Mention three risks facing farmers.",
+          answer: "Drought, pests, and changing market prices."
+        },
+        {
+          question: "What is farm evaluation?",
+          answer: "Assessing the performance of a farm against its objectives."
+        },
+        {
+          question: "Mention four indicators of farm performance.",
+          answer: "Production volume, product quality, costs, and profit."
+        }
+      ],
+
+      summary: "Farm management helps agricultural businesses use resources effectively and achieve their objectives. It covers planning, organization, decision-making, labour supervision, financial management, record keeping, risk management, and performance evaluation. Good farm management supports productivity, business stability, and long-term agricultural development."
+    }
+
+  "Nursing": [
+    {
+      id: "introduction-to-nursing",
+      title: "Introduction to Nursing",
+      faculty: "Nursing",
+      level: "Beginner",
+      duration: "6 Lessons",
+
+      description: "This course introduces students to nursing as a healthcare profession. It explains the history, roles, responsibilities, ethics, communication, patient dignity, teamwork, and importance of professional nursing education.",
+
+      objectives: [
+        "Define nursing and explain its importance.",
+        "Understand the historical development of nursing.",
+        "Identify the roles and responsibilities of nurses.",
+        "Understand basic nursing values and professional ethics.",
+        "Explain the importance of communication in healthcare.",
+        "Understand patient dignity, privacy, and teamwork."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Meaning and Importance of Nursing",
+          explanation: "Nursing is a healthcare profession concerned with promoting health, preventing illness, supporting recovery, and helping individuals, families, and communities maintain wellbeing. Nurses work with other healthcare professionals to provide safe and respectful care. Nursing combines scientific knowledge, practical skills, communication, compassion, and professional responsibility. Nursing education prepares individuals to understand human health and provide care within their approved professional scope.",
+          keyTerms: [
+            "Nursing: A profession focused on health promotion and patient care.",
+            "Healthcare: Services provided to maintain or improve health.",
+            "Wellbeing: A person's overall physical, mental, and social condition.",
+            "Patient: A person receiving healthcare services."
+          ],
+          example: "A nurse may support a patient by explaining healthcare information, monitoring their general condition, and communicating concerns to the appropriate healthcare team.",
+          activity: "Write five reasons nursing is important to society.",
+          questions: [
+            {
+              question: "What is nursing?",
+              answer: "A healthcare profession concerned with promoting health, preventing illness, and supporting patient care."
+            },
+            {
+              question: "Mention two aims of nursing.",
+              answer: "Promoting health and supporting recovery."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: History and Development of Nursing",
+          explanation: "Nursing has developed from traditional caregiving practices into a recognized professional healthcare discipline. Historically, families and communities cared for sick people. Over time, organized hospitals, education, scientific research, and professional standards improved nursing practice. Florence Nightingale is widely recognized for her contribution to modern nursing through improvements in sanitation, hospital conditions, observation, and nursing education. Today, nurses work in hospitals, clinics, schools, communities, research institutions, and other healthcare settings.",
+          keyTerms: [
+            "History: The study of events and developments in the past.",
+            "Professional nursing: Nursing guided by education, standards, and ethical responsibilities.",
+            "Florence Nightingale: A major historical figure in modern nursing.",
+            "Nursing education: Formal learning that prepares people for nursing practice."
+          ],
+          example: "Modern nursing education includes scientific subjects, supervised clinical learning, professional ethics, and patient communication.",
+          activity: "Write a short note about Florence Nightingale and her contribution to nursing.",
+          questions: [
+            {
+              question: "Who is widely recognized as a founder of modern nursing?",
+              answer: "Florence Nightingale."
+            },
+            {
+              question: "Mention two developments that improved nursing.",
+              answer: "Formal nursing education and improved hospital standards."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Roles and Responsibilities of Nurses",
+          explanation: "Nurses perform several important roles within healthcare systems. These include providing care within their professional scope, educating patients, supporting health promotion, communicating with healthcare teams, maintaining accurate records, protecting patient dignity, and advocating for patient needs. Nurses must recognize the limits of their training and refer concerns to appropriately qualified professionals. Their responsibilities depend on their education, registration, workplace policies, and applicable laws.",
+          keyTerms: [
+            "Patient advocacy: Supporting and protecting a patient's rights and interests.",
+            "Health education: Providing information that supports healthy decisions.",
+            "Healthcare team: Professionals working together to support patient care.",
+            "Professional scope: Activities a qualified professional is authorized and competent to perform."
+          ],
+          example: "A nurse explains a patient's care plan in understandable language and communicates unanswered questions to the responsible healthcare professional.",
+          activity: "Identify six roles performed by nurses in healthcare settings.",
+          questions: [
+            {
+              question: "What is patient advocacy?",
+              answer: "Supporting and protecting a patient's rights and interests."
+            },
+            {
+              question: "Why must nurses understand their professional scope?",
+              answer: "To provide safe care and avoid performing duties beyond their authorization or competence."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Nursing Ethics and Professional Values",
+          explanation: "Nursing ethics refers to moral principles that guide professional behaviour. Important values include respect, honesty, responsibility, fairness, confidentiality, compassion, and accountability. Nurses should respect patient choices, protect private information, treat people fairly, and communicate truthfully. Ethical decisions should follow professional standards, workplace policies, and applicable laws.",
+          keyTerms: [
+            "Ethics: Principles that guide right and responsible behaviour.",
+            "Confidentiality: Protecting private patient information.",
+            "Accountability: Taking responsibility for professional actions.",
+            "Respect: Recognizing the dignity and rights of others."
+          ],
+          example: "A nurse protects a patient's private information and shares it only with authorized people for legitimate care-related reasons.",
+          activity: "Explain five ethical values that are important in nursing.",
+          questions: [
+            {
+              question: "What is confidentiality?",
+              answer: "The responsibility to protect private information."
+            },
+            {
+              question: "Mention three nursing ethical values.",
+              answer: "Respect, honesty, and accountability."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Communication and Teamwork in Nursing",
+          explanation: "Effective communication is essential in healthcare because it helps professionals understand patient needs and share important information accurately. Communication may be verbal, written, or non-verbal. Nurses should listen carefully, speak clearly, ask appropriate questions, and use respectful language. Teamwork involves cooperation between nurses, doctors, pharmacists, laboratory professionals, and other healthcare workers. Good communication reduces misunderstandings and supports continuity of care.",
+          keyTerms: [
+            "Communication: Sharing and receiving information.",
+            "Active listening: Giving careful attention to what another person says.",
+            "Teamwork: Working together toward a shared objective.",
+            "Non-verbal communication: Communication through gestures, facial expressions, and body language."
+          ],
+          example: "A nurse communicates an important change in a patient's condition to the appropriate member of the healthcare team.",
+          activity: "Describe four qualities of effective communication in nursing.",
+          questions: [
+            {
+              question: "Why is communication important in nursing?",
+              answer: "It supports accurate information sharing and safe patient care."
+            },
+            {
+              question: "What is teamwork?",
+              answer: "Working together with others to achieve a shared objective."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Patient Dignity, Rights, and Safety",
+          explanation: "Every patient deserves respectful treatment regardless of age, background, financial condition, or personal circumstances. Patient dignity means recognizing each person's value and treating them with respect. Patient rights include privacy, appropriate information, respectful communication, and participation in decisions about their care. Safety involves reducing avoidable risks, following professional procedures, maintaining a clean environment, and reporting concerns to qualified staff. Practical patient-care activities must be learned through approved training and supervised clinical education.",
+          keyTerms: [
+            "Patient dignity: Respecting the value and humanity of every patient.",
+            "Patient rights: Protections and entitlements of people receiving healthcare.",
+            "Patient safety: Actions that reduce avoidable harm in healthcare.",
+            "Informed consent: A voluntary decision made after receiving appropriate information."
+          ],
+          example: "A healthcare professional explains a proposed procedure and respects the patient's right to ask questions before making a decision.",
+          activity: "List five rights or protections that patients should receive in healthcare settings.",
+          questions: [
+            {
+              question: "What is patient dignity?",
+              answer: "Recognizing and respecting the value and humanity of every patient."
+            },
+            {
+              question: "What is informed consent?",
+              answer: "A voluntary decision made after receiving appropriate information."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define nursing.",
+          answer: "A healthcare profession concerned with promoting health, preventing illness, and supporting patient care."
+        },
+        {
+          question: "Who is Florence Nightingale?",
+          answer: "A major historical figure widely recognized for her contribution to modern nursing."
+        },
+        {
+          question: "Mention four roles of nurses.",
+          answer: "Providing care, health education, patient advocacy, and communication with healthcare teams."
+        },
+        {
+          question: "What is professional scope?",
+          answer: "The activities a professional is authorized and competent to perform."
+        },
+        {
+          question: "Define nursing ethics.",
+          answer: "Moral principles that guide professional nursing behaviour."
+        },
+        {
+          question: "What is confidentiality?",
+          answer: "Protecting private patient information."
+        },
+        {
+          question: "Mention three forms of communication.",
+          answer: "Verbal, written, and non-verbal communication."
+        },
+        {
+          question: "Why is teamwork important in healthcare?",
+          answer: "It helps healthcare professionals cooperate and coordinate patient care."
+        },
+        {
+          question: "What is patient dignity?",
+          answer: "Respecting the value and humanity of every patient."
+        },
+        {
+          question: "Explain informed consent.",
+          answer: "A voluntary decision made after receiving appropriate information."
+        }
+      ],
+
+      summary: "Nursing is an important healthcare profession that promotes health, prevents illness, and supports individuals and communities. Professional nursing depends on education, ethical behaviour, communication, teamwork, patient dignity, confidentiality, and accountability. Practical nursing responsibilities require approved professional education and supervised clinical training."
+    },
+
+    {
+      id: "human-anatomy",
+      title: "Human Anatomy",
+      faculty: "Nursing",
+      level: "Beginner",
+      duration: "9 Lessons",
+
+      description: "This course introduces students to the structure and organization of the human body. It explains cells, tissues, organs, body systems, and how different anatomical structures are arranged. It provides foundational knowledge for understanding human health and nursing education.",
+
+      objectives: [
+        "Define human anatomy and explain its importance.",
+        "Understand the levels of organization in the human body.",
+        "Identify the major types of human tissues.",
+        "Understand the skeletal and muscular systems.",
+        "Identify the major organs of the body.",
+        "Understand the cardiovascular and respiratory systems.",
+        "Learn about the digestive and urinary systems.",
+        "Understand the nervous and endocrine systems.",
+        "Explain how body systems work together."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Human Anatomy",
+          explanation: "Human anatomy is the scientific study of the structures of the human body and the relationships between them. It examines body parts from the smallest structures to large organs and systems. Anatomy is important in nursing because understanding body structures helps students understand health information, communicate with healthcare professionals, and study how diseases may affect the body.",
+          keyTerms: [
+            "Anatomy: The study of body structures.",
+            "Organ: A body structure made of different tissues that performs specific functions.",
+            "Body system: A group of organs working together.",
+            "Structure: The arrangement and organization of body parts."
+          ],
+          example: "The heart is an organ that forms part of the cardiovascular system.",
+          activity: "Write down ten organs found in the human body.",
+          questions: [
+            {
+              question: "What is human anatomy?",
+              answer: "The scientific study of the structures of the human body."
+            },
+            {
+              question: "What is an organ?",
+              answer: "A body structure made of different tissues that performs specific functions."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Cells and Tissues",
+          explanation: "The cell is the basic structural and functional unit of the human body. The human body contains many specialized cells with different functions. Similar cells work together to form tissues. The four major types of human tissues are epithelial, connective, muscle, and nervous tissue. These tissues combine to form organs.",
+          keyTerms: [
+            "Cell: The basic structural and functional unit of life.",
+            "Tissue: A group of similar cells performing related functions.",
+            "Epithelial tissue: Tissue that covers surfaces and lines body structures.",
+            "Connective tissue: Tissue that supports, connects, or protects other structures.",
+            "Muscle tissue: Tissue specialized for contraction.",
+            "Nervous tissue: Tissue involved in receiving and transmitting signals."
+          ],
+          example: "Muscle tissue forms part of the heart and helps it contract.",
+          activity: "Name the four major types of human tissues and describe one function of each.",
+          questions: [
+            {
+              question: "What is the basic unit of the human body?",
+              answer: "The cell."
+            },
+            {
+              question: "Mention the four major types of tissue.",
+              answer: "Epithelial, connective, muscle, and nervous tissue."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: The Skeletal System",
+          explanation: "The skeletal system consists of bones, cartilage, joints, and supporting structures. It provides the body with shape and support, protects important organs, assists movement, stores minerals, and contains bone marrow involved in blood cell production. The adult human skeleton is commonly described as having 206 bones, although natural variation can occur.",
+          keyTerms: [
+            "Skeleton: The framework of bones in the body.",
+            "Bone: A hard connective tissue forming part of the skeleton.",
+            "Joint: A place where two or more bones meet.",
+            "Cartilage: Flexible connective tissue found in several parts of the body.",
+            "Bone marrow: Tissue found inside certain bones."
+          ],
+          example: "The skull protects the brain, while the rib cage helps protect the heart and lungs.",
+          activity: "Identify five major bones in the human body and state their general locations.",
+          questions: [
+            {
+              question: "What are the main functions of the skeletal system?",
+              answer: "Support, protection, movement assistance, mineral storage, and blood cell production."
+            },
+            {
+              question: "How many bones are commonly found in an adult human skeleton?",
+              answer: "Approximately 206 bones."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: The Muscular System",
+          explanation: "The muscular system consists of muscles that support movement, posture, and other body functions. There are three major types of muscle tissue: skeletal, smooth, and cardiac muscle. Skeletal muscles are generally under voluntary control, smooth muscles work mainly involuntarily in internal organs, and cardiac muscle forms the heart wall. Muscles work with bones and joints to produce movement.",
+          keyTerms: [
+            "Muscle: Tissue capable of contraction.",
+            "Skeletal muscle: Muscle generally attached to bones.",
+            "Smooth muscle: Muscle found in many internal organs.",
+            "Cardiac muscle: Specialized muscle tissue of the heart.",
+            "Posture: The position in which the body is held."
+          ],
+          example: "Skeletal muscles help a person walk, while cardiac muscle supports the pumping action of the heart.",
+          activity: "Compare skeletal, smooth, and cardiac muscles.",
+          questions: [
+            {
+              question: "Mention the three types of muscle tissue.",
+              answer: "Skeletal, smooth, and cardiac muscle."
+            },
+            {
+              question: "Which muscle tissue forms the heart wall?",
+              answer: "Cardiac muscle."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: The Cardiovascular System",
+          explanation: "The cardiovascular system consists mainly of the heart, blood, and blood vessels. Its main function is to circulate blood throughout the body. Blood transports oxygen, nutrients, hormones, and other substances while helping remove waste products. The heart acts as a muscular pump. Blood vessels include arteries, veins, and capillaries, each with different structural and functional characteristics.",
+          keyTerms: [
+            "Cardiovascular system: The system responsible for blood circulation.",
+            "Heart: A muscular organ that pumps blood.",
+            "Artery: A blood vessel that carries blood away from the heart.",
+            "Vein: A blood vessel that carries blood toward the heart.",
+            "Capillary: A tiny blood vessel where exchange of substances occurs."
+          ],
+          example: "The cardiovascular system helps deliver oxygen from the lungs to body tissues.",
+          activity: "Draw a simple diagram showing the heart, arteries, veins, and capillaries.",
+          questions: [
+            {
+              question: "What are the main components of the cardiovascular system?",
+              answer: "The heart, blood, and blood vessels."
+            },
+            {
+              question: "What is the main function of the heart?",
+              answer: "To pump blood through the circulatory system."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: The Respiratory System",
+          explanation: "The respiratory system is responsible for breathing and the exchange of gases between the body and the environment. Major structures include the nose, pharynx, larynx, trachea, bronchi, and lungs. Oxygen enters the body through the respiratory system, while carbon dioxide is removed. Gas exchange takes place mainly in tiny air sacs called alveoli within the lungs.",
+          keyTerms: [
+            "Respiration: The processes involved in obtaining and using oxygen and releasing carbon dioxide.",
+            "Trachea: The windpipe that carries air toward the lungs.",
+            "Bronchi: Major air passages entering the lungs.",
+            "Lungs: Main organs of breathing.",
+            "Alveoli: Tiny air sacs where gas exchange occurs."
+          ],
+          example: "Oxygen moves from the alveoli into nearby blood capillaries.",
+          activity: "List six structures of the respiratory system in the order air generally passes through them.",
+          questions: [
+            {
+              question: "What is the main function of the respiratory system?",
+              answer: "To support breathing and exchange oxygen and carbon dioxide."
+            },
+            {
+              question: "Where does gas exchange mainly occur in the lungs?",
+              answer: "In the alveoli."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: The Digestive and Urinary Systems",
+          explanation: "The digestive system breaks food into smaller substances that the body can absorb and use. Its major organs include the mouth, oesophagus, stomach, small intestine, and large intestine. The liver and pancreas also support digestion. The urinary system helps remove certain waste products and regulate water and electrolyte balance. Its major structures include the kidneys, ureters, urinary bladder, and urethra.",
+          keyTerms: [
+            "Digestion: The breakdown of food into absorbable substances.",
+            "Oesophagus: The tube that carries food from the throat to the stomach.",
+            "Small intestine: The main site of nutrient absorption.",
+            "Kidney: An organ that filters blood and forms urine.",
+            "Urinary bladder: An organ that stores urine temporarily."
+          ],
+          example: "The small intestine absorbs many nutrients from digested food, while the kidneys help maintain fluid balance.",
+          activity: "Draw two simple diagrams showing the major organs of the digestive and urinary systems.",
+          questions: [
+            {
+              question: "What is the main function of the digestive system?",
+              answer: "To break down food and absorb nutrients."
+            },
+            {
+              question: "Mention the main organs of the urinary system.",
+              answer: "Kidneys, ureters, urinary bladder, and urethra."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: The Nervous and Endocrine Systems",
+          explanation: "The nervous system coordinates body activities through electrical and chemical signals. It includes the brain, spinal cord, and nerves. The endocrine system consists of glands that release hormones into the bloodstream. Hormones help regulate growth, metabolism, reproduction, and other body processes. Both systems help coordinate and maintain normal body functions.",
+          keyTerms: [
+            "Nervous system: The system responsible for communication and coordination through nerve signals.",
+            "Brain: The main control organ of the nervous system.",
+            "Spinal cord: A major pathway connecting the brain with the body.",
+            "Endocrine gland: A gland that releases hormones into the bloodstream.",
+            "Hormone: A chemical messenger produced by the body."
+          ],
+          example: "The brain processes information, while the thyroid gland produces hormones involved in regulating metabolism.",
+          activity: "Name five endocrine glands and identify one general function associated with each.",
+          questions: [
+            {
+              question: "What are the main parts of the central nervous system?",
+              answer: "The brain and spinal cord."
+            },
+            {
+              question: "What is a hormone?",
+              answer: "A chemical messenger produced by the body."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 9: Body Organization and Cooperation of Systems",
+          explanation: "The human body is organized into levels: cells form tissues, tissues form organs, organs work together in systems, and systems contribute to the whole organism. No body system works completely alone. For example, the respiratory system obtains oxygen, the cardiovascular system transports it, and body cells use it to support their activities. Coordination between systems helps maintain homeostasis, which is the body's ability to maintain a relatively stable internal environment.",
+          keyTerms: [
+            "Organism: A complete living individual.",
+            "Homeostasis: Maintenance of a relatively stable internal environment.",
+            "Organ system: A group of organs working together.",
+            "Body organization: The arrangement of structures from cells to the whole organism."
+          ],
+          example: "The respiratory and cardiovascular systems cooperate to supply oxygen to body tissues.",
+          activity: "Explain the relationship between cells, tissues, organs, and organ systems.",
+          questions: [
+            {
+              question: "List the levels of organization in the human body.",
+              answer: "Cells, tissues, organs, organ systems, and the organism."
+            },
+            {
+              question: "What is homeostasis?",
+              answer: "The maintenance of a relatively stable internal environment."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define human anatomy.",
+          answer: "The scientific study of the structures of the human body."
+        },
+        {
+          question: "What is the basic structural and functional unit of the body?",
+          answer: "The cell."
+        },
+        {
+          question: "Mention the four major types of human tissues.",
+          answer: "Epithelial, connective, muscle, and nervous tissue."
+        },
+        {
+          question: "State four functions of the skeletal system.",
+          answer: "Support, protection, movement assistance, and mineral storage."
+        },
+        {
+          question: "Name the three types of muscle tissue.",
+          answer: "Skeletal, smooth, and cardiac muscle."
+        },
+        {
+          question: "What are the three main components of the cardiovascular system?",
+          answer: "Heart, blood, and blood vessels."
+        },
+        {
+          question: "Where does gas exchange mainly occur in the lungs?",
+          answer: "In the alveoli."
+        },
+        {
+          question: "What is the main function of the digestive system?",
+          answer: "To break down food and absorb nutrients."
+        },
+        {
+          question: "What are the main parts of the central nervous system?",
+          answer: "The brain and spinal cord."
+        },
+        {
+          question: "Define homeostasis.",
+          answer: "The maintenance of a relatively stable internal environment."
+        }
+      ],
+
+      summary: "Human anatomy provides foundational knowledge about the structures of the human body. It covers cells, tissues, organs, and body systems, including skeletal, muscular, cardiovascular, respiratory, digestive, urinary, nervous, and endocrine systems. Understanding anatomy is essential for further nursing and healthcare education."
+    },
+
+    {
+      id: "first-aid-education",
+      title: "First Aid Education",
+      faculty: "Nursing",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces students to the principles of first aid, emergency awareness, personal safety, emergency communication, and the importance of obtaining professional medical assistance. It provides foundational knowledge for recognizing emergencies and understanding the responsibilities and limits of a first aider.",
+
+      objectives: [
+        "Define first aid and explain its importance.",
+        "Understand the responsibilities of a first aider.",
+        "Recognize common emergency situations.",
+        "Understand personal safety and scene assessment.",
+        "Learn how to communicate with emergency services.",
+        "Understand basic first aid principles for common emergencies.",
+        "Recognize the importance of infection prevention.",
+        "Understand why practical first aid requires certified training."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to First Aid",
+          explanation: "First aid is the immediate assistance provided to a person who is injured or suddenly becomes ill before professional medical care is available. Its purposes include preserving life, preventing a condition from becoming worse, and supporting recovery. First aid may be provided by trained individuals, but serious emergencies require prompt assistance from qualified emergency professionals.",
+          keyTerms: [
+            "First aid: Immediate assistance given before professional medical care.",
+            "Emergency: A situation requiring urgent attention.",
+            "First aider: A person trained to provide initial assistance.",
+            "Recovery: The process of returning toward health."
+          ],
+          example: "A person who witnesses an accident can contact emergency services and provide relevant information while waiting for professional responders.",
+          activity: "Write five situations in which someone may need first aid.",
+          questions: [
+            {
+              question: "What is first aid?",
+              answer: "Immediate assistance given to an injured or suddenly ill person before professional care is available."
+            },
+            {
+              question: "State two aims of first aid.",
+              answer: "Preserving life and preventing a condition from becoming worse."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Responsibilities of a First Aider",
+          explanation: "A first aider should remain calm, consider personal safety, recognize when professional assistance is needed, and communicate clearly. A first aider must work within the limits of their training and should not attempt procedures they are not qualified to perform. Respecting the affected person's privacy and dignity is also important. Emergency instructions from trained responders should be followed.",
+          keyTerms: [
+            "Responsibility: A duty that a person is expected to perform.",
+            "Competence: Having the knowledge and ability required for a task.",
+            "Privacy: Protection of personal information.",
+            "Professional assistance: Help provided by appropriately qualified personnel."
+          ],
+          example: "A responsible first aider contacts emergency services instead of attempting an unfamiliar medical procedure.",
+          activity: "List six responsibilities of a first aider.",
+          questions: [
+            {
+              question: "Why should a first aider work within their training?",
+              answer: "To avoid unsafe actions and protect the affected person."
+            },
+            {
+              question: "Why should a first aider remain calm?",
+              answer: "It supports clear thinking and effective communication."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Emergency Recognition and Scene Safety",
+          explanation: "Emergency recognition involves identifying situations that may require urgent professional help. Examples include serious accidents, sudden collapse, difficulty breathing, severe allergic reactions, and major injuries. Before approaching an emergency scene, a person should consider possible hazards such as traffic, fire, electricity, or unsafe structures. Personal safety comes first. If the scene is dangerous, stay away and contact emergency responders.",
+          keyTerms: [
+            "Scene safety: Checking whether an emergency location is safe.",
+            "Hazard: Something that may cause injury or danger.",
+            "Recognition: Identifying a situation or problem.",
+            "Emergency responder: A trained person who responds to emergencies."
+          ],
+          example: "A witness who sees a road accident should first consider traffic danger and contact emergency services from a safe location.",
+          activity: "Identify five hazards that may be present at an accident scene.",
+          questions: [
+            {
+              question: "What is scene safety?",
+              answer: "Considering whether an emergency location is safe before approaching."
+            },
+            {
+              question: "What should someone do if an emergency scene is dangerous?",
+              answer: "Stay at a safe distance and contact emergency responders."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Emergency Communication",
+          explanation: "Clear communication helps emergency responders understand what has happened and what assistance is needed. Important information may include the exact location, the nature of the emergency, the number of people affected, and any visible hazards. The caller should speak clearly, answer questions, avoid guessing, and follow the operator's instructions. Emergency numbers and services may differ by location.",
+          keyTerms: [
+            "Emergency call: A request for urgent assistance.",
+            "Location: The place where an emergency has occurred.",
+            "Dispatcher: A person who receives and coordinates emergency calls.",
+            "Communication: Sharing information clearly."
+          ],
+          example: "A caller reports a road accident, gives a clear location, and explains that professional assistance is needed.",
+          activity: "Write a short example of the information a person should communicate when reporting an emergency.",
+          questions: [
+            {
+              question: "Mention three important details to provide during an emergency call.",
+              answer: "Location, type of emergency, and number of people affected."
+            },
+            {
+              question: "Why should callers avoid guessing?",
+              answer: "Accurate information helps responders make appropriate decisions."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Understanding Bleeding and Injuries",
+          explanation: "Bleeding and injuries can occur following accidents, falls, or other incidents. Serious bleeding requires urgent professional medical attention. A person without appropriate training should avoid complicated procedures and follow emergency dispatcher instructions. Basic awareness includes recognizing that injuries may be serious even when they are not immediately obvious. Medical assessment is important for significant injuries.",
+          keyTerms: [
+            "Bleeding: The loss of blood from blood vessels.",
+            "Injury: Damage to the body.",
+            "Trauma: Physical injury or harm.",
+            "Medical assessment: Evaluation by a qualified healthcare professional."
+          ],
+          example: "A person who witnesses a serious injury should contact emergency services promptly and explain what happened.",
+          activity: "Explain why serious injuries require professional medical assessment.",
+          questions: [
+            {
+              question: "What is an injury?",
+              answer: "Damage to the body."
+            },
+            {
+              question: "What should a witness do when serious bleeding occurs?",
+              answer: "Contact emergency services immediately and follow professional instructions."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Understanding Burns, Fractures, and Sudden Illness",
+          explanation: "Burns, suspected fractures, and sudden illnesses require careful attention. Burns may result from heat, chemicals, or electricity. A suspected fracture is an injury involving a possible break in a bone. Sudden illness may include fainting, seizures, breathing difficulties, or severe allergic reactions. The appropriate response depends on the situation and the person's condition. Serious cases require urgent professional assistance, and untrained people should not attempt complex treatment.",
+          keyTerms: [
+            "Burn: Tissue injury caused by heat, chemicals, electricity, or other sources.",
+            "Fracture: A break or crack in a bone.",
+            "Sudden illness: An illness that develops unexpectedly.",
+            "Seizure: A temporary disturbance of brain activity that may affect movement or awareness."
+          ],
+          example: "If someone develops severe breathing difficulty, a witness should seek emergency assistance without delay.",
+          activity: "List four examples of emergencies that require prompt professional attention.",
+          questions: [
+            {
+              question: "What is a fracture?",
+              answer: "A break or crack in a bone."
+            },
+            {
+              question: "What should someone do when a person develops severe breathing difficulty?",
+              answer: "Contact emergency services immediately."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Infection Prevention and First Aid Supplies",
+          explanation: "Infection prevention is important whenever assistance is provided. First aid supplies may include protective gloves, sterile dressings, bandages, and other approved materials. Supplies should be clean, properly stored, and checked regularly. People should avoid unnecessary contact with blood and body fluids and follow appropriate hygiene guidance. Practical training is necessary to understand the safe use of first aid equipment.",
+          keyTerms: [
+            "Infection: The invasion and multiplication of harmful microorganisms in the body.",
+            "Hygiene: Practices that maintain cleanliness and health.",
+            "Sterile: Free from viable microorganisms.",
+            "First aid kit: A collection of supplies used for initial emergency assistance."
+          ],
+          example: "A workplace maintains a clearly identified first aid kit and checks its contents regularly.",
+          activity: "List six common items that may be found in a properly maintained first aid kit.",
+          questions: [
+            {
+              question: "Why is infection prevention important in first aid?",
+              answer: "It reduces the risk of spreading infection."
+            },
+            {
+              question: "Mention three items found in a first aid kit.",
+              answer: "Protective gloves, sterile dressings, and bandages."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: First Aid Training, Ethics, and Emergency Preparedness",
+          explanation: "First aid education should include approved theoretical learning and supervised practical training. Certified training helps individuals develop the competence needed to respond appropriately to emergencies. Ethical responsibilities include respecting privacy, treating people with dignity, obtaining consent when appropriate, and recognizing personal limitations. Emergency preparedness involves knowing how to contact local emergency services and understanding workplace or community emergency arrangements.",
+          keyTerms: [
+            "Certification: Formal recognition that required training has been completed.",
+            "Preparedness: Being ready to respond to possible emergencies.",
+            "Consent: Permission given voluntarily.",
+            "Ethical responsibility: A duty to act according to accepted moral principles."
+          ],
+          example: "A school organizes certified first aid training and ensures staff know how to contact emergency services.",
+          activity: "Prepare a short emergency preparedness plan for a school or community.",
+          questions: [
+            {
+              question: "Why is practical first aid training important?",
+              answer: "It develops the skills and competence needed for safe emergency assistance."
+            },
+            {
+              question: "Mention two ethical responsibilities of a first aider.",
+              answer: "Respecting privacy and treating people with dignity."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define first aid.",
+          answer: "Immediate assistance given to an injured or suddenly ill person before professional care is available."
+        },
+        {
+          question: "Mention three aims of first aid.",
+          answer: "Preserving life, preventing worsening, and supporting recovery."
+        },
+        {
+          question: "Why should a first aider consider personal safety?",
+          answer: "To avoid becoming another victim and to prevent further danger."
+        },
+        {
+          question: "Mention four details to provide during an emergency call.",
+          answer: "Location, type of emergency, number of people affected, and visible hazards."
+        },
+        {
+          question: "What is a fracture?",
+          answer: "A break or crack in a bone."
+        },
+        {
+          question: "Mention three examples of serious emergencies.",
+          answer: "Severe bleeding, difficulty breathing, and major accidents."
+        },
+        {
+          question: "Why is infection prevention important?",
+          answer: "It reduces the risk of spreading infection."
+        },
+        {
+          question: "Mention four items found in a first aid kit.",
+          answer: "Protective gloves, sterile dressings, bandages, and other approved supplies."
+        },
+        {
+          question: "Why is certified practical training important?",
+          answer: "It develops the competence required for safe first aid practice."
+        },
+        {
+          question: "What is emergency preparedness?",
+          answer: "Being ready to respond to possible emergency situations."
+        }
+      ],
+
+      summary: "First aid education develops awareness of emergency situations, personal safety, emergency communication, infection prevention, and the importance of professional medical assistance. Safe first aid practice requires appropriate training, ethical responsibility, and recognition of personal limitations."
+    },
+
+    {
+      id: "community-health",
+      title: "Community Health",
+      faculty: "Nursing",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces students to community health and the factors that influence the wellbeing of individuals and populations. It covers health promotion, disease prevention, sanitation, nutrition, immunization awareness, environmental health, health education, and the role of healthcare professionals in community development.",
+
+      objectives: [
+        "Define community health and explain its importance.",
+        "Understand the major determinants of community health.",
+        "Explain the importance of health promotion.",
+        "Understand disease prevention and public health awareness.",
+        "Identify the importance of sanitation and safe water.",
+        "Understand basic community nutrition education.",
+        "Explain the importance of immunization awareness.",
+        "Understand the roles of healthcare professionals in communities."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Community Health",
+          explanation: "Community health focuses on protecting and improving the health of people living in a particular community. It considers the health needs of individuals, families, and groups. Community health activities include health education, disease prevention, sanitation improvement, nutrition awareness, and access to healthcare services. Its main purpose is to improve the overall wellbeing of the population.",
+          keyTerms: [
+            "Community: A group of people living or working in a shared area.",
+            "Community health: The health and wellbeing of people in a community.",
+            "Population: The people living in a particular area.",
+            "Health promotion: Activities that help people improve their health."
+          ],
+          example: "A community health campaign may educate residents about clean water, hygiene, and disease prevention.",
+          activity: "Explain five reasons community health is important.",
+          questions: [
+            {
+              question: "What is community health?",
+              answer: "The protection and improvement of the health of people living in a community."
+            },
+            {
+              question: "Mention three community health activities.",
+              answer: "Health education, disease prevention, and sanitation improvement."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Determinants of Community Health",
+          explanation: "The health of a community is influenced by many factors called determinants of health. These include income, education, housing, employment, food availability, clean water, sanitation, environmental conditions, access to healthcare, and social relationships. People's lifestyles and living conditions can influence their risk of illness and their ability to maintain good health. Understanding these factors helps communities identify health priorities.",
+          keyTerms: [
+            "Determinants of health: Conditions that influence people's health.",
+            "Socioeconomic factors: Social and economic conditions affecting individuals.",
+            "Living conditions: The environment and circumstances in which people live.",
+            "Healthcare access: The ability to obtain appropriate healthcare services."
+          ],
+          example: "A community without reliable clean water may face greater challenges in preventing water-related illnesses.",
+          activity: "Identify six factors that can influence the health of a community.",
+          questions: [
+            {
+              question: "What are determinants of health?",
+              answer: "Conditions and factors that influence people's health."
+            },
+            {
+              question: "Mention four determinants of community health.",
+              answer: "Education, income, housing, and access to clean water."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Health Promotion and Health Education",
+          explanation: "Health promotion involves helping people gain greater control over factors that affect their health. Health education provides information that supports informed and healthy decisions. Community health education may cover personal hygiene, nutrition, physical activity, reproductive health information, prevention of infectious diseases, and the importance of seeking qualified healthcare. Information should be accurate, understandable, respectful, and appropriate for the community.",
+          keyTerms: [
+            "Health promotion: Supporting people to improve their health.",
+            "Health education: Sharing reliable information about health.",
+            "Awareness campaign: An organized effort to inform the public.",
+            "Healthy behaviour: Actions that support health and wellbeing."
+          ],
+          example: "A health educator explains the importance of hand hygiene and safe drinking water to community members.",
+          activity: "Prepare a short health education message about personal hygiene.",
+          questions: [
+            {
+              question: "What is health promotion?",
+              answer: "Helping people gain greater control over factors that affect their health."
+            },
+            {
+              question: "Why is health education important?",
+              answer: "It provides information that helps people make informed health decisions."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Environmental Health and Sanitation",
+          explanation: "Environmental health examines how surroundings influence human health. Important areas include clean water, proper waste disposal, food hygiene, drainage, air quality, and safe housing. Poor sanitation can contribute to the spread of disease and create unhealthy living conditions. Community participation, environmental education, and reliable sanitation services help maintain healthier surroundings.",
+          keyTerms: [
+            "Environmental health: The study and management of environmental factors affecting health.",
+            "Sanitation: Conditions and practices that promote cleanliness and public health.",
+            "Waste management: The collection and safe handling of waste.",
+            "Water quality: The suitability of water for a particular use."
+          ],
+          example: "A community that maintains proper drainage and safe waste disposal can reduce environmental health risks.",
+          activity: "Identify five environmental health problems that may affect a community.",
+          questions: [
+            {
+              question: "What is sanitation?",
+              answer: "Conditions and practices that promote cleanliness and public health."
+            },
+            {
+              question: "Mention three areas of environmental health.",
+              answer: "Clean water, waste management, and food hygiene."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Community Nutrition and Food Security",
+          explanation: "Community nutrition focuses on the nutritional wellbeing of people within a population. Good nutrition supports growth, development, immunity, and general health. Food security exists when people have reliable access to sufficient, safe, and nutritious food. Community nutrition programmes may provide education about balanced diets, food hygiene, breastfeeding information, and the importance of diverse foods. Nutritional needs vary according to age, health, and other individual circumstances.",
+          keyTerms: [
+            "Nutrition: The process of obtaining and using nutrients.",
+            "Food security: Reliable access to sufficient and nutritious food.",
+            "Balanced diet: A diet containing suitable amounts of different nutrients.",
+            "Malnutrition: Poor nutrition caused by insufficient, excessive, or imbalanced nutrient intake."
+          ],
+          example: "A community programme teaches families about the nutritional value of locally available foods.",
+          activity: "List five locally available foods and identify the nutrients they may provide.",
+          questions: [
+            {
+              question: "What is food security?",
+              answer: "Reliable access to sufficient, safe, and nutritious food."
+            },
+            {
+              question: "What is malnutrition?",
+              answer: "Poor nutrition caused by insufficient, excessive, or imbalanced nutrient intake."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Immunization and Disease Prevention",
+          explanation: "Immunization is an important public health measure that helps protect people against certain infectious diseases. Vaccines prepare the immune system to recognize and respond to specific disease-causing organisms. Disease prevention also includes hygiene, safe water, appropriate sanitation, health education, and access to qualified healthcare. Immunization schedules and eligibility should follow current guidance from recognized health authorities.",
+          keyTerms: [
+            "Immunization: The process of becoming protected against a disease, often through vaccination.",
+            "Vaccine: A biological preparation that helps the immune system develop protection.",
+            "Infectious disease: An illness caused by an infectious agent.",
+            "Prevention: Actions taken to reduce the likelihood of illness."
+          ],
+          example: "A community health campaign may provide information about routine childhood immunization services.",
+          activity: "Explain four ways communities can support disease prevention.",
+          questions: [
+            {
+              question: "What is immunization?",
+              answer: "The process of becoming protected against a disease, often through vaccination."
+            },
+            {
+              question: "Mention three disease prevention measures.",
+              answer: "Immunization, hygiene, and safe water."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Common Community Health Challenges",
+          explanation: "Communities may experience health challenges such as malaria, respiratory infections, diarrhoeal diseases, malnutrition, maternal health complications, and limited access to healthcare. The nature of these challenges differs according to environmental, economic, and social conditions. Community health programmes help identify local needs, provide accurate information, support prevention, and connect people with appropriate healthcare services.",
+          keyTerms: [
+            "Health challenge: A condition or problem affecting community wellbeing.",
+            "Maternal health: The health of women during pregnancy, childbirth, and the postnatal period.",
+            "Disease burden: The overall impact of illness within a population.",
+            "Healthcare service: A service intended to maintain or improve health."
+          ],
+          example: "A community may organize malaria awareness activities and encourage residents to seek appropriate healthcare.",
+          activity: "Identify five health challenges affecting communities and discuss possible prevention strategies.",
+          questions: [
+            {
+              question: "Mention three community health challenges.",
+              answer: "Malaria, malnutrition, and diarrhoeal diseases."
+            },
+            {
+              question: "Why is community health education important?",
+              answer: "It helps people understand health risks and make informed decisions."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Community Health Workers and Community Participation",
+          explanation: "Community health workers and other qualified healthcare professionals support health education, prevention programmes, community outreach, and connections between residents and health facilities. Their duties depend on their training, authorization, and local regulations. Community participation is important because residents understand many of the needs and challenges affecting their area. Cooperation between communities and healthcare services can improve health programmes and access to care.",
+          keyTerms: [
+            "Community health worker: A trained worker who supports designated community health activities.",
+            "Outreach: Health services or education delivered beyond a healthcare facility.",
+            "Participation: Taking part in an activity or decision.",
+            "Referral: Directing a person to an appropriate healthcare professional or service."
+          ],
+          example: "Community representatives work with health professionals to organize an awareness programme about safe water.",
+          activity: "Explain five ways community members can contribute to better community health.",
+          questions: [
+            {
+              question: "What is community participation?",
+              answer: "The involvement of community members in activities and decisions affecting their community."
+            },
+            {
+              question: "What is a referral?",
+              answer: "Directing a person to an appropriate healthcare professional or service."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define community health.",
+          answer: "The protection and improvement of the health of people living in a community."
+        },
+        {
+          question: "Mention four determinants of health.",
+          answer: "Education, income, housing, and access to healthcare."
+        },
+        {
+          question: "What is health promotion?",
+          answer: "Helping people gain greater control over factors that affect their health."
+        },
+        {
+          question: "Define sanitation.",
+          answer: "Conditions and practices that promote cleanliness and public health."
+        },
+        {
+          question: "What is food security?",
+          answer: "Reliable access to sufficient, safe, and nutritious food."
+        },
+        {
+          question: "Define malnutrition.",
+          answer: "Poor nutrition caused by insufficient, excessive, or imbalanced nutrient intake."
+        },
+        {
+          question: "What is immunization?",
+          answer: "The process of becoming protected against a disease, often through vaccination."
+        },
+        {
+          question: "Mention four community health challenges.",
+          answer: "Malaria, respiratory infections, diarrhoeal diseases, and malnutrition."
+        },
+        {
+          question: "What is community participation?",
+          answer: "The involvement of community members in activities and decisions affecting their community."
+        },
+        {
+          question: "Explain the importance of health education.",
+          answer: "It helps people understand health issues and make informed decisions."
+        }
+      ],
+
+      summary: "Community health focuses on improving the wellbeing of populations through health promotion, disease prevention, sanitation, nutrition education, immunization awareness, and community participation. Healthcare professionals and community members work together to identify health needs and improve access to appropriate services."
+    },
+
+    {
+      id: "basic-patient-care",
+      title: "Basic Patient Care",
+      faculty: "Nursing",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces students to the principles of basic patient care. It explores patient dignity, communication, personal hygiene, nutrition awareness, comfort, infection prevention, patient safety, documentation, and teamwork. It is an educational introduction and does not qualify students to provide independent clinical care.",
+
+      objectives: [
+        "Understand the meaning and principles of patient care.",
+        "Explain the importance of dignity and respect.",
+        "Understand effective communication with patients.",
+        "Identify basic personal hygiene needs.",
+        "Understand the importance of nutrition and hydration.",
+        "Explain infection prevention principles.",
+        "Understand patient safety and comfort.",
+        "Recognize the importance of documentation and teamwork."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Basic Patient Care",
+          explanation: "Patient care refers to the support and services provided to people who need healthcare. Good patient care considers physical, emotional, social, and psychological wellbeing. It should be respectful, safe, compassionate, and appropriate to the patient's needs. Healthcare workers must operate within their professional training, authorization, and institutional guidelines.",
+          keyTerms: [
+            "Patient: A person receiving healthcare.",
+            "Patient care: Support and services provided to someone receiving healthcare.",
+            "Compassion: Showing concern and understanding towards others.",
+            "Wellbeing: A person's overall state of health and comfort."
+          ],
+          example: "A healthcare professional listens carefully to a patient's concerns and treats the person respectfully.",
+          activity: "Write five qualities of good patient care.",
+          questions: [
+            {
+              question: "What is patient care?",
+              answer: "The support and services provided to people who need healthcare."
+            },
+            {
+              question: "Mention three qualities of good patient care.",
+              answer: "Respect, safety, and compassion."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Patient Dignity, Rights, and Respect",
+          explanation: "Every patient deserves to be treated with dignity and respect regardless of age, background, disability, financial situation, or medical condition. Patient rights include privacy, confidentiality, understandable information, respectful communication, and participation in decisions about their care. Healthcare workers should avoid discrimination and protect personal information according to applicable professional and legal standards.",
+          keyTerms: [
+            "Dignity: The value and respect every person deserves.",
+            "Privacy: Protection of a person's personal space and information.",
+            "Confidentiality: Keeping private information appropriately protected.",
+            "Patient rights: Standards that protect people receiving healthcare."
+          ],
+          example: "A healthcare worker discusses a patient's personal information only with authorized people involved in their care.",
+          activity: "Explain five ways healthcare workers can respect patient dignity.",
+          questions: [
+            {
+              question: "What is patient dignity?",
+              answer: "Recognizing and respecting the value of every patient."
+            },
+            {
+              question: "What is confidentiality?",
+              answer: "Keeping private information appropriately protected."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Communication and Listening Skills",
+          explanation: "Communication is essential for understanding patients' concerns and sharing healthcare information. Effective communication involves listening carefully, speaking clearly, asking appropriate questions, and using language the patient understands. Non-verbal communication, such as facial expressions and body language, can also influence interactions. Healthcare workers should communicate respectfully and seek language support when needed.",
+          keyTerms: [
+            "Communication: The exchange of information between people.",
+            "Active listening: Paying careful attention to what another person says.",
+            "Non-verbal communication: Communication through actions and expressions.",
+            "Empathy: Understanding another person's feelings and experiences."
+          ],
+          example: "A healthcare worker allows a patient to explain a concern without unnecessary interruption.",
+          activity: "Write a short example of respectful communication between a patient and a healthcare worker.",
+          questions: [
+            {
+              question: "What is active listening?",
+              answer: "Paying careful attention to what another person says."
+            },
+            {
+              question: "Why is communication important in patient care?",
+              answer: "It helps healthcare workers understand patients and explain relevant information."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Personal Hygiene and Patient Comfort",
+          explanation: "Personal hygiene supports health, comfort, and dignity. It includes cleanliness of the body, oral hygiene, clean clothing, and appropriate environmental cleanliness. Some patients may need assistance because of age, disability, or illness. Such support must be provided by appropriately trained personnel while respecting privacy, consent, cultural preferences, and professional procedures.",
+          keyTerms: [
+            "Personal hygiene: Practices that maintain individual cleanliness.",
+            "Oral hygiene: Practices that maintain cleanliness of the mouth and teeth.",
+            "Comfort: A state of physical and emotional ease.",
+            "Consent: Voluntary agreement after receiving understandable information."
+          ],
+          example: "A trained healthcare worker explains a planned hygiene-support activity and respects the patient's preferences.",
+          activity: "List six personal hygiene practices that support wellbeing.",
+          questions: [
+            {
+              question: "What is personal hygiene?",
+              answer: "Practices that maintain individual cleanliness."
+            },
+            {
+              question: "Why should privacy be respected during personal care?",
+              answer: "To protect the patient's dignity and personal rights."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Nutrition and Hydration Awareness",
+          explanation: "Nutrition and hydration are important parts of general health and recovery. The body needs nutrients and fluids for normal functions. Patient needs may differ according to age, health conditions, medication, and medical advice. Healthcare workers should respect prescribed dietary requirements and report concerns to qualified professionals rather than independently changing a patient's diet or fluid plan.",
+          keyTerms: [
+            "Nutrition: The process of obtaining and using nutrients.",
+            "Hydration: Having an appropriate amount of water in the body.",
+            "Nutrients: Substances in food needed for body functions.",
+            "Dietary requirement: A person's specific food-related needs."
+          ],
+          example: "A healthcare worker communicates a patient's reported difficulty with eating to the appropriate professional.",
+          activity: "Explain why nutrition and hydration are important in patient care.",
+          questions: [
+            {
+              question: "What is hydration?",
+              answer: "Having an appropriate amount of water in the body."
+            },
+            {
+              question: "Why should dietary instructions be followed?",
+              answer: "Because individual patients may have specific nutritional and medical needs."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Infection Prevention and Hygiene Awareness",
+          explanation: "Infection prevention aims to reduce the spread of harmful microorganisms in healthcare environments. Important principles include appropriate hand hygiene, environmental cleanliness, safe handling of waste, and following approved infection prevention policies. Healthcare workers must receive practical training before performing clinical tasks and should follow the procedures of their institution and relevant health authorities.",
+          keyTerms: [
+            "Infection: The entry and multiplication of harmful microorganisms in the body.",
+            "Microorganism: A very small living organism or biological agent.",
+            "Hand hygiene: Practices that maintain hand cleanliness.",
+            "Infection prevention: Measures intended to reduce the spread of infections."
+          ],
+          example: "A healthcare facility promotes hand hygiene and follows approved cleaning policies.",
+          activity: "Identify five general infection prevention principles.",
+          questions: [
+            {
+              question: "What is infection prevention?",
+              answer: "Measures intended to reduce the spread of infections."
+            },
+            {
+              question: "Mention three infection prevention principles.",
+              answer: "Hand hygiene, environmental cleanliness, and safe waste management."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Patient Safety, Comfort, and Observation",
+          explanation: "Patient safety means reducing avoidable risks during healthcare. A safe care environment should support privacy, comfort, clear communication, and appropriate supervision. Healthcare professionals may observe and report changes in a patient's condition as part of their authorized duties. Students should understand that clinical observations and decisions require appropriate supervision, training, and approved procedures.",
+          keyTerms: [
+            "Patient safety: Preventing avoidable harm during healthcare.",
+            "Observation: Paying attention to relevant changes or conditions.",
+            "Risk: The possibility that something harmful may happen.",
+            "Supervision: Guidance and oversight provided by a qualified person."
+          ],
+          example: "A student informs a qualified supervisor when a patient expresses a new concern.",
+          activity: "List five general factors that contribute to a safe patient environment.",
+          questions: [
+            {
+              question: "What is patient safety?",
+              answer: "Preventing avoidable harm during healthcare."
+            },
+            {
+              question: "Why should students report concerns to supervisors?",
+              answer: "Because qualified professionals are responsible for assessing and responding to clinical concerns."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Documentation, Teamwork, and Professional Conduct",
+          explanation: "Healthcare documentation helps authorized professionals communicate important information about patient care. Records should be accurate, clear, timely, and confidential. Teamwork allows healthcare professionals to combine their knowledge and skills to support patients. Professional conduct includes honesty, punctuality, accountability, respect, confidentiality, and working within one's level of competence.",
+          keyTerms: [
+            "Documentation: Recording relevant information in an organized way.",
+            "Teamwork: Working together towards a shared goal.",
+            "Accountability: Taking responsibility for one's actions.",
+            "Professional conduct: Behaviour that follows professional standards."
+          ],
+          example: "A healthcare worker records authorized information accurately and communicates relevant concerns to the care team.",
+          activity: "Explain five qualities of professional conduct in healthcare.",
+          questions: [
+            {
+              question: "What is documentation?",
+              answer: "Recording relevant information in an organized way."
+            },
+            {
+              question: "Why is teamwork important in healthcare?",
+              answer: "It helps professionals coordinate their knowledge and responsibilities to support patients."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define patient care.",
+          answer: "The support and services provided to people who need healthcare."
+        },
+        {
+          question: "Mention four qualities of good patient care.",
+          answer: "Respect, safety, compassion, and professionalism."
+        },
+        {
+          question: "What is confidentiality?",
+          answer: "Keeping private information appropriately protected."
+        },
+        {
+          question: "Explain active listening.",
+          answer: "Paying careful attention to what another person says."
+        },
+        {
+          question: "What is personal hygiene?",
+          answer: "Practices that maintain individual cleanliness."
+        },
+        {
+          question: "Define hydration.",
+          answer: "Having an appropriate amount of water in the body."
+        },
+        {
+          question: "What is infection prevention?",
+          answer: "Measures intended to reduce the spread of infections."
+        },
+        {
+          question: "Define patient safety.",
+          answer: "Preventing avoidable harm during healthcare."
+        },
+        {
+          question: "What is documentation?",
+          answer: "Recording relevant information in an organized way."
+        },
+        {
+          question: "Mention four qualities of professional conduct.",
+          answer: "Honesty, accountability, respect, and confidentiality."
+        }
+      ],
+
+      summary: "Basic patient care is built on dignity, respect, communication, hygiene, nutrition awareness, infection prevention, patient safety, accurate documentation, and teamwork. Safe healthcare requires appropriate education, professional authorization, supervision, and respect for each patient's rights."
+    }
+
+    {
+      id: "introduction-to-medical-science",
+      title: "Introduction to Medical Science",
+      faculty: "Medicine",
+      level: "Beginner",
+      duration: "6 Lessons",
+
+      description: "This course introduces students to medical science, the study of the human body, health, disease, diagnosis, prevention, and healthcare systems. Students explore the major branches of medical science, the role of healthcare professionals, scientific thinking, medical research, and professional ethics.",
+
+      objectives: [
+        "Define medical science and explain its importance.",
+        "Understand the major branches of medical science.",
+        "Identify the basic organization of the human body.",
+        "Understand the relationship between health and disease.",
+        "Explain the importance of medical research.",
+        "Understand the roles of healthcare professionals.",
+        "Recognize the importance of medical ethics and patient safety."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Meaning and Importance of Medical Science",
+          explanation: "Medical science is the field of knowledge concerned with understanding the human body, health, diseases, and ways of preventing and managing illnesses. It combines biology, chemistry, anatomy, physiology, genetics, and other scientific disciplines. Medical science helps healthcare professionals understand health problems and make decisions based on reliable evidence. It also contributes to the development of medicines, diagnostic technologies, and public health programmes.",
+          keyTerms: [
+            "Medical science: Scientific study of health, the human body, and disease.",
+            "Medicine: The field concerned with preventing, diagnosing, and managing illness.",
+            "Diagnosis: Identification of a disease or health condition by qualified professionals.",
+            "Evidence: Information used to support a conclusion."
+          ],
+          example: "Researchers study how a disease affects the body to improve prevention and treatment.",
+          activity: "Write five reasons medical science is important to society.",
+          questions: [
+            {
+              question: "What is medical science?",
+              answer: "The scientific study of health, the human body, and disease."
+            },
+            {
+              question: "Mention three contributions of medical science.",
+              answer: "Disease prevention, medical research, and development of diagnostic technologies."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Major Branches of Medical Science",
+          explanation: "Medical science contains several specialized branches. Anatomy studies body structures, while physiology studies how the body functions. Pathology examines diseases and their effects. Microbiology studies microorganisms, and pharmacology examines how medicines interact with living systems. Public health focuses on improving the health of populations. These branches work together to provide a broader understanding of human health.",
+          keyTerms: [
+            "Anatomy: Study of body structures.",
+            "Physiology: Study of how the body functions.",
+            "Pathology: Study of diseases and their effects.",
+            "Microbiology: Study of microorganisms.",
+            "Pharmacology: Study of medicines and their effects.",
+            "Public health: Protection and improvement of population health."
+          ],
+          example: "Anatomy explains the structure of the heart, while physiology explains how it functions.",
+          activity: "List six branches of medical science and explain what each studies.",
+          questions: [
+            {
+              question: "What does anatomy study?",
+              answer: "The structures of the human body."
+            },
+            {
+              question: "What does pharmacology study?",
+              answer: "Medicines and their effects on living systems."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Organization of the Human Body",
+          explanation: "The human body is organized into different levels. Cells are the basic structural and functional units of life. Similar cells form tissues, tissues form organs, and organs work together in organ systems. Organ systems cooperate to maintain the body's normal activities. Examples include the respiratory system, digestive system, nervous system, circulatory system, and skeletal system.",
+          keyTerms: [
+            "Cell: The basic structural and functional unit of life.",
+            "Tissue: A group of similar cells working together.",
+            "Organ: A body structure made of different tissues.",
+            "Organ system: A group of organs working together.",
+            "Organism: A complete living individual."
+          ],
+          example: "The heart is an organ that forms part of the circulatory system.",
+          activity: "Arrange these terms from the smallest to the largest: organ, cell, organ system, tissue.",
+          questions: [
+            {
+              question: "What is the basic unit of life?",
+              answer: "The cell."
+            },
+            {
+              question: "What is an organ system?",
+              answer: "A group of organs working together to perform important body functions."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Understanding Health and Disease",
+          explanation: "Health is a state of physical, mental, and social wellbeing, not simply the absence of illness. Disease refers to a condition that affects normal body structure or function. Health can be influenced by genetics, lifestyle, environment, nutrition, education, income, and access to healthcare. Understanding these factors helps medical scientists study why diseases occur and how their impact can be reduced.",
+          keyTerms: [
+            "Health: A state of physical, mental, and social wellbeing.",
+            "Disease: A condition that affects normal body structure or function.",
+            "Risk factor: A characteristic or exposure associated with increased likelihood of a condition.",
+            "Prevention: Actions intended to reduce the likelihood or impact of disease."
+          ],
+          example: "Medical researchers study how environmental conditions and lifestyle factors influence certain diseases.",
+          activity: "Identify five factors that can influence human health.",
+          questions: [
+            {
+              question: "What is health?",
+              answer: "A state of physical, mental, and social wellbeing."
+            },
+            {
+              question: "Mention four factors that influence health.",
+              answer: "Genetics, lifestyle, environment, and access to healthcare."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Medical Research and Scientific Evidence",
+          explanation: "Medical research involves systematic investigations designed to improve understanding of health and disease. Researchers may study diseases, medicines, healthcare services, and public health challenges. Scientific research uses careful methods, ethical standards, data collection, analysis, and interpretation. Evidence-based healthcare uses reliable scientific findings alongside professional expertise and individual patient needs. Research involving people must receive appropriate ethical review and informed consent.",
+          keyTerms: [
+            "Medical research: Scientific investigation of health-related questions.",
+            "Scientific method: An organized approach to investigating questions.",
+            "Data: Information collected for analysis.",
+            "Evidence-based practice: Decisions informed by reliable research evidence and professional expertise.",
+            "Informed consent: Voluntary agreement after receiving understandable information."
+          ],
+          example: "Researchers compare reliable health information to understand whether a public health programme is effective.",
+          activity: "Explain five stages or important elements of a scientific investigation.",
+          questions: [
+            {
+              question: "What is medical research?",
+              answer: "Scientific investigation of health-related questions."
+            },
+            {
+              question: "What is informed consent?",
+              answer: "Voluntary agreement after receiving understandable information."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Healthcare Professionals and Medical Ethics",
+          explanation: "Healthcare is delivered by professionals with different responsibilities. Doctors, nurses, pharmacists, laboratory scientists, radiographers, physiotherapists, and public health professionals contribute different skills. Medical ethics provides principles for responsible healthcare, including respect for patients, confidentiality, honesty, fairness, accountability, and avoiding unnecessary harm. Each professional must work within their training, registration, and authorized responsibilities.",
+          keyTerms: [
+            "Healthcare professional: A trained and appropriately authorized healthcare worker.",
+            "Medical ethics: Principles guiding responsible healthcare decisions and conduct.",
+            "Confidentiality: Protection of private patient information.",
+            "Accountability: Taking responsibility for professional actions.",
+            "Patient safety: Reducing avoidable risks during healthcare."
+          ],
+          example: "A healthcare professional protects a patient's private information and explains relevant decisions respectfully.",
+          activity: "Identify five healthcare professions and describe their general roles.",
+          questions: [
+            {
+              question: "What is medical ethics?",
+              answer: "Principles guiding responsible healthcare decisions and conduct."
+            },
+            {
+              question: "Mention four principles of professional healthcare conduct.",
+              answer: "Respect, confidentiality, honesty, and accountability."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define medical science.",
+          answer: "The scientific study of health, the human body, and disease."
+        },
+        {
+          question: "What does anatomy study?",
+          answer: "The structures of the human body."
+        },
+        {
+          question: "What does physiology study?",
+          answer: "How the body functions."
+        },
+        {
+          question: "What is pathology?",
+          answer: "The study of diseases and their effects."
+        },
+        {
+          question: "What is the basic unit of life?",
+          answer: "The cell."
+        },
+        {
+          question: "Explain the meaning of an organ system.",
+          answer: "A group of organs working together to perform important body functions."
+        },
+        {
+          question: "Define health.",
+          answer: "A state of physical, mental, and social wellbeing."
+        },
+        {
+          question: "What is medical research?",
+          answer: "Scientific investigation of health-related questions."
+        },
+        {
+          question: "Explain informed consent.",
+          answer: "Voluntary agreement after receiving understandable information."
+        },
+        {
+          question: "Mention four principles of medical ethics.",
+          answer: "Respect, confidentiality, honesty, and accountability."
+        }
+      ],
+
+      summary: "Medical science provides the scientific foundation for understanding the human body, health, and disease. Its branches include anatomy, physiology, pathology, microbiology, pharmacology, and public health. Medical research, professional teamwork, patient safety, and ethical conduct are essential parts of modern healthcare."
+    },
+
+    {
+      id: "human-physiology",
+      title: "Human Physiology",
+      faculty: "Medicine",
+      level: "Beginner",
+      duration: "9 Lessons",
+
+      description: "This course introduces students to human physiology, the scientific study of how the human body works. It explains the functions of major body systems, including the nervous, circulatory, respiratory, digestive, urinary, endocrine, and musculoskeletal systems. Students also learn about homeostasis, body regulation, and the relationship between different organs.",
+
+      objectives: [
+        "Define human physiology and explain its importance.",
+        "Understand the concept of homeostasis.",
+        "Describe the general functions of the nervous system.",
+        "Understand the basic functions of the circulatory system.",
+        "Explain the role of the respiratory system.",
+        "Understand digestion and nutrient absorption.",
+        "Identify the general functions of the urinary system.",
+        "Understand the role of hormones.",
+        "Explain how body systems work together."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Human Physiology",
+          explanation: "Human physiology is the scientific study of how the human body and its parts function. It examines activities such as breathing, circulation, digestion, movement, communication between cells, and temperature regulation. Physiology is closely related to anatomy: anatomy studies body structures, while physiology explains how those structures work. Understanding physiology provides an important foundation for studying medicine and other health sciences.",
+          keyTerms: [
+            "Physiology: Study of how living organisms and their parts function.",
+            "Anatomy: Study of body structures.",
+            "Function: The activity or purpose of a body part.",
+            "Organ system: A group of organs working together."
+          ],
+          example: "Anatomy identifies the heart's chambers, while physiology explains how the heart contributes to blood circulation.",
+          activity: "Explain the difference between anatomy and physiology using three examples.",
+          questions: [
+            {
+              question: "What is human physiology?",
+              answer: "The scientific study of how the human body and its parts function."
+            },
+            {
+              question: "How is physiology different from anatomy?",
+              answer: "Physiology studies functions, while anatomy studies structures."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Homeostasis and Body Regulation",
+          explanation: "Homeostasis is the process through which the body maintains a relatively stable internal environment despite changes inside or outside the body. Important regulated conditions include body temperature, blood glucose, water balance, and acidity. Different organs and control systems work together to maintain this balance. The nervous and endocrine systems are particularly important in coordinating many regulatory activities.",
+          keyTerms: [
+            "Homeostasis: Maintenance of a relatively stable internal environment.",
+            "Regulation: Control of a biological process.",
+            "Internal environment: Conditions within the body.",
+            "Feedback mechanism: A process that helps regulate a system."
+          ],
+          example: "The body uses different physiological responses to help maintain a suitable internal temperature.",
+          activity: "Identify four internal conditions that the body regulates.",
+          questions: [
+            {
+              question: "What is homeostasis?",
+              answer: "Maintenance of a relatively stable internal environment."
+            },
+            {
+              question: "Mention three conditions regulated by the body.",
+              answer: "Temperature, blood glucose, and water balance."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: The Nervous System",
+          explanation: "The nervous system coordinates communication and responses throughout the body. It consists of the central nervous system, which includes the brain and spinal cord, and the peripheral nervous system, which connects the central nervous system with other parts of the body. Nerve cells called neurons transmit information. The nervous system supports movement, sensation, memory, thinking, and coordination of many body activities.",
+          keyTerms: [
+            "Nervous system: The body's major communication and coordination system.",
+            "Brain: An organ responsible for many control and processing functions.",
+            "Spinal cord: A major pathway for communication between the brain and body.",
+            "Neuron: A specialized cell that transmits information.",
+            "Central nervous system: The brain and spinal cord."
+          ],
+          example: "The nervous system helps a person recognize a sound and respond to it.",
+          activity: "Draw a simple educational diagram showing the brain, spinal cord, and peripheral nerves.",
+          questions: [
+            {
+              question: "What are the two main parts of the central nervous system?",
+              answer: "The brain and spinal cord."
+            },
+            {
+              question: "What is a neuron?",
+              answer: "A specialized cell that transmits information."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: The Circulatory System",
+          explanation: "The circulatory system transports blood throughout the body. Its major components include the heart, blood, and blood vessels. The heart acts as a muscular pump, while blood vessels provide pathways for circulation. Blood transports oxygen, nutrients, hormones, and waste products. The circulatory system works closely with the respiratory system to support the delivery of oxygen to body tissues.",
+          keyTerms: [
+            "Circulatory system: The system responsible for blood circulation.",
+            "Heart: A muscular organ that pumps blood.",
+            "Blood: A fluid tissue that transports substances.",
+            "Arteries: Blood vessels that carry blood away from the heart.",
+            "Veins: Blood vessels that carry blood towards the heart.",
+            "Capillaries: Small blood vessels where exchange of substances occurs."
+          ],
+          example: "Blood carries oxygen from the lungs to different tissues in the body.",
+          activity: "Draw a labelled diagram of the heart and identify its general role in circulation.",
+          questions: [
+            {
+              question: "What are the main components of the circulatory system?",
+              answer: "The heart, blood, and blood vessels."
+            },
+            {
+              question: "What is the general function of the heart?",
+              answer: "It pumps blood through the circulatory system."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: The Respiratory System",
+          explanation: "The respiratory system is responsible for gas exchange between the body and the environment. Its major structures include the nose, airways, lungs, and diaphragm. Oxygen enters the body through breathing and moves into the blood through the lungs. Carbon dioxide moves from the blood into the lungs and is removed during exhalation. The respiratory system works with the circulatory system to support cellular activities.",
+          keyTerms: [
+            "Respiration: Processes involved in obtaining and using oxygen and exchanging gases.",
+            "Lungs: Major organs responsible for gas exchange.",
+            "Trachea: The airway connecting the upper respiratory tract to the bronchi.",
+            "Diaphragm: A major muscle involved in breathing.",
+            "Alveoli: Tiny air sacs where gas exchange occurs."
+          ],
+          example: "The lungs allow oxygen to enter the bloodstream and carbon dioxide to leave it.",
+          activity: "Create a simple labelled diagram of the respiratory system.",
+          questions: [
+            {
+              question: "What is the main function of the respiratory system?",
+              answer: "Gas exchange between the body and the environment."
+            },
+            {
+              question: "Where does gas exchange occur in the lungs?",
+              answer: "In the alveoli."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: The Digestive System",
+          explanation: "The digestive system processes food so that nutrients can be absorbed and used by the body. It includes the mouth, oesophagus, stomach, small intestine, large intestine, and associated organs such as the liver and pancreas. Digestion involves mechanical and chemical processes. Nutrients are absorbed mainly through the small intestine, while the large intestine plays an important role in water absorption and waste formation.",
+          keyTerms: [
+            "Digestion: Breakdown of food into substances the body can absorb.",
+            "Oesophagus: A tube that carries food from the mouth to the stomach.",
+            "Stomach: An organ that helps digest food.",
+            "Small intestine: The main site of nutrient absorption.",
+            "Large intestine: A part of the digestive tract involved in water absorption."
+          ],
+          example: "The digestive system breaks down food into nutrients that can enter the bloodstream.",
+          activity: "Arrange the main digestive tract organs in the order food normally passes through them.",
+          questions: [
+            {
+              question: "What is digestion?",
+              answer: "The breakdown of food into substances the body can absorb."
+            },
+            {
+              question: "Where does most nutrient absorption occur?",
+              answer: "In the small intestine."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: The Urinary System and Fluid Balance",
+          explanation: "The urinary system helps remove certain waste products from the blood and regulate water and electrolyte balance. Its main organs are the kidneys, ureters, urinary bladder, and urethra. The kidneys filter blood and produce urine. They also contribute to the regulation of blood pressure, electrolyte levels, and acid-base balance. The urinary system works with other body systems to maintain homeostasis.",
+          keyTerms: [
+            "Urinary system: The system responsible for producing and removing urine.",
+            "Kidneys: Organs that filter blood and produce urine.",
+            "Ureters: Tubes that carry urine from the kidneys to the bladder.",
+            "Urinary bladder: An organ that stores urine.",
+            "Electrolytes: Minerals that carry electrical charges in body fluids."
+          ],
+          example: "The kidneys help regulate the amount of water and certain minerals in the body.",
+          activity: "Draw a labelled diagram showing the major organs of the urinary system.",
+          questions: [
+            {
+              question: "What are the main organs of the urinary system?",
+              answer: "The kidneys, ureters, urinary bladder, and urethra."
+            },
+            {
+              question: "What is a major function of the kidneys?",
+              answer: "Filtering blood and producing urine."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: The Endocrine System and Hormones",
+          explanation: "The endocrine system consists of glands that produce and release hormones. Hormones are chemical messengers that help regulate growth, metabolism, reproduction, stress responses, and other body activities. Major endocrine glands include the pituitary gland, thyroid gland, adrenal glands, and pancreas. Hormones travel through the bloodstream and affect specific target cells or organs.",
+          keyTerms: [
+            "Endocrine system: A system of glands that produce hormones.",
+            "Hormone: A chemical messenger produced by cells or glands.",
+            "Pituitary gland: An endocrine gland involved in regulating several other glands.",
+            "Thyroid gland: A gland involved in regulating metabolism.",
+            "Metabolism: Chemical processes that occur within living organisms."
+          ],
+          example: "Insulin is a hormone that helps regulate blood glucose levels.",
+          activity: "List five endocrine glands and identify one general function associated with each.",
+          questions: [
+            {
+              question: "What is a hormone?",
+              answer: "A chemical messenger produced by cells or glands."
+            },
+            {
+              question: "What is the general function of the endocrine system?",
+              answer: "It regulates body activities through hormones."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 9: Musculoskeletal System and Body Movement",
+          explanation: "The musculoskeletal system includes bones, muscles, joints, cartilage, tendons, and ligaments. The skeleton provides support and protection, while muscles help produce movement. Joints connect bones and allow different types of movement. The musculoskeletal system also contributes to posture, stability, and physical activity. It works with the nervous system to coordinate movement.",
+          keyTerms: [
+            "Skeleton: The framework of bones in the body.",
+            "Muscle: Tissue capable of contraction.",
+            "Joint: A place where two or more bones meet.",
+            "Tendon: Tissue connecting muscle to bone.",
+            "Ligament: Tissue connecting bone to bone.",
+            "Cartilage: Flexible connective tissue found in several body structures."
+          ],
+          example: "Muscles and bones work together to support ordinary body movements.",
+          activity: "Identify five major functions of the musculoskeletal system.",
+          questions: [
+            {
+              question: "What is the function of the skeleton?",
+              answer: "It supports the body and protects important organs."
+            },
+            {
+              question: "What connects muscle to bone?",
+              answer: "A tendon."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define human physiology.",
+          answer: "The scientific study of how the human body and its parts function."
+        },
+        {
+          question: "What is homeostasis?",
+          answer: "Maintenance of a relatively stable internal environment."
+        },
+        {
+          question: "Name the two main parts of the central nervous system.",
+          answer: "The brain and spinal cord."
+        },
+        {
+          question: "Mention three components of the circulatory system.",
+          answer: "The heart, blood, and blood vessels."
+        },
+        {
+          question: "What is the main function of the respiratory system?",
+          answer: "Gas exchange between the body and the environment."
+        },
+        {
+          question: "Where does most nutrient absorption occur?",
+          answer: "In the small intestine."
+        },
+        {
+          question: "What is a major function of the kidneys?",
+          answer: "Filtering blood and producing urine."
+        },
+        {
+          question: "What is a hormone?",
+          answer: "A chemical messenger produced by cells or glands."
+        },
+        {
+          question: "What is the function of a tendon?",
+          answer: "It connects muscle to bone."
+        },
+        {
+          question: "Why do body systems work together?",
+          answer: "To coordinate body activities and maintain normal functioning."
+        }
+      ],
+
+      summary: "Human physiology explains how the body's systems function and cooperate. Homeostasis maintains internal balance, while the nervous, circulatory, respiratory, digestive, urinary, endocrine, and musculoskeletal systems perform essential activities that support life."
+    },
+
+    {
+      id: "medical-terminology",
+      title: "Medical Terminology",
+      faculty: "Medicine",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces students to the language used in medicine and healthcare. It explains common medical prefixes, suffixes, root words, abbreviations, anatomical directions, body regions, and terms used to describe diseases and healthcare services. Students learn how medical words are formed and how to understand basic medical communication.",
+
+      objectives: [
+        "Define medical terminology and explain its importance.",
+        "Understand the structure of medical words.",
+        "Identify common medical prefixes.",
+        "Identify common medical suffixes.",
+        "Understand medical root words.",
+        "Recognize basic anatomical directions.",
+        "Understand common terms related to body systems.",
+        "Recognize the importance of accurate medical communication."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Medical Terminology",
+          explanation: "Medical terminology is the specialized language used by healthcare professionals to describe body structures, diseases, symptoms, investigations, treatments, and medical procedures. It helps professionals communicate clearly and consistently. Many medical terms are derived from Greek and Latin words. Understanding their parts makes unfamiliar terms easier to interpret. Medical terminology must always be used carefully because inaccurate communication can create misunderstandings.",
+          keyTerms: [
+            "Medical terminology: Specialized language used in healthcare.",
+            "Medical word: A term used to describe a health-related concept.",
+            "Root word: The main part of a medical word.",
+            "Prefix: A word part placed at the beginning.",
+            "Suffix: A word part placed at the end."
+          ],
+          example: "The term 'cardiology' refers to the study of the heart.",
+          activity: "Write ten medical terms and explain their general meanings.",
+          questions: [
+            {
+              question: "What is medical terminology?",
+              answer: "The specialized language used in healthcare."
+            },
+            {
+              question: "Why is medical terminology important?",
+              answer: "It supports clear and consistent communication among healthcare professionals."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Medical Root Words",
+          explanation: "A root word provides the central meaning of a medical term. Many roots refer to body parts, organs, or body systems. For example, cardi means heart, gastr means stomach, neur means nerve, and derm means skin. A medical term may contain more than one root. Learning common roots helps students understand and interpret medical vocabulary.",
+          keyTerms: [
+            "Cardi: Heart.",
+            "Gastr: Stomach.",
+            "Neur: Nerve.",
+            "Derm: Skin.",
+            "Hepat: Liver.",
+            "Oste: Bone.",
+            "Nephr: Kidney."
+          ],
+          example: "The root 'hepat' appears in medical words related to the liver.",
+          activity: "Create a table containing ten medical roots and their meanings.",
+          questions: [
+            {
+              question: "What does the root 'cardi' mean?",
+              answer: "Heart."
+            },
+            {
+              question: "What does the root 'oste' mean?",
+              answer: "Bone."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Medical Prefixes",
+          explanation: "A prefix is a word part placed at the beginning of a medical term. It changes or adds to the meaning of the root word. Examples include hyper, meaning excessive or above normal; hypo, meaning below normal; tachy, meaning fast; brady, meaning slow; and poly, meaning many or much. Prefixes help describe quantity, position, speed, and other characteristics.",
+          keyTerms: [
+            "Hyper-: Excessive or above normal.",
+            "Hypo-: Below normal or insufficient.",
+            "Tachy-: Fast.",
+            "Brady-: Slow.",
+            "Poly-: Many or much.",
+            "Pre-: Before.",
+            "Post-: After."
+          ],
+          example: "The term 'tachycardia' describes an abnormally fast heart rate.",
+          activity: "Write seven medical prefixes and provide one example of each.",
+          questions: [
+            {
+              question: "What does 'hyper-' mean?",
+              answer: "Excessive or above normal."
+            },
+            {
+              question: "What does 'brady-' mean?",
+              answer: "Slow."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Medical Suffixes",
+          explanation: "A suffix is a word part added to the end of a medical term. It often describes a condition, process, specialist, or medical procedure. For example, itis means inflammation, logy means the study of, ologist refers to a specialist, and ectomy means surgical removal. Learning suffixes helps students recognize the general meaning of medical words.",
+          keyTerms: [
+            "-itis: Inflammation.",
+            "-logy: Study of.",
+            "-ologist: Specialist in a field.",
+            "-ectomy: Surgical removal.",
+            "-algia: Pain.",
+            "-emia: A blood-related condition.",
+            "-scopy: Visual examination using an instrument."
+          ],
+          example: "The word 'dermatology' refers to the study of skin and related conditions.",
+          activity: "List eight medical suffixes and explain their meanings.",
+          questions: [
+            {
+              question: "What does '-itis' mean?",
+              answer: "Inflammation."
+            },
+            {
+              question: "What does '-ectomy' mean?",
+              answer: "Surgical removal."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Anatomical Directions and Positions",
+          explanation: "Anatomical terminology provides standardized words for describing the location of body structures. Superior means towards the head, while inferior means towards the feet. Anterior refers to the front, and posterior refers to the back. Medial means towards the body's midline, while lateral means away from the midline. These terms help healthcare professionals describe body locations accurately.",
+          keyTerms: [
+            "Superior: Towards the head or upper part.",
+            "Inferior: Towards the feet or lower part.",
+            "Anterior: Towards the front.",
+            "Posterior: Towards the back.",
+            "Medial: Towards the body's midline.",
+            "Lateral: Away from the body's midline.",
+            "Proximal: Closer to the point of attachment.",
+            "Distal: Farther from the point of attachment."
+          ],
+          example: "The nose is anterior to the ears.",
+          activity: "Draw a simple human-body diagram and label six anatomical directions.",
+          questions: [
+            {
+              question: "What does anterior mean?",
+              answer: "Towards the front of the body."
+            },
+            {
+              question: "What does medial mean?",
+              answer: "Towards the body's midline."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Common Terms Related to Body Systems",
+          explanation: "Medical terminology contains words associated with different body systems. Cardiovascular terms relate to the heart and blood vessels. Respiratory terms relate to breathing and the lungs. Gastrointestinal terms relate to the digestive tract. Neurological terms relate to the brain, spinal cord, and nerves. Renal terms relate to the kidneys. Understanding these categories helps students organize medical vocabulary.",
+          keyTerms: [
+            "Cardiovascular: Relating to the heart and blood vessels.",
+            "Respiratory: Relating to breathing and the respiratory system.",
+            "Gastrointestinal: Relating to the digestive tract.",
+            "Neurological: Relating to the nervous system.",
+            "Renal: Relating to the kidneys.",
+            "Musculoskeletal: Relating to muscles and bones."
+          ],
+          example: "The term 'neurological examination' refers to an examination of aspects of nervous system function by an appropriately qualified professional.",
+          activity: "Group twenty medical terms according to their related body systems.",
+          questions: [
+            {
+              question: "What does respiratory mean?",
+              answer: "Relating to breathing and the respiratory system."
+            },
+            {
+              question: "What does renal mean?",
+              answer: "Relating to the kidneys."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Symptoms, Signs, and Diagnostic Terms",
+          explanation: "Healthcare professionals use specific terms to describe what patients experience and what can be observed or measured. A symptom is something experienced and reported by a patient, while a sign is an objective finding observed or measured by a healthcare professional. Diagnosis refers to identifying a disease or condition. Prognosis describes the expected course or outcome of a condition. These terms support accurate clinical communication.",
+          keyTerms: [
+            "Symptom: A health experience reported by a patient.",
+            "Sign: An objective finding observed or measured.",
+            "Diagnosis: Identification of a disease or condition.",
+            "Prognosis: The expected course or outcome of a condition.",
+            "Clinical: Relating to the observation or care of patients."
+          ],
+          example: "Pain reported by a patient is a symptom, while a measured temperature is an objective finding.",
+          activity: "Explain the difference between symptoms, signs, diagnosis, and prognosis.",
+          questions: [
+            {
+              question: "What is a symptom?",
+              answer: "A health experience reported by a patient."
+            },
+            {
+              question: "What is a diagnosis?",
+              answer: "The identification of a disease or health condition."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Medical Abbreviations and Communication",
+          explanation: "Medical abbreviations are shortened forms of words or phrases used in healthcare communication. Some common examples include BP for blood pressure, HR for heart rate, and ECG for electrocardiogram. However, abbreviations may have different meanings in different settings. Healthcare workers must use only approved abbreviations and follow institutional documentation policies. Unclear or unsafe abbreviations should be avoided.",
+          keyTerms: [
+            "BP: Blood pressure.",
+            "HR: Heart rate.",
+            "ECG: Electrocardiogram.",
+            "MRI: Magnetic resonance imaging.",
+            "CT: Computed tomography.",
+            "Abbreviation: A shortened form of a word or phrase.",
+            "Documentation: Recording relevant information."
+          ],
+          example: "A medical report may use ECG when referring to an electrocardiogram.",
+          activity: "Create a glossary of fifteen common medical abbreviations and their full meanings.",
+          questions: [
+            {
+              question: "What does BP stand for?",
+              answer: "Blood pressure."
+            },
+            {
+              question: "What does MRI stand for?",
+              answer: "Magnetic resonance imaging."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define medical terminology.",
+          answer: "The specialized language used in healthcare."
+        },
+        {
+          question: "What is a root word?",
+          answer: "The main part of a medical word."
+        },
+        {
+          question: "What does cardi mean?",
+          answer: "Heart."
+        },
+        {
+          question: "What does hyper- mean?",
+          answer: "Excessive or above normal."
+        },
+        {
+          question: "What does -itis mean?",
+          answer: "Inflammation."
+        },
+        {
+          question: "What does posterior mean?",
+          answer: "Towards the back of the body."
+        },
+        {
+          question: "What does renal mean?",
+          answer: "Relating to the kidneys."
+        },
+        {
+          question: "Differentiate between a symptom and a sign.",
+          answer: "A symptom is reported by a patient, while a sign is an objective finding observed or measured."
+        },
+        {
+          question: "What does prognosis mean?",
+          answer: "The expected course or outcome of a condition."
+        },
+        {
+          question: "What does ECG stand for?",
+          answer: "Electrocardiogram."
+        }
+      ],
+
+      summary: "Medical terminology provides a shared language for healthcare communication. By learning root words, prefixes, suffixes, anatomical directions, body-system terms, and common abbreviations, students can better understand medical information and professional discussions. Accurate terminology supports clarity and patient safety."
+    },
+
+    {
+      id: "public-health",
+      title: "Public Health",
+      faculty: "Medicine",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces students to public health, the science and practice of protecting and improving the health of populations. It covers disease prevention, health promotion, epidemiology, environmental health, health education, vaccination awareness, public health research, and the importance of healthcare policies.",
+
+      objectives: [
+        "Define public health and explain its importance.",
+        "Understand the difference between public health and individual healthcare.",
+        "Explain disease prevention and health promotion.",
+        "Understand the basic principles of epidemiology.",
+        "Identify environmental factors affecting public health.",
+        "Understand the importance of vaccination programmes.",
+        "Explain the role of health education.",
+        "Understand public health policies and community participation."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Public Health",
+          explanation: "Public health focuses on protecting and improving the health of entire populations rather than concentrating only on individual patients. It uses organized community efforts, research, health education, policies, and preventive programmes. Public health professionals work to reduce health risks, improve living conditions, prevent disease, and promote longer and healthier lives.",
+          keyTerms: [
+            "Public health: The protection and improvement of population health.",
+            "Population: People living within a particular area or group.",
+            "Prevention: Actions intended to reduce health risks.",
+            "Health promotion: Activities that support healthier lives.",
+            "Community: People connected by a shared location or interest."
+          ],
+          example: "A nationwide vaccination awareness campaign is an example of a public health activity.",
+          activity: "Explain five reasons public health is important to society.",
+          questions: [
+            {
+              question: "What is public health?",
+              answer: "The protection and improvement of population health."
+            },
+            {
+              question: "What is the main focus of public health?",
+              answer: "Improving health and preventing disease across populations."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Public Health and Individual Healthcare",
+          explanation: "Individual healthcare focuses on the health needs of a particular person, while public health focuses on the health of populations and communities. Both areas are important and connected. Hospitals provide services to individuals, while public health programmes may improve sanitation, provide health education, monitor disease patterns, and support prevention programmes. Effective health systems combine both approaches.",
+          keyTerms: [
+            "Individual healthcare: Health services provided to a particular person.",
+            "Population health: Health outcomes of a group of people.",
+            "Healthcare system: Organizations and services that provide healthcare.",
+            "Prevention programme: An organized effort to reduce health risks."
+          ],
+          example: "A doctor treats an individual patient, while a public health team may organize a community disease-prevention campaign.",
+          activity: "Write five differences between public health and individual healthcare.",
+          questions: [
+            {
+              question: "What does individual healthcare focus on?",
+              answer: "The health needs of a particular person."
+            },
+            {
+              question: "What does public health focus on?",
+              answer: "The health of populations and communities."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Epidemiology and Disease Patterns",
+          explanation: "Epidemiology is the study of how health conditions and diseases are distributed within populations and the factors that influence them. Epidemiologists examine information such as age groups, locations, time periods, and possible risk factors. This information helps health authorities understand disease patterns, plan prevention activities, and evaluate public health programmes. Epidemiology is an important foundation of evidence-based public health.",
+          keyTerms: [
+            "Epidemiology: Study of the distribution and determinants of health conditions in populations.",
+            "Incidence: Number of new cases occurring in a population during a specified period.",
+            "Prevalence: Total number or proportion of existing cases at a specified time or period.",
+            "Outbreak: Occurrence of more cases than normally expected in a particular area or group.",
+            "Risk factor: A characteristic or exposure associated with a health outcome."
+          ],
+          example: "Public health researchers may examine malaria reports from different communities to identify patterns.",
+          activity: "Explain the difference between incidence and prevalence using simple examples.",
+          questions: [
+            {
+              question: "What is epidemiology?",
+              answer: "The study of the distribution and determinants of health conditions in populations."
+            },
+            {
+              question: "What is incidence?",
+              answer: "The number of new cases occurring in a population during a specified period."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Disease Prevention and Health Promotion",
+          explanation: "Disease prevention involves activities that reduce the likelihood of illness or limit its effects. Primary prevention aims to stop disease before it develops, secondary prevention focuses on early detection, and tertiary prevention aims to reduce complications and improve quality of life after a condition develops. Health promotion supports informed decisions and healthier environments. These activities require cooperation between individuals, communities, healthcare professionals, and governments.",
+          keyTerms: [
+            "Primary prevention: Actions intended to prevent disease before it occurs.",
+            "Secondary prevention: Early detection and timely management of disease.",
+            "Tertiary prevention: Actions intended to reduce complications and disability.",
+            "Screening: Testing people who may not have symptoms to identify possible health conditions.",
+            "Health promotion: Supporting people to improve their health."
+          ],
+          example: "A public health programme may educate communities about healthy living and provide information about appropriate screening services.",
+          activity: "Give two examples of primary, secondary, and tertiary prevention.",
+          questions: [
+            {
+              question: "What is primary prevention?",
+              answer: "Actions intended to prevent disease before it occurs."
+            },
+            {
+              question: "What is secondary prevention?",
+              answer: "Early detection and timely management of disease."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Environmental and Occupational Health",
+          explanation: "Environmental health examines how surroundings affect human wellbeing. It includes air quality, clean water, sanitation, waste management, food safety, and housing conditions. Occupational health focuses on protecting the health and safety of people in their workplaces. Unsafe working environments can create physical, chemical, biological, and psychological risks. Public health programmes help identify hazards and encourage safer environments.",
+          keyTerms: [
+            "Environmental health: Study and management of environmental factors affecting health.",
+            "Occupational health: Protection of health and safety in workplaces.",
+            "Air quality: The condition of air in relation to pollution and health.",
+            "Food safety: Practices that protect food from contamination and other hazards.",
+            "Workplace hazard: A condition that may cause harm at work."
+          ],
+          example: "A workplace safety programme educates employees about occupational risks and safe working conditions.",
+          activity: "Identify five environmental health problems and five workplace health concerns.",
+          questions: [
+            {
+              question: "What is environmental health?",
+              answer: "The study and management of environmental factors affecting health."
+            },
+            {
+              question: "What is occupational health?",
+              answer: "The protection of health and safety in workplaces."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Immunization and Public Health Programmes",
+          explanation: "Immunization programmes help protect individuals and communities against certain infectious diseases. Vaccination can reduce the spread of disease and protect people who are vulnerable to severe illness. Public health authorities organize vaccination campaigns, maintain records, provide reliable information, and monitor programme performance. Vaccine schedules and eligibility should follow current guidance from recognized health authorities.",
+          keyTerms: [
+            "Immunization: The process of becoming protected against a disease.",
+            "Vaccination: Administration of a vaccine to help develop protection.",
+            "Vaccine coverage: The proportion of a target population that receives a specified vaccine.",
+            "Public health programme: An organized activity designed to improve population health.",
+            "Prevention: Action taken to reduce health risks."
+          ],
+          example: "A childhood immunization programme works with healthcare facilities to improve access to routine vaccines.",
+          activity: "Explain five ways immunization programmes can benefit communities.",
+          questions: [
+            {
+              question: "What is vaccination?",
+              answer: "Administration of a vaccine to help develop protection against a disease."
+            },
+            {
+              question: "What is vaccine coverage?",
+              answer: "The proportion of a target population that receives a specified vaccine."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Health Education, Research, and Communication",
+          explanation: "Public health education helps people understand health risks and make informed decisions. Communication should be accurate, understandable, culturally respectful, and appropriate for the audience. Public health research collects and analyzes information to identify problems and evaluate possible solutions. Researchers must respect privacy, obtain required ethical approvals, and communicate findings responsibly.",
+          keyTerms: [
+            "Health education: Sharing information that supports informed health decisions.",
+            "Health communication: Sharing health information with individuals and populations.",
+            "Research: Systematic investigation of a question.",
+            "Data collection: Gathering information for analysis.",
+            "Ethics: Principles that guide responsible conduct."
+          ],
+          example: "A community health educator prepares a simple message about safe drinking water.",
+          activity: "Prepare a short public health awareness message for a community.",
+          questions: [
+            {
+              question: "Why is public health communication important?",
+              answer: "It helps people understand health issues and make informed decisions."
+            },
+            {
+              question: "Why must public health research follow ethical standards?",
+              answer: "To protect participants, privacy, dignity, and rights."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Public Health Policy and Community Development",
+          explanation: "Public health policy refers to decisions, plans, and actions designed to protect and improve population health. Governments, health authorities, healthcare organizations, researchers, and communities contribute to public health policy. Effective policies may address sanitation, healthcare access, disease prevention, nutrition, environmental protection, and health education. Community participation helps ensure that policies respond to people's actual needs.",
+          keyTerms: [
+            "Public health policy: Decisions and actions intended to improve population health.",
+            "Health system: The people, organizations, and resources involved in healthcare.",
+            "Community participation: Involvement of residents in community decisions and activities.",
+            "Health equity: Fair opportunities for people to achieve good health.",
+            "Evaluation: Assessment of a programme's performance and results."
+          ],
+          example: "A local government works with community representatives to improve access to clean water and sanitation.",
+          activity: "Suggest five public health priorities that could improve a local community.",
+          questions: [
+            {
+              question: "What is public health policy?",
+              answer: "Decisions and actions intended to improve population health."
+            },
+            {
+              question: "Why is community participation important?",
+              answer: "It helps ensure public health programmes address the actual needs of residents."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define public health.",
+          answer: "The protection and improvement of population health."
+        },
+        {
+          question: "Differentiate public health from individual healthcare.",
+          answer: "Public health focuses on populations, while individual healthcare focuses on a particular person."
+        },
+        {
+          question: "What is epidemiology?",
+          answer: "The study of the distribution and determinants of health conditions in populations."
+        },
+        {
+          question: "Define incidence.",
+          answer: "The number of new cases occurring in a population during a specified period."
+        },
+        {
+          question: "What is primary prevention?",
+          answer: "Actions intended to prevent disease before it occurs."
+        },
+        {
+          question: "Define environmental health.",
+          answer: "The study and management of environmental factors affecting health."
+        },
+        {
+          question: "What is occupational health?",
+          answer: "The protection of health and safety in workplaces."
+        },
+        {
+          question: "Explain immunization.",
+          answer: "The process of becoming protected against a disease."
+        },
+        {
+          question: "Why is health education important?",
+          answer: "It helps people understand health issues and make informed decisions."
+        },
+        {
+          question: "What is health equity?",
+          answer: "Fair opportunities for people to achieve good health."
+        }
+      ],
+
+      summary: "Public health protects and improves population wellbeing through disease prevention, epidemiology, environmental health, immunization, research, health education, and effective policies. Cooperation between governments, healthcare professionals, and communities is essential for healthier societies."
+    },
+
+    {
+      id: "medical-ethics",
+      title: "Medical Ethics",
+      faculty: "Medicine",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces students to the ethical principles that guide healthcare professionals. It explores patient rights, confidentiality, informed consent, professional responsibility, honesty, fairness, patient safety, cultural respect, and ethical decision-making in healthcare.",
+
+      objectives: [
+        "Define medical ethics and explain its importance.",
+        "Understand the four major principles of medical ethics.",
+        "Explain patient rights and dignity.",
+        "Understand confidentiality and privacy.",
+        "Explain informed consent.",
+        "Understand professional responsibility and accountability.",
+        "Recognize ethical challenges in healthcare.",
+        "Understand the importance of fairness and respect."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Medical Ethics",
+          explanation: "Medical ethics refers to the moral principles and professional standards that guide decisions and behaviour in healthcare. Healthcare professionals regularly make decisions that affect patients, families, and communities. Ethical principles help them act responsibly, respect human dignity, protect patient rights, and maintain public trust. Ethical conduct is important in hospitals, clinics, laboratories, pharmacies, research institutions, and public health organizations.",
+          keyTerms: [
+            "Medical ethics: Moral principles guiding healthcare decisions and conduct.",
+            "Morality: Beliefs about right and wrong behaviour.",
+            "Professionalism: Behaviour that follows professional standards.",
+            "Human dignity: The inherent value and worth of every person.",
+            "Ethical decision: A decision guided by moral and professional principles."
+          ],
+          example: "A healthcare professional treats every patient respectfully regardless of social or financial background.",
+          activity: "Explain five reasons medical ethics is important in healthcare.",
+          questions: [
+            {
+              question: "What is medical ethics?",
+              answer: "Moral principles guiding healthcare decisions and conduct."
+            },
+            {
+              question: "Why is medical ethics important?",
+              answer: "It protects patient rights, promotes responsible behaviour, and builds public trust."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: The Four Major Principles of Medical Ethics",
+          explanation: "Four widely recognized principles guide many healthcare decisions. Autonomy means respecting a patient's right to make informed decisions. Beneficence means acting to promote the patient's wellbeing. Non-maleficence means avoiding unnecessary harm. Justice means treating people fairly and distributing healthcare resources appropriately. These principles may sometimes conflict, so healthcare professionals must carefully consider the circumstances and relevant professional standards.",
+          keyTerms: [
+            "Autonomy: Respecting a person's informed choices.",
+            "Beneficence: Acting to promote wellbeing.",
+            "Non-maleficence: Avoiding unnecessary harm.",
+            "Justice: Fairness in treatment and resource distribution.",
+            "Ethical principle: A standard that guides responsible decisions."
+          ],
+          example: "Respecting a patient's informed decision demonstrates autonomy, while providing appropriate support demonstrates beneficence.",
+          activity: "Write one practical healthcare example for each of the four ethical principles.",
+          questions: [
+            {
+              question: "What is autonomy?",
+              answer: "Respecting a person's informed choices."
+            },
+            {
+              question: "What is beneficence?",
+              answer: "Acting to promote wellbeing."
+            },
+            {
+              question: "What is non-maleficence?",
+              answer: "Avoiding unnecessary harm."
+            },
+            {
+              question: "What is justice?",
+              answer: "Fairness in treatment and resource distribution."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Patient Rights and Human Dignity",
+          explanation: "Patients have rights that protect their dignity and wellbeing. These include respectful treatment, privacy, understandable information, participation in healthcare decisions, and protection from discrimination. Healthcare professionals should consider patients' cultural backgrounds, personal beliefs, and individual circumstances. Patient rights must be respected in accordance with applicable laws and professional standards.",
+          keyTerms: [
+            "Patient rights: Standards that protect people receiving healthcare.",
+            "Dignity: The inherent value and worth of every person.",
+            "Discrimination: Unfair treatment based on personal characteristics or circumstances.",
+            "Respect: Recognition of another person's value and rights.",
+            "Equality: Providing equal recognition and protection under relevant standards."
+          ],
+          example: "A healthcare professional provides respectful communication to patients from different backgrounds.",
+          activity: "List eight rights that help protect patients in healthcare settings.",
+          questions: [
+            {
+              question: "Why are patient rights important?",
+              answer: "They protect patients' dignity, safety, privacy, and participation in healthcare decisions."
+            },
+            {
+              question: "What is discrimination?",
+              answer: "Unfair treatment based on personal characteristics or circumstances."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Confidentiality and Patient Privacy",
+          explanation: "Confidentiality means protecting private information shared by patients during healthcare. Medical information should only be accessed or shared by authorized people for legitimate purposes. Privacy includes protecting personal conversations, records, and information. Healthcare professionals must follow applicable data protection laws and institutional policies. Information may sometimes need to be disclosed under specific legal or safety requirements, which should be handled through appropriate professional channels.",
+          keyTerms: [
+            "Confidentiality: Protection of private information.",
+            "Privacy: A person's right to control access to personal matters.",
+            "Medical record: An organized record of relevant healthcare information.",
+            "Data protection: Measures used to protect personal information.",
+            "Authorization: Official permission to perform an action."
+          ],
+          example: "A healthcare worker avoids discussing a patient's private medical information in a public place.",
+          activity: "Identify five ways healthcare institutions can protect patient confidentiality.",
+          questions: [
+            {
+              question: "What is confidentiality?",
+              answer: "Protection of private information."
+            },
+            {
+              question: "Why should medical records be protected?",
+              answer: "To maintain patient privacy, trust, and compliance with applicable rules."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Informed Consent and Patient Autonomy",
+          explanation: "Informed consent is a voluntary agreement made after a person receives understandable information about a proposed healthcare intervention. Information may include its purpose, potential benefits, possible risks, and available alternatives. Patients should have an opportunity to ask questions before making decisions. Consent must be obtained according to applicable laws and professional requirements. A person's ability to make a particular decision may require assessment under relevant standards.",
+          keyTerms: [
+            "Informed consent: Voluntary agreement after receiving understandable information.",
+            "Voluntary: Made freely without inappropriate pressure.",
+            "Risk: The possibility of an unwanted outcome.",
+            "Alternative: Another available option.",
+            "Decision-making capacity: Ability to make a particular decision under applicable standards."
+          ],
+          example: "A qualified professional explains a proposed procedure and gives the patient an opportunity to ask questions.",
+          activity: "Explain five important elements of informed consent.",
+          questions: [
+            {
+              question: "What is informed consent?",
+              answer: "Voluntary agreement after receiving understandable information."
+            },
+            {
+              question: "Why should patients receive understandable information?",
+              answer: "So they can make informed decisions about their healthcare."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Professional Responsibility and Accountability",
+          explanation: "Healthcare professionals have responsibilities towards patients, colleagues, institutions, and society. Professional responsibility includes honesty, competence, punctuality, respect, confidentiality, and following approved standards. Accountability means accepting responsibility for one's decisions and actions. Professionals should recognize the limits of their knowledge and seek guidance when necessary. They must never claim qualifications or competencies they do not possess.",
+          keyTerms: [
+            "Responsibility: A duty to perform expected tasks properly.",
+            "Accountability: Taking responsibility for one's actions and decisions.",
+            "Competence: Having the required knowledge and ability for a task.",
+            "Integrity: Being honest and following moral principles.",
+            "Professional standard: An accepted requirement for professional conduct."
+          ],
+          example: "A healthcare professional recognizes when a task is outside their competence and seeks appropriate supervision.",
+          activity: "List seven qualities of a responsible healthcare professional.",
+          questions: [
+            {
+              question: "What is accountability?",
+              answer: "Taking responsibility for one's actions and decisions."
+            },
+            {
+              question: "What should a professional do when a task is outside their competence?",
+              answer: "Seek appropriate guidance or supervision from a qualified professional."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Ethical Challenges and Decision-Making",
+          explanation: "Ethical challenges occur when healthcare decisions involve competing values, responsibilities, or interests. Examples include disagreements about treatment choices, privacy concerns, limited resources, and communication with families. Ethical decision-making involves identifying the problem, gathering relevant information, considering patient rights, applying ethical principles, consulting appropriate professionals, and following applicable laws and policies. Difficult cases may require an ethics committee or senior professional guidance.",
+          keyTerms: [
+            "Ethical dilemma: A situation involving difficult competing ethical considerations.",
+            "Decision-making: The process of choosing between available options.",
+            "Consultation: Seeking advice from an appropriate professional.",
+            "Ethics committee: A group that supports the consideration of ethical issues.",
+            "Policy: An official rule or guideline."
+          ],
+          example: "A healthcare team seeks appropriate guidance when a patient's preferences and other healthcare responsibilities create an ethical disagreement.",
+          activity: "Describe three ethical challenges that may occur in a healthcare environment and explain how professionals should approach them.",
+          questions: [
+            {
+              question: "What is an ethical dilemma?",
+              answer: "A situation involving difficult competing ethical considerations."
+            },
+            {
+              question: "Why is consultation important in difficult ethical cases?",
+              answer: "It helps professionals consider relevant information, standards, and responsibilities."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Cultural Respect, Fairness, and Professional Trust",
+          explanation: "Healthcare professionals serve people with different cultures, languages, beliefs, and life experiences. Cultural respect means recognizing these differences without discrimination. Fairness requires that patients receive appropriate consideration based on their healthcare needs rather than wealth, status, or personal relationships. Trust develops when professionals communicate honestly, protect privacy, act consistently, and respect patient choices. These values support better relationships between healthcare workers and communities.",
+          keyTerms: [
+            "Cultural respect: Recognition of different cultural backgrounds and beliefs.",
+            "Fairness: Treating people justly and without improper discrimination.",
+            "Trust: Confidence in another person's honesty and reliability.",
+            "Inclusion: Ensuring people are treated with respect and given fair opportunities.",
+            "Professional communication: Clear and respectful communication in a professional setting."
+          ],
+          example: "A healthcare worker makes reasonable communication arrangements for a patient who speaks a different language.",
+          activity: "Explain five ways healthcare professionals can build trust with patients.",
+          questions: [
+            {
+              question: "What is cultural respect?",
+              answer: "Recognition of different cultural backgrounds and beliefs."
+            },
+            {
+              question: "Why is fairness important in healthcare?",
+              answer: "It helps ensure people receive appropriate consideration without improper discrimination."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define medical ethics.",
+          answer: "Moral principles guiding healthcare decisions and conduct."
+        },
+        {
+          question: "Name the four major principles of medical ethics.",
+          answer: "Autonomy, beneficence, non-maleficence, and justice."
+        },
+        {
+          question: "Explain autonomy.",
+          answer: "Respecting a person's informed choices."
+        },
+        {
+          question: "What is beneficence?",
+          answer: "Acting to promote wellbeing."
+        },
+        {
+          question: "Define confidentiality.",
+          answer: "Protection of private information."
+        },
+        {
+          question: "What is informed consent?",
+          answer: "Voluntary agreement after receiving understandable information."
+        },
+        {
+          question: "Explain accountability.",
+          answer: "Taking responsibility for one's actions and decisions."
+        },
+        {
+          question: "What is an ethical dilemma?",
+          answer: "A situation involving difficult competing ethical considerations."
+        },
+        {
+          question: "Why is cultural respect important in healthcare?",
+          answer: "It promotes respectful communication and reduces discrimination."
+        },
+        {
+          question: "Mention five qualities of professional healthcare conduct.",
+          answer: "Honesty, integrity, respect, competence, and accountability."
+        }
+      ],
+
+      summary: "Medical ethics provides the moral and professional foundation for responsible healthcare. Its major principles include autonomy, beneficence, non-maleficence, and justice. Patient rights, confidentiality, informed consent, accountability, fairness, and cultural respect help protect patients and strengthen trust in healthcare."
+    },
+
+    {
+      id: "introduction-to-pharmacy",
+      title: "Introduction to Pharmacy",
+      faculty: "Pharmacy",
+      level: "Beginner",
+      duration: "6 Lessons",
+
+      description: "This course introduces students to pharmacy as a healthcare profession and scientific discipline. It explains the history of pharmacy, the responsibilities of pharmacists, medicine classification, pharmaceutical services, medication safety, and the importance of professional ethics. It provides foundational knowledge without teaching students to prescribe or dispense medicines independently.",
+
+      objectives: [
+        "Define pharmacy and explain its importance.",
+        "Understand the history and development of pharmacy.",
+        "Identify the responsibilities of pharmacists.",
+        "Understand the major branches of pharmacy.",
+        "Recognize different categories of medicines.",
+        "Understand the importance of medication safety.",
+        "Explain the relationship between pharmacy and public health."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Meaning and Importance of Pharmacy",
+          explanation: "Pharmacy is a health science and profession concerned with medicines, including their development, preparation, quality, storage, distribution, and appropriate use. Pharmacy connects pharmaceutical science with patient care. Pharmacists help ensure that medicines are used safely and appropriately within their professional responsibilities. Pharmacy also contributes to disease prevention, health education, and public health.",
+          keyTerms: [
+            "Pharmacy: The health science and profession concerned with medicines.",
+            "Medicine: A substance or preparation used for medical purposes.",
+            "Pharmaceutical science: Scientific study of medicines and related substances.",
+            "Medication safety: Practices that reduce risks associated with medicines.",
+            "Pharmacist: A registered healthcare professional trained in pharmacy."
+          ],
+          example: "A pharmacist provides approved information about a medicine and helps patients understand its safe use.",
+          activity: "Explain five reasons pharmacy is important to healthcare.",
+          questions: [
+            {
+              question: "What is pharmacy?",
+              answer: "The health science and profession concerned with medicines."
+            },
+            {
+              question: "Who is a pharmacist?",
+              answer: "A registered healthcare professional trained in pharmacy."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: History and Development of Pharmacy",
+          explanation: "Pharmacy has developed over many centuries. Early societies used natural substances for health-related purposes. Over time, scientific discoveries improved the understanding of medicines, their ingredients, effects, and quality. Modern pharmacy combines chemistry, biology, pharmacology, technology, and patient care. The profession now includes community pharmacy, hospital pharmacy, pharmaceutical research, manufacturing, and regulatory services.",
+          keyTerms: [
+            "History of pharmacy: Study of how pharmacy developed over time.",
+            "Traditional medicine: Health practices and knowledge developed within cultural traditions.",
+            "Modern pharmacy: Pharmacy based on contemporary scientific knowledge and professional standards.",
+            "Pharmaceutical industry: Organizations involved in medicine development and production.",
+            "Innovation: Introduction of improved methods, products, or ideas."
+          ],
+          example: "Scientific advances in chemistry helped improve the identification and quality control of pharmaceutical ingredients.",
+          activity: "Write a short timeline describing five important stages in the development of pharmacy.",
+          questions: [
+            {
+              question: "How has pharmacy developed?",
+              answer: "It has progressed from traditional knowledge to a modern science-based healthcare profession."
+            },
+            {
+              question: "Mention three fields that support modern pharmacy.",
+              answer: "Chemistry, biology, and pharmacology."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Roles and Responsibilities of Pharmacists",
+          explanation: "Pharmacists have important responsibilities in healthcare. These may include reviewing prescriptions within their professional scope, providing approved medicine information, supporting medication safety, monitoring medicine-related concerns, maintaining appropriate records, and educating patients. Pharmacists also collaborate with doctors, nurses, and other healthcare professionals. Their responsibilities depend on their training, registration, and applicable regulations.",
+          keyTerms: [
+            "Prescription: An authorized instruction for supplying or using a medicine.",
+            "Dispensing: The professional process of supplying prescribed medicines.",
+            "Patient counselling: Providing relevant information to help patients understand their medicines.",
+            "Medication review: Professional assessment of a person's medicines.",
+            "Collaboration: Working with other professionals towards a shared goal."
+          ],
+          example: "A pharmacist checks relevant prescription information and communicates any concern through appropriate professional channels.",
+          activity: "List six responsibilities of a pharmacist in a healthcare setting.",
+          questions: [
+            {
+              question: "Mention three responsibilities of a pharmacist.",
+              answer: "Medicine information, medication safety, and professional dispensing services."
+            },
+            {
+              question: "Why do pharmacists collaborate with other healthcare professionals?",
+              answer: "To support coordinated and safe patient care."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Major Branches of Pharmacy",
+          explanation: "Pharmacy has several branches. Community pharmacy provides medicine-related services to the public. Hospital pharmacy supports medicine management within healthcare facilities. Industrial pharmacy focuses on pharmaceutical manufacturing and quality. Clinical pharmacy involves professional pharmaceutical care in clinical settings. Regulatory pharmacy focuses on standards governing medicines. Research pharmacy contributes to the discovery and development of new pharmaceutical products.",
+          keyTerms: [
+            "Community pharmacy: Pharmacy services provided to the public.",
+            "Hospital pharmacy: Pharmacy services within hospitals and healthcare facilities.",
+            "Industrial pharmacy: Pharmaceutical manufacturing and related processes.",
+            "Clinical pharmacy: Pharmacy practice focused on patient care and medicine use.",
+            "Regulatory pharmacy: Activities concerned with medicine standards and regulation.",
+            "Pharmaceutical research: Scientific investigation involving medicines."
+          ],
+          example: "A hospital pharmacist supports medicine management as part of a hospital healthcare team.",
+          activity: "Identify six branches of pharmacy and explain their general functions.",
+          questions: [
+            {
+              question: "What is industrial pharmacy?",
+              answer: "The branch concerned with pharmaceutical manufacturing and related processes."
+            },
+            {
+              question: "What is community pharmacy?",
+              answer: "Pharmacy services provided to the public."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Medicines and Their Classification",
+          explanation: "Medicines can be classified according to their purpose, ingredients, formulation, and legal status. Examples of broad therapeutic categories include pain-relieving medicines, antibiotics, vaccines, medicines used for allergies, and medicines used for cardiovascular conditions. Medicines may also be described by their dosage form, such as tablets, capsules, liquids, creams, or injections. Their use must follow approved guidance and the advice of qualified healthcare professionals.",
+          keyTerms: [
+            "Medicine classification: Grouping medicines according to relevant characteristics.",
+            "Dosage form: The physical form in which a medicine is prepared.",
+            "Tablet: A solid dosage form.",
+            "Capsule: A medicine preparation enclosed in a shell.",
+            "Antibiotic: A medicine used against certain bacterial infections.",
+            "Vaccine: A preparation that helps the immune system develop protection."
+          ],
+          example: "A tablet and a liquid preparation may contain the same active ingredient but have different dosage forms.",
+          activity: "Create a table showing ten medicine categories or dosage forms and their general descriptions.",
+          questions: [
+            {
+              question: "What is a dosage form?",
+              answer: "The physical form in which a medicine is prepared."
+            },
+            {
+              question: "What is an antibiotic?",
+              answer: "A medicine used against certain bacterial infections."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Pharmacy, Public Health, and Professional Ethics",
+          explanation: "Pharmacy contributes to public health through medicine safety, vaccination services where authorized, health education, responsible medicine supply, and support for disease prevention. Professional ethics requires pharmacists to protect confidentiality, act honestly, avoid discrimination, maintain competence, and follow applicable laws. Medicines should only be supplied and used according to authorized professional requirements. Students must not independently prescribe, dispense, or recommend medicines.",
+          keyTerms: [
+            "Public health: Protection and improvement of population health.",
+            "Professional ethics: Moral principles guiding professional behaviour.",
+            "Confidentiality: Protection of private information.",
+            "Medicine regulation: Rules governing medicine quality, safety, and supply.",
+            "Professional competence: Knowledge and skills required for authorized practice."
+          ],
+          example: "A pharmacist provides reliable medicine-safety education and follows professional requirements when supplying medicines.",
+          activity: "Explain five ways pharmacy contributes to public health.",
+          questions: [
+            {
+              question: "How does pharmacy support public health?",
+              answer: "Through medicine safety, health education, responsible medicine supply, and authorized prevention services."
+            },
+            {
+              question: "Why is professional ethics important in pharmacy?",
+              answer: "It promotes responsible practice, protects patients, and supports public trust."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define pharmacy.",
+          answer: "The health science and profession concerned with medicines."
+        },
+        {
+          question: "Who is a pharmacist?",
+          answer: "A registered healthcare professional trained in pharmacy."
+        },
+        {
+          question: "Mention three fields that support modern pharmacy.",
+          answer: "Chemistry, biology, and pharmacology."
+        },
+        {
+          question: "Mention four responsibilities of pharmacists.",
+          answer: "Medicine information, medication safety, professional dispensing, and patient education."
+        },
+        {
+          question: "What is community pharmacy?",
+          answer: "Pharmacy services provided to the public."
+        },
+        {
+          question: "Define industrial pharmacy.",
+          answer: "The branch concerned with pharmaceutical manufacturing and related processes."
+        },
+        {
+          question: "What is a dosage form?",
+          answer: "The physical form in which a medicine is prepared."
+        },
+        {
+          question: "What is an antibiotic?",
+          answer: "A medicine used against certain bacterial infections."
+        },
+        {
+          question: "Why is medication safety important?",
+          answer: "It helps reduce medicine-related risks and protects patients."
+        },
+        {
+          question: "Explain the importance of pharmacy ethics.",
+          answer: "It promotes responsible practice, protects patients, and supports public trust."
+        }
+      ],
+
+      summary: "Pharmacy is an important healthcare science and profession concerned with medicines and their appropriate use. Its branches include community, hospital, clinical, industrial, regulatory, and research pharmacy. Pharmacists contribute to patient care, medicine safety, public health, and professional education."
+    },
+
+    {
+      id: "pharmaceutical-science",
+      title: "Pharmaceutical Science",
+      faculty: "Pharmacy",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces the scientific foundations of pharmaceutical science. Students explore pharmaceutical chemistry, pharmaceutics, drug formulation concepts, medicine quality, manufacturing principles, packaging, storage, and pharmaceutical research. The course provides general academic knowledge and does not authorize students to manufacture, prepare, or supply medicines.",
+
+      objectives: [
+        "Define pharmaceutical science.",
+        "Understand the relationship between chemistry and medicines.",
+        "Identify the major areas of pharmaceutical science.",
+        "Understand basic pharmaceutical formulation concepts.",
+        "Explain the importance of medicine quality control.",
+        "Understand pharmaceutical manufacturing principles.",
+        "Recognize the importance of packaging and storage.",
+        "Describe the role of pharmaceutical research."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Pharmaceutical Science",
+          explanation: "Pharmaceutical science is the scientific study of medicines and the processes involved in their discovery, development, formulation, production, evaluation, and use. It combines chemistry, biology, physics, and other scientific disciplines. Pharmaceutical scientists investigate how medicines are designed, how their quality is maintained, and how scientific evidence supports their safe and effective use.",
+          keyTerms: [
+            "Pharmaceutical science: Scientific study of medicines.",
+            "Drug development: Scientific process of developing a potential medicine.",
+            "Formulation: Scientific design of a medicine's composition and dosage form.",
+            "Quality assurance: Organized activities that help ensure quality standards are met.",
+            "Research: Systematic investigation to develop knowledge."
+          ],
+          example: "Scientists study the properties of pharmaceutical ingredients before developing a medicine formulation.",
+          activity: "Explain the meaning of pharmaceutical science and identify five scientific disciplines that contribute to it.",
+          questions: [
+            {
+              question: "What is pharmaceutical science?",
+              answer: "The scientific study of medicines and their discovery, development, formulation, production, and evaluation."
+            },
+            {
+              question: "Mention three sciences that support pharmaceutical science.",
+              answer: "Chemistry, biology, and physics."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Pharmaceutical Chemistry",
+          explanation: "Pharmaceutical chemistry applies chemical principles to the study of medicines. It examines the structures, properties, composition, and chemical behaviour of pharmaceutical substances. Understanding chemical properties helps scientists investigate medicine stability, purity, compatibility, and quality. Pharmaceutical chemistry also contributes to the discovery and improvement of potential medicines.",
+          keyTerms: [
+            "Chemical structure: Arrangement of atoms in a substance.",
+            "Molecule: A group of atoms chemically bonded together.",
+            "Active pharmaceutical ingredient: The ingredient responsible for the intended pharmaceutical activity.",
+            "Purity: The extent to which a substance is free from unwanted materials.",
+            "Stability: The ability of a substance to maintain its required properties over time."
+          ],
+          example: "Pharmaceutical scientists study chemical structures to understand how different substances behave under specified conditions.",
+          activity: "Write short explanations of chemical structure, molecule, purity, and stability.",
+          questions: [
+            {
+              question: "What is pharmaceutical chemistry?",
+              answer: "The application of chemistry to the study and development of medicines."
+            },
+            {
+              question: "What is an active pharmaceutical ingredient?",
+              answer: "The ingredient responsible for the intended pharmaceutical activity."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Pharmaceutics and Dosage Forms",
+          explanation: "Pharmaceutics is the branch of pharmaceutical science concerned with converting pharmaceutical substances into suitable dosage forms. Dosage forms are designed to support accurate, consistent, and appropriate medicine delivery. Common examples include tablets, capsules, oral liquids, creams, ointments, and injections. The selection of a dosage form depends on scientific, patient-related, and regulatory considerations.",
+          keyTerms: [
+            "Pharmaceutics: Science of designing and developing medicine dosage forms.",
+            "Dosage form: Physical form in which a medicine is presented.",
+            "Tablet: A solid medicine preparation.",
+            "Capsule: A preparation enclosed in a shell.",
+            "Suspension: A liquid preparation containing dispersed particles.",
+            "Emulsion: A mixture of liquids that do not normally mix."
+          ],
+          example: "A pharmaceutical product may be developed as a tablet or liquid depending on its scientific properties and intended use.",
+          activity: "Create a table of six dosage forms and describe each one.",
+          questions: [
+            {
+              question: "What is pharmaceutics?",
+              answer: "The science concerned with designing and developing medicine dosage forms."
+            },
+            {
+              question: "Mention four examples of dosage forms.",
+              answer: "Tablets, capsules, oral liquids, and creams."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Pharmaceutical Ingredients and Excipients",
+          explanation: "A pharmaceutical product may contain an active pharmaceutical ingredient and other materials called excipients. Excipients are included for specific formulation purposes, such as supporting stability, consistency, appearance, or manufacturing quality. Excipients are selected through scientific evaluation and must meet applicable quality and safety requirements. The final formulation is assessed to ensure that its components are suitable for the intended product.",
+          keyTerms: [
+            "Active ingredient: Component responsible for the intended pharmaceutical activity.",
+            "Excipient: An ingredient included for a supporting formulation function.",
+            "Binder: An excipient used to support cohesion in certain solid formulations.",
+            "Disintegrant: An excipient that helps a suitable tablet break apart.",
+            "Preservative: A substance used in certain products to control microbial growth.",
+            "Formulation component: Any material included in a pharmaceutical formulation."
+          ],
+          example: "A tablet formulation may contain an active ingredient and excipients that support its physical quality.",
+          activity: "Explain the difference between an active ingredient and an excipient.",
+          questions: [
+            {
+              question: "What is an excipient?",
+              answer: "An ingredient included in a pharmaceutical formulation for a supporting function."
+            },
+            {
+              question: "Why are excipients used?",
+              answer: "They support properties such as stability, consistency, appearance, and manufacturing quality."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Pharmaceutical Manufacturing",
+          explanation: "Pharmaceutical manufacturing involves producing medicines under controlled conditions and approved quality standards. It includes material evaluation, production planning, equipment qualification, process monitoring, documentation, packaging, and quality testing. Good Manufacturing Practice provides important principles for maintaining product quality and reducing contamination, errors, and inconsistencies. Pharmaceutical manufacturing must be carried out by appropriately qualified and authorized organizations.",
+          keyTerms: [
+            "Manufacturing: Organized production of goods.",
+            "Good Manufacturing Practice: Standards and principles for pharmaceutical production.",
+            "Batch: A defined quantity of a product produced under specified conditions.",
+            "Documentation: Recorded information about manufacturing activities.",
+            "Contamination: Unwanted introduction of substances or microorganisms.",
+            "Process control: Monitoring activities to maintain required production conditions."
+          ],
+          example: "A pharmaceutical manufacturer maintains records showing how each production batch was made and evaluated.",
+          activity: "Describe five general stages involved in pharmaceutical manufacturing.",
+          questions: [
+            {
+              question: "What is pharmaceutical manufacturing?",
+              answer: "The controlled production of medicines under approved quality standards."
+            },
+            {
+              question: "What is Good Manufacturing Practice?",
+              answer: "A set of standards and principles designed to support pharmaceutical product quality."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Pharmaceutical Quality Control",
+          explanation: "Quality control involves testing and evaluating pharmaceutical materials and products against established specifications. It helps identify whether products meet required standards for identity, strength, purity, performance, and other quality characteristics. Quality control works together with quality assurance. Quality assurance focuses on the overall systems and processes used to maintain quality, while quality control focuses on evaluation and testing.",
+          keyTerms: [
+            "Quality control: Testing and evaluation against quality specifications.",
+            "Quality assurance: Systems designed to provide confidence that quality requirements are met.",
+            "Specification: An established requirement used to evaluate a product.",
+            "Identity testing: Evaluation used to establish the identity of a material.",
+            "Purity testing: Evaluation of unwanted substances or impurities.",
+            "Compliance: Meeting applicable requirements and standards."
+          ],
+          example: "A quality-control laboratory evaluates pharmaceutical samples using approved testing methods.",
+          activity: "Compare quality assurance and quality control using five differences.",
+          questions: [
+            {
+              question: "What is quality control?",
+              answer: "Testing and evaluating materials or products against established specifications."
+            },
+            {
+              question: "What is the difference between quality assurance and quality control?",
+              answer: "Quality assurance focuses on systems that maintain quality, while quality control focuses on testing and evaluation."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Pharmaceutical Packaging and Storage",
+          explanation: "Packaging protects pharmaceutical products from environmental and physical factors that may affect their quality. It can also provide identification, instructions, batch information, and expiry information. Storage requirements depend on the characteristics of each product and its approved specifications. Temperature, humidity, light, and packaging conditions may influence product stability. Pharmaceutical products should be stored and transported according to their authorized requirements.",
+          keyTerms: [
+            "Packaging: Materials and systems used to contain and protect a product.",
+            "Primary packaging: Packaging that directly contains the pharmaceutical product.",
+            "Secondary packaging: Additional packaging surrounding the primary package.",
+            "Shelf life: The approved period during which a product is expected to meet specifications.",
+            "Expiry date: The date marking the end of the approved product validity period.",
+            "Storage condition: Environmental requirements for maintaining product quality."
+          ],
+          example: "A medicine label may state specific storage conditions that help preserve its quality.",
+          activity: "Explain five functions of pharmaceutical packaging.",
+          questions: [
+            {
+              question: "Why is pharmaceutical packaging important?",
+              answer: "It protects products and provides important identification and product information."
+            },
+            {
+              question: "What is shelf life?",
+              answer: "The approved period during which a product is expected to meet its specifications."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Pharmaceutical Research and Innovation",
+          explanation: "Pharmaceutical research develops scientific knowledge about medicines and healthcare products. Research may investigate potential pharmaceutical substances, formulation properties, product quality, stability, and medicine performance. The development of a new medicine involves several stages of laboratory investigation, evaluation, clinical research, regulatory review, and monitoring. Research must follow ethical standards, scientific methods, and applicable regulations.",
+          keyTerms: [
+            "Pharmaceutical research: Scientific investigation involving medicines.",
+            "Innovation: Development of new or improved scientific approaches.",
+            "Preclinical research: Research conducted before studies involving human participants.",
+            "Clinical research: Scientific research involving human participants under approved ethical and regulatory conditions.",
+            "Regulatory review: Assessment by an authorized regulatory body.",
+            "Evidence: Information obtained through systematic investigation."
+          ],
+          example: "Researchers may investigate whether a new pharmaceutical formulation maintains its quality under specified conditions.",
+          activity: "Write an essay explaining the importance of pharmaceutical research and innovation.",
+          questions: [
+            {
+              question: "What is pharmaceutical research?",
+              answer: "Scientific investigation aimed at improving knowledge about medicines and pharmaceutical products."
+            },
+            {
+              question: "Why is ethical approval important in clinical research?",
+              answer: "It helps protect participants and ensures research follows accepted ethical standards."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define pharmaceutical science.",
+          answer: "The scientific study of medicines and their development, formulation, production, and evaluation."
+        },
+        {
+          question: "Mention four scientific disciplines that support pharmaceutical science.",
+          answer: "Chemistry, biology, physics, and pharmacology."
+        },
+        {
+          question: "What is pharmaceutical chemistry?",
+          answer: "The application of chemistry to the study and development of medicines."
+        },
+        {
+          question: "Define pharmaceutics.",
+          answer: "The science concerned with designing and developing medicine dosage forms."
+        },
+        {
+          question: "What is an excipient?",
+          answer: "An ingredient included in a pharmaceutical formulation for a supporting function."
+        },
+        {
+          question: "What is Good Manufacturing Practice?",
+          answer: "Standards and principles designed to support pharmaceutical manufacturing quality."
+        },
+        {
+          question: "Explain quality control.",
+          answer: "Testing and evaluating pharmaceutical materials and products against established specifications."
+        },
+        {
+          question: "State three functions of pharmaceutical packaging.",
+          answer: "Protection, identification, and provision of product information."
+        },
+        {
+          question: "Define shelf life.",
+          answer: "The approved period during which a product is expected to meet its specifications."
+        },
+        {
+          question: "Why is pharmaceutical research important?",
+          answer: "It develops scientific knowledge and supports the discovery and improvement of pharmaceutical products."
+        }
+      ],
+
+      summary: "Pharmaceutical science combines several scientific disciplines to support the discovery, development, formulation, production, evaluation, and quality management of medicines. Its major areas include pharmaceutical chemistry, pharmaceutics, manufacturing, quality control, packaging, storage, and research. Professional pharmaceutical activities require appropriate education, authorization, and compliance with applicable regulations."
+    },
+
+    {
+      id: "drug-safety-education",
+      title: "Drug Safety Education",
+      faculty: "Pharmacy",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces the principles of medicine safety and responsible medicine use. Students learn about medicine-related risks, adverse reactions, medication errors, medicine labels, safe storage, pharmacovigilance, and the responsibilities of healthcare professionals. It is an educational course and does not authorize students to prescribe, recommend, or administer medicines.",
+
+      objectives: [
+        "Define drug safety and explain its importance.",
+        "Understand the concept of adverse drug reactions.",
+        "Identify common categories of medication errors.",
+        "Understand the importance of medicine labels.",
+        "Recognize factors that can affect medicine safety.",
+        "Explain pharmacovigilance.",
+        "Understand safe medicine storage principles.",
+        "Recognize the importance of professional supervision."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Drug Safety",
+          explanation: "Drug safety refers to the principles and activities used to reduce risks associated with medicines. Every medicine must be evaluated for quality, safety, and effectiveness before it is approved for appropriate use. However, no medicine is completely free from risk. Healthcare professionals and regulatory organizations monitor medicine safety throughout its use. Drug safety education helps people understand the importance of following authorized instructions and reporting medicine-related concerns.",
+          keyTerms: [
+            "Drug safety: Practices used to reduce risks associated with medicines.",
+            "Medicine risk: The possibility of unwanted effects or harm associated with a medicine.",
+            "Benefit-risk assessment: Evaluation of expected benefits against possible risks.",
+            "Medicine monitoring: Observation and evaluation of medicine safety.",
+            "Patient safety: Prevention and reduction of avoidable harm in healthcare."
+          ],
+          example: "A healthcare professional reviews available medicine information and considers possible risks before making an authorized treatment decision.",
+          activity: "Explain five reasons why drug safety is important in healthcare.",
+          questions: [
+            {
+              question: "What is drug safety?",
+              answer: "The principles and activities used to reduce risks associated with medicines."
+            },
+            {
+              question: "Are all medicines completely free from risk?",
+              answer: "No. Medicines may have risks and unwanted effects."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Adverse Drug Reactions",
+          explanation: "An adverse drug reaction is an unwanted and harmful response associated with the use of a medicine. Reactions can differ in severity, frequency, and nature. Some may be predictable from a medicine's known properties, while others may be unexpected. The possibility of an adverse reaction depends on several factors, including the medicine, the individual, and relevant health circumstances. Suspected serious reactions should be assessed by qualified healthcare professionals.",
+          keyTerms: [
+            "Adverse drug reaction: An unwanted harmful response associated with a medicine.",
+            "Side effect: An additional effect associated with a medicine.",
+            "Serious adverse reaction: A reaction that meets established seriousness criteria.",
+            "Allergy: An immune-system reaction to a substance.",
+            "Hypersensitivity: An exaggerated response to a substance.",
+            "Monitoring: Ongoing observation for changes or unwanted effects."
+          ],
+          example: "A person who experiences an unexpected reaction after receiving a medicine should seek assessment from a qualified healthcare professional.",
+          activity: "Differentiate between an adverse drug reaction, a side effect, and an allergic reaction.",
+          questions: [
+            {
+              question: "What is an adverse drug reaction?",
+              answer: "An unwanted harmful response associated with the use of a medicine."
+            },
+            {
+              question: "Who should assess a suspected serious medicine reaction?",
+              answer: "A qualified healthcare professional."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Medication Errors",
+          explanation: "A medication error is a preventable event that may lead to inappropriate medicine use or patient harm. Errors can occur during prescribing, documentation, dispensing, administration, or monitoring. Contributing factors may include unclear communication, incomplete information, similar medicine names, interruptions, and inadequate procedures. Healthcare organizations use reporting systems, staff education, clear documentation, and safety checks to reduce these errors.",
+          keyTerms: [
+            "Medication error: A preventable event involving inappropriate medicine use.",
+            "Prescribing error: An error occurring during the prescribing process.",
+            "Dispensing error: An error occurring during the supply of a medicine.",
+            "Administration error: An error occurring during medicine administration.",
+            "Documentation: Accurate recording of relevant information.",
+            "Patient identification: Process of confirming the correct patient's identity."
+          ],
+          example: "A hospital introduces clear documentation procedures to reduce misunderstandings between healthcare professionals.",
+          activity: "Identify five possible causes of medication errors and suggest general prevention measures.",
+          questions: [
+            {
+              question: "What is a medication error?",
+              answer: "A preventable event that may lead to inappropriate medicine use or patient harm."
+            },
+            {
+              question: "Mention three factors that may contribute to medication errors.",
+              answer: "Poor communication, incomplete information, and interruptions."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Understanding Medicine Labels",
+          explanation: "Medicine labels provide important information about pharmaceutical products. They may contain the product name, active ingredient, strength, dosage form, manufacturer, batch number, expiry date, storage instructions, and approved directions. Understanding labels helps authorized professionals identify products and communicate accurate information. Patients should not guess how to use a medicine when information is unclear. They should seek clarification from a qualified professional.",
+          keyTerms: [
+            "Medicine label: Information printed on a medicine package.",
+            "Active ingredient: Component responsible for the intended pharmaceutical activity.",
+            "Strength: Amount of active ingredient expressed according to the product specification.",
+            "Batch number: Identifier assigned to a production batch.",
+            "Expiry date: Date marking the end of the approved validity period.",
+            "Manufacturer: Organization responsible for producing a pharmaceutical product."
+          ],
+          example: "A medicine package may display its product name, strength, batch number, and expiry date.",
+          activity: "Draw a sample medicine package and identify ten types of information commonly found on its label. Use a fictional product for the exercise.",
+          questions: [
+            {
+              question: "What is the purpose of a medicine label?",
+              answer: "To provide important product identification, quality, storage, and use information."
+            },
+            {
+              question: "What is a batch number?",
+              answer: "An identifier assigned to a production batch."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Factors Affecting Medicine Safety",
+          explanation: "Medicine safety can be influenced by several factors, including age, health conditions, allergies, other medicines, product quality, and individual differences. Environmental factors such as unsuitable storage may also affect product quality. Healthcare professionals consider relevant information before making decisions about medicine use. Accurate medical histories and honest communication help reduce avoidable risks.",
+          keyTerms: [
+            "Contraindication: A condition or factor that makes a particular treatment inappropriate.",
+            "Drug interaction: An effect that occurs when substances influence one another.",
+            "Allergy history: Information about previous allergic reactions.",
+            "Medical history: Relevant information about a person's health.",
+            "Product quality: The extent to which a product meets established standards.",
+            "Individual variation: Differences in how people respond to substances."
+          ],
+          example: "A healthcare professional reviews a patient's allergy history before making an appropriate medicine-related decision.",
+          activity: "Describe six factors that healthcare professionals may consider when assessing medicine safety.",
+          questions: [
+            {
+              question: "What is a drug interaction?",
+              answer: "An effect that occurs when substances influence one another."
+            },
+            {
+              question: "Why is allergy history important?",
+              answer: "It helps healthcare professionals identify possible allergy-related risks."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Pharmacovigilance and Medicine Reporting",
+          explanation: "Pharmacovigilance is the science and activities concerned with detecting, assessing, understanding, and preventing adverse effects and other medicine-related problems. It supports medicine safety after products enter the market. Healthcare professionals, manufacturers, regulatory authorities, and other approved reporting participants contribute to pharmacovigilance systems. Reporting suspected reactions helps organizations identify possible safety signals and take appropriate action.",
+          keyTerms: [
+            "Pharmacovigilance: Science and activities focused on medicine safety monitoring.",
+            "Safety signal: Information suggesting a possible new medicine-related risk.",
+            "Adverse event: An unwanted medical occurrence following exposure to a medicine, whether or not caused by it.",
+            "Reporting system: Organized process for submitting safety information.",
+            "Regulatory authority: An official organization responsible for regulating medicines.",
+            "Risk management: Activities designed to identify and reduce risks."
+          ],
+          example: "A healthcare professional reports a suspected medicine-related safety concern through an approved reporting system.",
+          activity: "Explain how pharmacovigilance contributes to public health and medicine safety.",
+          questions: [
+            {
+              question: "Define pharmacovigilance.",
+              answer: "The science and activities concerned with detecting, assessing, understanding, and preventing medicine-related problems."
+            },
+            {
+              question: "Why are suspected adverse reactions reported?",
+              answer: "To help identify possible safety signals and improve medicine safety."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Safe Medicine Storage",
+          explanation: "Appropriate medicine storage helps maintain product quality throughout its approved shelf life. Different products may have different storage requirements. Factors such as temperature, moisture, light, packaging integrity, and access by children may be important. Medicines should remain in their original labelled packaging where appropriate and should be stored according to the manufacturer's approved instructions. Damaged, expired, or unidentified products require professional assessment and appropriate handling.",
+          keyTerms: [
+            "Medicine storage: Keeping medicines under specified environmental conditions.",
+            "Temperature control: Maintaining a required temperature range.",
+            "Humidity: Amount of moisture present in the air.",
+            "Packaging integrity: Condition of packaging and its ability to protect the product.",
+            "Shelf life: Approved period during which a product is expected to meet specifications.",
+            "Product degradation: Deterioration in a product's quality."
+          ],
+          example: "A pharmacy follows the storage conditions stated by the manufacturer for each pharmaceutical product.",
+          activity: "Write six general principles of responsible medicine storage.",
+          questions: [
+            {
+              question: "Why is proper medicine storage important?",
+              answer: "It helps maintain medicine quality and protect products from deterioration."
+            },
+            {
+              question: "What factors may affect medicine storage?",
+              answer: "Temperature, moisture, light, and packaging conditions."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Responsibilities and Ethics in Drug Safety",
+          explanation: "Drug safety is a shared responsibility. Pharmacists, doctors, nurses, manufacturers, regulators, and patients all have roles in reducing medicine-related risks. Professionals must work within their training and authorization, maintain accurate records, respect confidentiality, communicate clearly, and report relevant safety concerns. Students must understand that academic knowledge does not replace professional qualification, registration, or authorization.",
+          keyTerms: [
+            "Professional responsibility: Duties expected from a qualified professional.",
+            "Authorization: Official permission to perform a regulated activity.",
+            "Confidentiality: Protection of private information.",
+            "Accountability: Responsibility for professional actions and decisions.",
+            "Ethical practice: Conduct guided by accepted moral and professional standards.",
+            "Teamwork: Cooperation between people working towards a shared objective."
+          ],
+          example: "A healthcare team uses clear communication and approved procedures when responding to a medicine safety concern.",
+          activity: "Explain five ethical responsibilities of healthcare professionals involved in medicine safety.",
+          questions: [
+            {
+              question: "Who shares responsibility for drug safety?",
+              answer: "Healthcare professionals, manufacturers, regulators, and patients all have important roles."
+            },
+            {
+              question: "Why must students work within their level of training?",
+              answer: "To protect patients and comply with professional and legal requirements."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define drug safety.",
+          answer: "The principles and activities used to reduce risks associated with medicines."
+        },
+        {
+          question: "What is an adverse drug reaction?",
+          answer: "An unwanted harmful response associated with a medicine."
+        },
+        {
+          question: "Define medication error.",
+          answer: "A preventable event that may lead to inappropriate medicine use or patient harm."
+        },
+        {
+          question: "Mention four types of medication errors.",
+          answer: "Prescribing, documentation, dispensing, and administration errors."
+        },
+        {
+          question: "State four details commonly found on medicine labels.",
+          answer: "Product name, strength, batch number, and expiry date."
+        },
+        {
+          question: "What is a drug interaction?",
+          answer: "An effect that occurs when substances influence one another."
+        },
+        {
+          question: "Define pharmacovigilance.",
+          answer: "Science and activities focused on detecting, assessing, understanding, and preventing medicine-related problems."
+        },
+        {
+          question: "Why is medicine storage important?",
+          answer: "It helps maintain product quality and prevent deterioration."
+        },
+        {
+          question: "Mention four factors that may affect medicine safety.",
+          answer: "Allergies, health conditions, interactions, and product quality."
+        },
+        {
+          question: "Why is professional authorization important?",
+          answer: "It ensures regulated activities are performed by appropriately qualified and authorized people."
+        }
+      ],
+
+      summary: "Drug safety education develops an understanding of medicine-related risks, adverse reactions, medication errors, medicine labels, pharmacovigilance, storage, and professional ethics. Safe medicine systems depend on scientific evidence, accurate communication, responsible reporting, quality standards, and qualified healthcare professionals."
+    },
+
+    {
+      id: "pharmacology-basics",
+      title: "Pharmacology Basics",
+      faculty: "Pharmacy",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces the fundamental concepts of pharmacology, the scientific study of how medicines and other substances interact with living organisms. Students explore basic pharmacological terminology, drug classification, pharmacokinetics, pharmacodynamics, medicine interactions, therapeutic effects, and safety monitoring. The course is for academic understanding only and does not provide authority to prescribe or administer medicines.",
+
+      objectives: [
+        "Define pharmacology and explain its importance.",
+        "Understand the difference between pharmacokinetics and pharmacodynamics.",
+        "Identify major branches of pharmacology.",
+        "Understand basic medicine classification.",
+        "Explain the general concept of medicine absorption and distribution.",
+        "Understand medicine metabolism and elimination.",
+        "Recognize therapeutic effects and adverse effects.",
+        "Explain the importance of professional medicine monitoring."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Pharmacology",
+          explanation: "Pharmacology is the scientific study of medicines and other substances and how they interact with living organisms. It examines how substances produce effects, how the body processes them, and how their benefits and risks are evaluated. Pharmacology supports medicine discovery, treatment research, drug safety, and the development of evidence-based healthcare practices.",
+          keyTerms: [
+            "Pharmacology: Scientific study of medicines and their interactions with living organisms.",
+            "Drug: A substance that can produce biological effects.",
+            "Therapeutics: The study and application of treatments.",
+            "Pharmacologist: A scientist who studies pharmacology.",
+            "Medicine safety: Activities aimed at reducing medicine-related risks."
+          ],
+          example: "Researchers study how a medicine interacts with the body before its appropriate use is authorized.",
+          activity: "Define pharmacology and explain five ways it contributes to healthcare.",
+          questions: [
+            {
+              question: "What is pharmacology?",
+              answer: "The scientific study of medicines and their interactions with living organisms."
+            },
+            {
+              question: "Why is pharmacology important?",
+              answer: "It supports medicine development, understanding of drug effects, and medicine safety."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Branches of Pharmacology",
+          explanation: "Pharmacology contains several specialized branches. Pharmacodynamics studies the effects of medicines on the body. Pharmacokinetics studies how the body absorbs, distributes, metabolizes, and eliminates medicines. Clinical pharmacology examines medicine use in human healthcare. Toxicology studies harmful effects of substances. Pharmacogenetics examines how genetic differences may influence responses to medicines.",
+          keyTerms: [
+            "Pharmacodynamics: Study of what medicines do to the body.",
+            "Pharmacokinetics: Study of how the body processes medicines.",
+            "Clinical pharmacology: Study of medicines in clinical practice and human healthcare.",
+            "Toxicology: Study of harmful effects of substances.",
+            "Pharmacogenetics: Study of genetic influences on medicine responses."
+          ],
+          example: "A researcher studying how the body processes a medicine is working within pharmacokinetics.",
+          activity: "Write short notes on five branches of pharmacology.",
+          questions: [
+            {
+              question: "What is pharmacodynamics?",
+              answer: "The study of what medicines do to the body."
+            },
+            {
+              question: "What is toxicology?",
+              answer: "The study of harmful effects of substances."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Drug Classification",
+          explanation: "Medicines can be classified according to their therapeutic purpose, chemical structure, mechanism of action, or legal category. Therapeutic classifications group medicines according to the conditions they are intended to address. Other classifications describe how medicines act on biological systems. Understanding classification helps healthcare professionals organize medicine information and communicate accurately. Classification alone does not determine whether a medicine is suitable for an individual.",
+          keyTerms: [
+            "Drug classification: Grouping medicines according to shared characteristics.",
+            "Therapeutic class: Group of medicines with related treatment purposes.",
+            "Chemical class: Group of substances with related chemical structures.",
+            "Mechanism of action: Biological process through which a substance produces an effect.",
+            "Prescription medicine: A medicine subject to authorized prescription requirements.",
+            "Over-the-counter medicine: A medicine approved for supply without a prescription under applicable rules."
+          ],
+          example: "Medicines used for allergy-related conditions can be grouped into a therapeutic category.",
+          activity: "Explain four ways medicines may be classified.",
+          questions: [
+            {
+              question: "What is drug classification?",
+              answer: "Grouping medicines according to shared characteristics."
+            },
+            {
+              question: "What is a therapeutic class?",
+              answer: "A group of medicines with related treatment purposes."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Pharmacokinetics - Absorption and Distribution",
+          explanation: "Pharmacokinetics describes how the body processes a medicine. Absorption refers to the movement of a substance from its site of entry into the bloodstream. Distribution describes how it moves between the blood and different tissues. These processes are influenced by factors such as the medicine's properties, formulation, and individual biological differences. Understanding these concepts helps scientists evaluate medicine behaviour.",
+          keyTerms: [
+            "Absorption: Movement of a substance into the bloodstream.",
+            "Distribution: Movement of a substance between blood and body tissues.",
+            "Bioavailability: The proportion of an administered substance that reaches systemic circulation in an available form.",
+            "Bloodstream: Circulating blood within the body.",
+            "Tissue: A group of cells performing related functions."
+          ],
+          example: "Scientists compare different formulations to understand how their absorption characteristics differ.",
+          activity: "Explain the difference between absorption and distribution.",
+          questions: [
+            {
+              question: "What is absorption?",
+              answer: "Movement of a substance from its entry site into the bloodstream."
+            },
+            {
+              question: "What is distribution?",
+              answer: "Movement of a substance between blood and body tissues."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Pharmacokinetics - Metabolism and Elimination",
+          explanation: "Metabolism refers to the chemical transformation of medicines within the body. The liver is an important organ involved in the metabolism of many medicines, although other tissues may also contribute. Elimination is the removal of a medicine or its related substances from the body. The kidneys are important in eliminating many substances through urine. Differences in organ function can influence medicine behaviour and are considered by qualified healthcare professionals.",
+          keyTerms: [
+            "Metabolism: Chemical transformation of a substance within the body.",
+            "Biotransformation: Conversion of a substance into another chemical form.",
+            "Elimination: Removal of a substance from the body.",
+            "Excretion: Removal of substances from the body.",
+            "Liver: Organ involved in many metabolic processes.",
+            "Kidneys: Organs that help filter blood and remove certain substances."
+          ],
+          example: "Pharmacology researchers study how liver and kidney function can influence the processing of medicines.",
+          activity: "Describe the roles of the liver and kidneys in medicine processing.",
+          questions: [
+            {
+              question: "What is metabolism?",
+              answer: "Chemical transformation of a substance within the body."
+            },
+            {
+              question: "Which organs are important in medicine metabolism and elimination?",
+              answer: "The liver and kidneys."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Pharmacodynamics and Drug Receptors",
+          explanation: "Pharmacodynamics examines how medicines produce effects in the body. Some medicines interact with specific biological targets called receptors. Other medicines act through enzymes, ion channels, transport systems, or other biological mechanisms. An agonist activates a receptor, while an antagonist blocks or reduces receptor activation. These concepts help explain how different medicines can produce different biological responses.",
+          keyTerms: [
+            "Receptor: Biological structure that can interact with specific substances.",
+            "Agonist: Substance that activates a receptor.",
+            "Antagonist: Substance that blocks or reduces receptor activation.",
+            "Enzyme: Biological molecule that supports chemical reactions.",
+            "Mechanism of action: Process through which a substance produces an effect.",
+            "Biological response: Change produced in a living system."
+          ],
+          example: "Scientists study receptor interactions to understand why certain medicines produce particular effects.",
+          activity: "Differentiate between an agonist and an antagonist using simple examples.",
+          questions: [
+            {
+              question: "What is a receptor?",
+              answer: "A biological structure that can interact with specific substances."
+            },
+            {
+              question: "What is the difference between an agonist and an antagonist?",
+              answer: "An agonist activates a receptor, while an antagonist blocks or reduces receptor activation."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Therapeutic Effects and Adverse Effects",
+          explanation: "A therapeutic effect is an intended beneficial effect associated with a medicine. An adverse effect is an unwanted effect that may occur during medicine use. The nature and likelihood of effects depend on the medicine and individual circumstances. Pharmacological research evaluates both benefits and risks. Healthcare professionals use scientific evidence and patient information when making authorized decisions about medicine use.",
+          keyTerms: [
+            "Therapeutic effect: Intended beneficial effect of a medicine.",
+            "Adverse effect: Unwanted effect associated with a medicine.",
+            "Efficacy: Ability of an intervention to produce its intended effect under specified conditions.",
+            "Safety profile: Available information about a product's safety characteristics.",
+            "Benefit-risk balance: Assessment of expected benefits and possible risks."
+          ],
+          example: "A clinical research study evaluates both the intended effects and unwanted effects of a medicine.",
+          activity: "Compare therapeutic effects and adverse effects in a short essay.",
+          questions: [
+            {
+              question: "What is a therapeutic effect?",
+              answer: "An intended beneficial effect of a medicine."
+            },
+            {
+              question: "Why are adverse effects monitored?",
+              answer: "To identify and manage possible medicine-related risks."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Drug Interactions and Professional Monitoring",
+          explanation: "Drug interactions occur when one medicine or substance changes the effect of another. Interactions may also involve food, drinks, supplements, or biological conditions. Some interactions may increase unwanted effects, reduce expected effects, or change how substances are processed. Healthcare professionals review relevant medicine information and use approved references when assessing possible interactions. Students should never independently decide whether to combine medicines.",
+          keyTerms: [
+            "Drug interaction: An effect produced when substances influence one another.",
+            "Pharmaceutical interaction: An interaction occurring between substances before administration.",
+            "Pharmacokinetic interaction: An interaction affecting absorption, distribution, metabolism, or elimination.",
+            "Pharmacodynamic interaction: An interaction affecting biological effects.",
+            "Medicine review: Professional assessment of a person's medicines.",
+            "Monitoring: Ongoing observation and assessment."
+          ],
+          example: "A pharmacist reviews a patient's medicine list using approved professional resources to identify possible interactions.",
+          activity: "Explain three broad categories of interactions and why professional monitoring matters.",
+          questions: [
+            {
+              question: "What is a drug interaction?",
+              answer: "An effect produced when one medicine or substance influences another."
+            },
+            {
+              question: "Why is professional medicine monitoring important?",
+              answer: "It helps identify possible interactions, unwanted effects, and safety concerns."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define pharmacology.",
+          answer: "The scientific study of medicines and their interactions with living organisms."
+        },
+        {
+          question: "What is pharmacokinetics?",
+          answer: "The study of how the body processes medicines."
+        },
+        {
+          question: "What is pharmacodynamics?",
+          answer: "The study of what medicines do to the body."
+        },
+        {
+          question: "Mention four stages of pharmacokinetics.",
+          answer: "Absorption, distribution, metabolism, and elimination."
+        },
+        {
+          question: "Define absorption.",
+          answer: "Movement of a substance from its entry site into the bloodstream."
+        },
+        {
+          question: "What is metabolism?",
+          answer: "Chemical transformation of a substance within the body."
+        },
+        {
+          question: "What is a receptor?",
+          answer: "A biological structure that interacts with specific substances."
+        },
+        {
+          question: "Differentiate between an agonist and an antagonist.",
+          answer: "An agonist activates a receptor, while an antagonist blocks or reduces receptor activation."
+        },
+        {
+          question: "Define therapeutic effect.",
+          answer: "An intended beneficial effect of a medicine."
+        },
+        {
+          question: "Why should drug interactions be professionally assessed?",
+          answer: "Because they may change medicine effects or increase safety risks."
+        }
+      ],
+
+      summary: "Pharmacology is the scientific study of medicines and their interactions with living organisms. Its major concepts include pharmacokinetics, pharmacodynamics, drug classification, receptors, therapeutic effects, adverse effects, and medicine interactions. Understanding these foundations supports pharmaceutical research and responsible healthcare practice."
+    },
+
+    {
+      id: "pharmacy-practice",
+      title: "Pharmacy Practice",
+      faculty: "Pharmacy",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces the professional principles and responsibilities involved in pharmacy practice. Students learn about community and hospital pharmacy environments, prescription management concepts, patient communication, medicine information services, professional documentation, ethics, teamwork, and regulatory responsibilities. The course provides foundational academic knowledge and does not authorize independent pharmacy practice.",
+
+      objectives: [
+        "Explain the meaning and importance of pharmacy practice.",
+        "Identify different pharmacy practice environments.",
+        "Understand the general prescription management process.",
+        "Explain the importance of patient communication.",
+        "Understand professional medicine information services.",
+        "Recognize the importance of pharmacy documentation.",
+        "Understand professional ethics and confidentiality.",
+        "Explain the role of teamwork in pharmacy practice."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Pharmacy Practice",
+          explanation: "Pharmacy practice is the application of pharmaceutical knowledge and professional skills in healthcare settings. It focuses on supporting appropriate medicine use, protecting patients, providing reliable medicine information, and contributing to healthcare services. Pharmacy practice combines scientific knowledge, professional ethics, communication, and responsibility. It must be performed by appropriately qualified and authorized professionals.",
+          keyTerms: [
+            "Pharmacy practice: Professional application of pharmaceutical knowledge and skills.",
+            "Pharmaceutical care: Professional activities intended to support appropriate medicine use and patient outcomes.",
+            "Patient safety: Prevention and reduction of avoidable harm.",
+            "Professional competence: Knowledge and skills required for professional responsibilities.",
+            "Healthcare service: An organized activity that supports health."
+          ],
+          example: "A registered pharmacist provides medicine information and supports patient safety within an authorized healthcare setting.",
+          activity: "Explain five important goals of pharmacy practice.",
+          questions: [
+            {
+              question: "What is pharmacy practice?",
+              answer: "The professional application of pharmaceutical knowledge and skills in healthcare settings."
+            },
+            {
+              question: "What is the main concern of pharmacy practice?",
+              answer: "Supporting appropriate medicine use and protecting patient safety."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Community and Hospital Pharmacy",
+          explanation: "Community pharmacy provides pharmacy-related services to members of the public. These services may include authorized medicine supply, health education, and medicine information. Hospital pharmacy operates within hospitals and supports medicine management, healthcare teams, and patient care. Both settings require qualified personnel, proper documentation, professional communication, and compliance with applicable regulations.",
+          keyTerms: [
+            "Community pharmacy: Pharmacy services provided to the public.",
+            "Hospital pharmacy: Pharmacy services provided within a hospital.",
+            "Outpatient: A person receiving healthcare without being admitted to a hospital.",
+            "Inpatient: A person admitted to a healthcare facility for treatment.",
+            "Medicine management: Organized activities concerning medicine supply and use.",
+            "Healthcare team: Professionals working together to support patient care."
+          ],
+          example: "A hospital pharmacist collaborates with other professionals to support medicine management for patients.",
+          activity: "Compare community pharmacy and hospital pharmacy using six differences.",
+          questions: [
+            {
+              question: "What is community pharmacy?",
+              answer: "Pharmacy services provided to members of the public."
+            },
+            {
+              question: "What is hospital pharmacy?",
+              answer: "Pharmacy services provided within a hospital."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Prescription Management Principles",
+          explanation: "Prescription management involves professional processes for receiving, reviewing, documenting, and handling authorized prescriptions. A prescription contains information about a patient's medicine-related care. Qualified professionals assess relevant details, identify possible concerns, and follow applicable legal and professional requirements. Any unclear or questionable information must be addressed through appropriate professional communication before proceeding.",
+          keyTerms: [
+            "Prescription: An authorized instruction concerning medicine treatment.",
+            "Prescriber: A qualified professional authorized to prescribe within applicable regulations.",
+            "Prescription review: Professional assessment of prescription information.",
+            "Dispensing: Authorized professional process of supplying a medicine.",
+            "Verification: Checking information for accuracy and completeness.",
+            "Documentation: Recording relevant professional activities."
+          ],
+          example: "A pharmacist reviews an authorized prescription and communicates with the prescriber when clarification is required.",
+          activity: "List six general responsibilities involved in professional prescription management.",
+          questions: [
+            {
+              question: "What is a prescription?",
+              answer: "An authorized instruction concerning medicine treatment."
+            },
+            {
+              question: "Why is prescription review important?",
+              answer: "It helps identify incomplete information and possible medicine-related concerns."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Patient Communication and Counselling",
+          explanation: "Effective communication is an important part of pharmacy practice. Pharmacists communicate with patients to understand their concerns and provide clear, accurate, and approved medicine information. Good communication involves listening carefully, using understandable language, respecting cultural differences, and protecting privacy. Professional counselling must remain within the pharmacist's competence and applicable authorization.",
+          keyTerms: [
+            "Patient counselling: Professional communication that supports understanding of healthcare information.",
+            "Active listening: Giving careful attention to another person's communication.",
+            "Health literacy: Ability to access, understand, and use health information.",
+            "Empathy: Understanding and respecting another person's experience.",
+            "Confidentiality: Protection of private information.",
+            "Communication barrier: A factor that makes communication difficult."
+          ],
+          example: "A pharmacist uses simple language to explain approved medicine information to a patient.",
+          activity: "Write a short dialogue showing respectful communication between a pharmacist and a patient.",
+          questions: [
+            {
+              question: "Why is communication important in pharmacy?",
+              answer: "It helps patients understand health information and supports safe medicine use."
+            },
+            {
+              question: "What is active listening?",
+              answer: "Giving careful attention to another person's communication."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Medicine Information Services",
+          explanation: "Medicine information services provide reliable and evidence-based information about pharmaceutical products. Such information may cover medicine identity, approved uses, warnings, contraindications, interactions, storage, and safety considerations. Pharmacists use recognized references and official product information to answer medicine-related questions. Information should be accurate, current, understandable, and appropriate to the person's needs.",
+          keyTerms: [
+            "Medicine information: Scientific and professional information about medicines.",
+            "Evidence-based information: Information supported by reliable scientific evidence.",
+            "Reference source: A recognized resource used to obtain information.",
+            "Contraindication: A factor that makes a particular treatment inappropriate.",
+            "Medicine interaction: An effect produced when substances influence one another.",
+            "Product information: Official information describing a pharmaceutical product."
+          ],
+          example: "A pharmacist consults an approved medicine reference to answer a question about product storage requirements.",
+          activity: "Identify five reliable sources of professional medicine information.",
+          questions: [
+            {
+              question: "What is a medicine information service?",
+              answer: "A professional service that provides reliable information about medicines."
+            },
+            {
+              question: "Why should medicine information be evidence-based?",
+              answer: "To improve accuracy and reduce the risk of misinformation."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Pharmacy Records and Documentation",
+          explanation: "Documentation is essential in pharmacy practice because it creates an organized record of professional activities. Records may include authorized prescription information, medicine supply records, inventory information, safety reports, and relevant communication. Accurate records support continuity of care, accountability, legal compliance, and quality improvement. Confidential information must be protected and accessed only by authorized individuals.",
+          keyTerms: [
+            "Documentation: Recording relevant information in an organized manner.",
+            "Patient record: Organized information concerning a patient's healthcare.",
+            "Inventory record: Record of stock and product movement.",
+            "Audit trail: Record showing important actions and changes.",
+            "Accountability: Responsibility for professional actions.",
+            "Data protection: Measures used to protect information from unauthorized access."
+          ],
+          example: "A pharmacy maintains accurate inventory records to support stock management and accountability.",
+          activity: "Explain five reasons accurate pharmacy documentation is important.",
+          questions: [
+            {
+              question: "What is pharmacy documentation?",
+              answer: "The organized recording of relevant pharmacy activities and information."
+            },
+            {
+              question: "Why must pharmacy records be protected?",
+              answer: "To maintain confidentiality and prevent unauthorized access."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Professional Ethics and Legal Responsibilities",
+          explanation: "Pharmacy professionals must follow ethical principles and applicable laws. Important responsibilities include honesty, confidentiality, respect, professional competence, accountability, and avoidance of discrimination. They must not exceed their professional authority or participate in unlawful medicine supply. Pharmacy regulations help protect the public by setting standards for professional registration, medicine quality, and pharmaceutical services.",
+          keyTerms: [
+            "Professional ethics: Moral principles guiding professional conduct.",
+            "Confidentiality: Protection of private information.",
+            "Accountability: Responsibility for actions and decisions.",
+            "Professional registration: Official recognition of an eligible professional under applicable rules.",
+            "Regulation: Rules governing professional or organizational activities.",
+            "Scope of practice: Activities a professional is educated, qualified, and authorized to perform."
+          ],
+          example: "A pharmacist refuses to participate in an unauthorized medicine supply activity and follows applicable professional regulations.",
+          activity: "Discuss six ethical principles that should guide pharmacy professionals.",
+          questions: [
+            {
+              question: "What is professional ethics?",
+              answer: "Moral principles that guide professional conduct."
+            },
+            {
+              question: "What is scope of practice?",
+              answer: "The activities a professional is educated, qualified, and authorized to perform."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Teamwork and the Future of Pharmacy",
+          explanation: "Modern pharmacy practice depends on collaboration between pharmacists, doctors, nurses, laboratory scientists, public health professionals, and other healthcare workers. Teamwork supports communication, coordinated services, and patient safety. Technology is also changing pharmacy through electronic records, digital medicine information systems, inventory management, research tools, and telepharmacy services where permitted. Future pharmacy professionals will need scientific knowledge, digital skills, ethical judgement, and continuous learning.",
+          keyTerms: [
+            "Interprofessional collaboration: Cooperation between different healthcare professions.",
+            "Telepharmacy: Delivery of pharmacy services through approved communication technologies.",
+            "Digital health: Use of digital technology to support healthcare.",
+            "Electronic health record: Digital record of relevant patient health information.",
+            "Continuous professional development: Ongoing learning to maintain and improve professional competence.",
+            "Innovation: Introduction of new or improved ideas and methods."
+          ],
+          example: "A healthcare team uses approved digital records to improve communication and coordination.",
+          activity: "Write an essay explaining how technology may influence the future of pharmacy practice.",
+          questions: [
+            {
+              question: "Why is teamwork important in pharmacy practice?",
+              answer: "It supports coordinated healthcare services and patient safety."
+            },
+            {
+              question: "What is telepharmacy?",
+              answer: "Delivery of pharmacy services through approved communication technologies."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define pharmacy practice.",
+          answer: "The professional application of pharmaceutical knowledge and skills in healthcare settings."
+        },
+        {
+          question: "Mention two pharmacy practice environments.",
+          answer: "Community pharmacy and hospital pharmacy."
+        },
+        {
+          question: "What is prescription management?",
+          answer: "Professional processes for receiving, reviewing, documenting, and handling authorized prescriptions."
+        },
+        {
+          question: "Why is patient communication important?",
+          answer: "It helps patients understand health information and supports safe medicine use."
+        },
+        {
+          question: "What is evidence-based medicine information?",
+          answer: "Information supported by reliable scientific evidence."
+        },
+        {
+          question: "State three benefits of pharmacy documentation.",
+          answer: "Accountability, continuity of care, and legal compliance."
+        },
+        {
+          question: "Define confidentiality.",
+          answer: "Protection of private information."
+        },
+        {
+          question: "What is scope of practice?",
+          answer: "Activities a professional is educated, qualified, and authorized to perform."
+        },
+        {
+          question: "Explain interprofessional collaboration.",
+          answer: "Cooperation between different healthcare professions."
+        },
+        {
+          question: "What is telepharmacy?",
+          answer: "Delivery of pharmacy services through approved communication technologies."
+        }
+      ],
+
+      summary: "Pharmacy practice applies pharmaceutical knowledge in community, hospital, and other healthcare environments. It involves prescription management, patient communication, medicine information, documentation, professional ethics, and teamwork. Responsible pharmacy practice requires appropriate qualifications, registration, authorization, and compliance with applicable regulations."
+    }
+
+    {
+      id: "introduction-to-economics",
+      title: "Introduction to Economics",
+      faculty: "Economics",
+      level: "Beginner",
+      duration: "7 Lessons",
+
+      description: "This course introduces the fundamental principles of economics and how individuals, businesses, governments, and societies make decisions about limited resources. Students explore scarcity, choice, opportunity cost, economic systems, production, consumption, distribution, and the role of economics in everyday life.",
+
+      objectives: [
+        "Define economics and explain its importance.",
+        "Understand scarcity and choice.",
+        "Explain opportunity cost.",
+        "Identify the basic economic activities.",
+        "Understand the factors of production.",
+        "Recognize different economic systems.",
+        "Explain the importance of economics in society."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Meaning and Importance of Economics",
+          explanation: "Economics is a social science that studies how people and societies use limited resources to satisfy their needs and wants. It examines how individuals make decisions, how businesses produce goods and services, and how governments manage economic activities. Economics helps people understand prices, employment, production, income, markets, and the distribution of resources.",
+          keyTerms: [
+            "Economics: Study of how limited resources are used to satisfy needs and wants.",
+            "Resources: Inputs used to produce goods and services.",
+            "Goods: Physical products that satisfy human needs or wants.",
+            "Services: Activities performed to satisfy people's needs or wants.",
+            "Economy: System through which a society produces, distributes, and consumes goods and services."
+          ],
+          example: "A family decides how to divide its monthly income among food, education, transportation, and savings.",
+          activity: "Explain five reasons economics is important to individuals and society.",
+          questions: [
+            {
+              question: "What is economics?",
+              answer: "The study of how limited resources are used to satisfy human needs and wants."
+            },
+            {
+              question: "What is an economy?",
+              answer: "A system through which society produces, distributes, and consumes goods and services."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Human Needs, Wants, and Scarcity",
+          explanation: "Human needs are basic requirements for living, such as food, water, shelter, and clothing. Wants are things people desire to improve their comfort or satisfaction. Scarcity occurs because resources are limited while human wants are many. Since resources cannot satisfy every want at the same time, individuals and societies must make choices about how to use them.",
+          keyTerms: [
+            "Needs: Basic requirements necessary for human life.",
+            "Wants: Things people desire beyond their basic needs.",
+            "Scarcity: Condition in which resources are limited compared with wants.",
+            "Choice: Selection between available alternatives.",
+            "Resource allocation: Distribution of available resources among different uses."
+          ],
+          example: "A student with limited money may choose between buying a textbook and purchasing entertainment.",
+          activity: "List ten human needs and ten wants, then explain the difference.",
+          questions: [
+            {
+              question: "What is scarcity?",
+              answer: "A condition in which resources are limited compared with human wants."
+            },
+            {
+              question: "What is the difference between needs and wants?",
+              answer: "Needs are basic requirements, while wants are things people desire beyond basic requirements."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Opportunity Cost and Decision Making",
+          explanation: "Opportunity cost is the value of the next best alternative given up when a choice is made. Every economic decision involves selecting one option instead of another. Understanding opportunity cost helps individuals, businesses, and governments make better decisions about limited resources. It is not necessarily measured only in money; it can also involve time, effort, or other benefits.",
+          keyTerms: [
+            "Opportunity cost: Value of the next best alternative sacrificed.",
+            "Decision making: Process of choosing between alternatives.",
+            "Alternative: Another available option.",
+            "Trade-off: Giving up one benefit to obtain another.",
+            "Economic choice: Selection involving the use of limited resources."
+          ],
+          example: "If a student spends two hours studying instead of working, the opportunity cost may be the income that could have been earned during that time.",
+          activity: "Give five examples of opportunity cost from everyday life.",
+          questions: [
+            {
+              question: "What is opportunity cost?",
+              answer: "The value of the next best alternative given up when a choice is made."
+            },
+            {
+              question: "Why is opportunity cost important?",
+              answer: "It helps people understand what they sacrifice when making decisions."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Factors of Production",
+          explanation: "Factors of production are the resources used to produce goods and services. The traditional factors are land, labour, capital, and entrepreneurship. Land includes natural resources. Labour refers to human effort. Capital includes man-made resources used in production, such as machinery and equipment. Entrepreneurship involves organizing resources, making business decisions, and taking business risks.",
+          keyTerms: [
+            "Land: Natural resources used in production.",
+            "Labour: Human physical and mental effort used in production.",
+            "Capital: Man-made resources used to produce goods and services.",
+            "Entrepreneurship: Organizing productive resources and managing business activities.",
+            "Production: Process of creating goods and services."
+          ],
+          example: "A bakery uses land for its premises, labour from workers, capital equipment, and entrepreneurship to produce bread.",
+          activity: "Identify the four factors of production in a farming business and a bakery.",
+          questions: [
+            {
+              question: "Mention the four factors of production.",
+              answer: "Land, labour, capital, and entrepreneurship."
+            },
+            {
+              question: "What is labour?",
+              answer: "Human physical and mental effort used in production."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Production, Distribution, and Consumption",
+          explanation: "Production is the creation of goods and services. Distribution concerns how goods, services, and income move among people and businesses. Consumption is the use of goods and services to satisfy human needs and wants. These activities are connected and form important parts of economic life. For example, farmers produce food, distributors transport it, and consumers purchase and use it.",
+          keyTerms: [
+            "Production: Creation of goods and services.",
+            "Distribution: Process of sharing or delivering goods, services, and income.",
+            "Consumption: Use of goods and services.",
+            "Producer: Person or organization that creates goods or services.",
+            "Consumer: Person or organization that uses goods or services.",
+            "Supply chain: Network involved in producing and delivering a product."
+          ],
+          example: "A farmer grows tomatoes, a trader transports them to a market, and households purchase them for consumption.",
+          activity: "Describe how production, distribution, and consumption are connected in the food industry.",
+          questions: [
+            {
+              question: "What is production?",
+              answer: "The creation of goods and services."
+            },
+            {
+              question: "What is consumption?",
+              answer: "The use of goods and services to satisfy needs and wants."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Economic Systems",
+          explanation: "An economic system is the way a society organizes the production, distribution, and consumption of goods and services. Major types include market, command, and mixed economic systems. A market economy relies heavily on decisions made by consumers and businesses. A command economy involves significant government direction. A mixed economy combines market activities with government involvement. Real economies may contain features of more than one system.",
+          keyTerms: [
+            "Economic system: Arrangement for organizing economic activities.",
+            "Market economy: System in which market decisions play a major role.",
+            "Command economy: System involving substantial government direction.",
+            "Mixed economy: System combining market activities and government involvement.",
+            "Private sector: Businesses and organizations not directly owned by government.",
+            "Public sector: Government-owned or government-controlled organizations and services."
+          ],
+          example: "A country may allow private businesses to operate while government provides public education and healthcare services.",
+          activity: "Compare market, command, and mixed economic systems.",
+          questions: [
+            {
+              question: "What is an economic system?",
+              answer: "The arrangement through which a society organizes economic activities."
+            },
+            {
+              question: "What is a mixed economy?",
+              answer: "An economy that combines market activities with government involvement."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Economics in Everyday Life and National Development",
+          explanation: "Economics affects everyday decisions, including spending, saving, employment, business investment, and education. At the national level, economic policies influence production, infrastructure, trade, employment, prices, and public services. Understanding economics helps citizens evaluate economic issues and make informed decisions. It also helps governments and businesses plan for sustainable development and better resource allocation.",
+          keyTerms: [
+            "Economic growth: Increase in the production of goods and services over time.",
+            "Development: Improvement in economic and social well-being.",
+            "Employment: Engagement in productive work.",
+            "Investment: Use of resources to create future benefits.",
+            "Savings: Income not immediately spent on consumption.",
+            "Economic policy: Decisions and measures used to influence economic activities."
+          ],
+          example: "Government investment in roads and electricity can support businesses and improve economic activity.",
+          activity: "Write an essay explaining how economics can contribute to the development of Nigeria.",
+          questions: [
+            {
+              question: "What is economic growth?",
+              answer: "An increase in the production of goods and services over time."
+            },
+            {
+              question: "How can economics support national development?",
+              answer: "It helps improve resource allocation, production, employment, investment, and public policy."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define economics.",
+          answer: "The study of how limited resources are used to satisfy human needs and wants."
+        },
+        {
+          question: "What is scarcity?",
+          answer: "A condition in which resources are limited compared with human wants."
+        },
+        {
+          question: "Differentiate between needs and wants.",
+          answer: "Needs are basic requirements, while wants are things people desire beyond basic requirements."
+        },
+        {
+          question: "Define opportunity cost.",
+          answer: "The value of the next best alternative given up when a choice is made."
+        },
+        {
+          question: "Mention the four factors of production.",
+          answer: "Land, labour, capital, and entrepreneurship."
+        },
+        {
+          question: "What is production?",
+          answer: "The creation of goods and services."
+        },
+        {
+          question: "Define consumption.",
+          answer: "The use of goods and services to satisfy human needs and wants."
+        },
+        {
+          question: "Mention three major types of economic systems.",
+          answer: "Market, command, and mixed economic systems."
+        },
+        {
+          question: "What is economic growth?",
+          answer: "An increase in the production of goods and services over time."
+        },
+        {
+          question: "Explain one way economics contributes to national development.",
+          answer: "It supports better resource allocation, employment, investment, and economic planning."
+        }
+      ],
+
+      summary: "Economics studies how individuals and societies make choices about limited resources. Its basic concepts include needs, wants, scarcity, opportunity cost, factors of production, production, distribution, consumption, and economic systems. Understanding these principles helps individuals, businesses, and governments make informed economic decisions."
+    },
+
+    {
+      id: "microeconomics",
+      title: "Microeconomics",
+      faculty: "Economics",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces microeconomics, the branch of economics that studies the decisions and behaviour of individual consumers, households, businesses, and specific markets. Students explore demand, supply, market equilibrium, elasticity, consumer behaviour, production costs, market structures, and price determination.",
+
+      objectives: [
+        "Define microeconomics and explain its importance.",
+        "Understand the law of demand.",
+        "Understand the law of supply.",
+        "Explain market equilibrium.",
+        "Understand price and income elasticity.",
+        "Explain consumer behaviour and utility.",
+        "Identify basic production costs.",
+        "Understand different market structures."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Microeconomics",
+          explanation: "Microeconomics is the branch of economics that studies how individual economic units make decisions. These units include consumers, households, workers, businesses, and individual markets. It examines how prices are determined, how resources are allocated, and how buyers and sellers interact. Microeconomics helps explain everyday decisions such as what to buy, what to produce, and how much to charge.",
+          keyTerms: [
+            "Microeconomics: Study of individual economic units and markets.",
+            "Consumer: Person who purchases or uses goods and services.",
+            "Producer: Person or organization that produces goods or services.",
+            "Market: Arrangement through which buyers and sellers interact.",
+            "Price: Amount of money paid for a good or service."
+          ],
+          example: "A bakery decides how many loaves of bread to produce based on customer demand and production costs.",
+          activity: "Explain five ways microeconomics affects individuals and businesses.",
+          questions: [
+            {
+              question: "What is microeconomics?",
+              answer: "The study of individual economic units and specific markets."
+            },
+            {
+              question: "Mention three units studied in microeconomics.",
+              answer: "Consumers, households, and businesses."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: The Law of Demand",
+          explanation: "Demand refers to the quantity of a good or service consumers are willing and able to purchase at different prices during a particular period. The law of demand states that, other things remaining equal, quantity demanded generally decreases when price increases and increases when price decreases. This describes an inverse relationship between price and quantity demanded. Income, preferences, population, and prices of related goods can also influence demand.",
+          keyTerms: [
+            "Demand: Quantity consumers are willing and able to purchase.",
+            "Quantity demanded: Amount buyers purchase at a particular price.",
+            "Law of demand: Principle describing the usual inverse relationship between price and quantity demanded.",
+            "Substitute goods: Goods that can serve similar purposes.",
+            "Complementary goods: Goods commonly used together.",
+            "Demand schedule: Table showing quantities demanded at different prices."
+          ],
+          example: "If the price of a particular bread product falls, more customers may be willing and able to purchase it, other things remaining equal.",
+          activity: "Create a demand schedule showing five different prices and corresponding quantities demanded for a fictional product.",
+          questions: [
+            {
+              question: "What is demand?",
+              answer: "The quantity of a good or service consumers are willing and able to purchase."
+            },
+            {
+              question: "State the law of demand.",
+              answer: "Other things remaining equal, quantity demanded generally decreases when price increases and increases when price decreases."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: The Law of Supply",
+          explanation: "Supply refers to the quantity of a good or service producers are willing and able to offer for sale at different prices during a particular period. The law of supply states that, other things remaining equal, quantity supplied generally increases when price increases and decreases when price decreases. Production costs, technology, taxes, weather, and the number of sellers can also influence supply.",
+          keyTerms: [
+            "Supply: Quantity producers are willing and able to offer for sale.",
+            "Quantity supplied: Amount offered for sale at a particular price.",
+            "Law of supply: Principle describing the usual positive relationship between price and quantity supplied.",
+            "Production cost: Cost of producing goods or services.",
+            "Technology: Methods and tools used in production.",
+            "Supply schedule: Table showing quantities supplied at different prices."
+          ],
+          example: "If the selling price of a product increases, producers may become willing to offer more of it for sale, other things remaining equal.",
+          activity: "Prepare a supply schedule for a fictional product using five different prices.",
+          questions: [
+            {
+              question: "What is supply?",
+              answer: "The quantity producers are willing and able to offer for sale."
+            },
+            {
+              question: "State the law of supply.",
+              answer: "Other things remaining equal, quantity supplied generally increases when price increases."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Market Equilibrium and Price Determination",
+          explanation: "Market equilibrium occurs when quantity demanded equals quantity supplied at a particular price. The corresponding price is called the equilibrium price, while the matching quantity is the equilibrium quantity. If price is above equilibrium, a surplus may occur because supply exceeds demand. If price is below equilibrium, a shortage may occur because demand exceeds supply. Changes in demand or supply can lead to a new equilibrium.",
+          keyTerms: [
+            "Market equilibrium: Situation where quantity demanded equals quantity supplied.",
+            "Equilibrium price: Price at which demand equals supply.",
+            "Equilibrium quantity: Quantity exchanged at equilibrium.",
+            "Surplus: Situation where quantity supplied exceeds quantity demanded.",
+            "Shortage: Situation where quantity demanded exceeds quantity supplied.",
+            "Price mechanism: Process through which market prices help coordinate decisions."
+          ],
+          example: "A market may reach equilibrium when sellers offer the same quantity that buyers are willing and able to purchase.",
+          activity: "Draw a demand and supply diagram and identify the equilibrium point.",
+          questions: [
+            {
+              question: "What is market equilibrium?",
+              answer: "The situation where quantity demanded equals quantity supplied."
+            },
+            {
+              question: "What is a shortage?",
+              answer: "A situation where quantity demanded exceeds quantity supplied."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Elasticity of Demand and Supply",
+          explanation: "Elasticity measures how strongly one economic variable responds to a change in another. Price elasticity of demand measures how responsive quantity demanded is to a change in price. Price elasticity of supply measures how responsive quantity supplied is to a change in price. Demand or supply may be described as elastic, inelastic, or unit elastic depending on the size of the response. Income and the availability of substitutes can influence demand elasticity.",
+          keyTerms: [
+            "Elasticity: Measure of responsiveness between economic variables.",
+            "Price elasticity of demand: Responsiveness of quantity demanded to price changes.",
+            "Price elasticity of supply: Responsiveness of quantity supplied to price changes.",
+            "Elastic demand: Demand with a proportionally larger response to a price change.",
+            "Inelastic demand: Demand with a proportionally smaller response to a price change.",
+            "Unit elastic: Situation where the proportional response is equal to the proportional change."
+          ],
+          example: "Consumers may respond strongly to a price increase for a product that has many close substitutes.",
+          activity: "Explain five factors that may influence price elasticity of demand.",
+          questions: [
+            {
+              question: "What is elasticity?",
+              answer: "A measure of how responsive one economic variable is to a change in another."
+            },
+            {
+              question: "What is inelastic demand?",
+              answer: "Demand that responds proportionally less to a price change."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Consumer Behaviour and Utility",
+          explanation: "Consumer behaviour studies how individuals make purchasing decisions to satisfy their needs and wants. Utility refers to the satisfaction or benefit a consumer receives from consuming a good or service. Consumers make choices based on income, preferences, prices, and available alternatives. The concept of diminishing marginal utility suggests that additional units of a good may provide progressively smaller additional satisfaction, other things remaining equal.",
+          keyTerms: [
+            "Consumer behaviour: Study of how consumers make purchasing decisions.",
+            "Utility: Satisfaction or benefit received from consumption.",
+            "Total utility: Overall satisfaction from consuming a quantity of a good.",
+            "Marginal utility: Additional satisfaction from consuming one more unit.",
+            "Consumer choice: Selection among available goods and services.",
+            "Budget constraint: Limitation imposed by available income and prices."
+          ],
+          example: "A person may enjoy the first cup of a drink more than the fifth cup consumed during the same period.",
+          activity: "Explain the difference between total utility and marginal utility.",
+          questions: [
+            {
+              question: "What is utility?",
+              answer: "The satisfaction or benefit received from consuming a good or service."
+            },
+            {
+              question: "Define marginal utility.",
+              answer: "The additional satisfaction received from consuming one more unit."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Production and Cost of Production",
+          explanation: "Production is the process through which businesses transform resources into goods and services. Production costs are the expenses incurred in this process. Fixed costs do not normally change with the quantity produced within a relevant period, while variable costs change with output. Total cost is the sum of fixed and variable costs. Understanding production and costs helps businesses plan operations and evaluate performance.",
+          keyTerms: [
+            "Production: Creation of goods and services.",
+            "Fixed cost: Cost that remains unchanged with output within a relevant period.",
+            "Variable cost: Cost that changes with output.",
+            "Total cost: Sum of fixed and variable costs.",
+            "Average cost: Total cost divided by quantity produced.",
+            "Marginal cost: Additional cost of producing one more unit."
+          ],
+          example: "A bakery may pay regular rent as a fixed cost while flour expenses change according to production volume.",
+          activity: "Classify ten fictional business expenses into fixed and variable costs.",
+          questions: [
+            {
+              question: "What is a fixed cost?",
+              answer: "A cost that remains unchanged with output within a relevant period."
+            },
+            {
+              question: "How is total cost calculated?",
+              answer: "Total cost equals fixed cost plus variable cost."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Market Structures",
+          explanation: "Market structure describes the characteristics of a market, including the number of sellers, product differences, entry barriers, and competition. Perfect competition involves many buyers and sellers dealing with similar products. Monopoly involves a single dominant supplier without close substitutes. Monopolistic competition includes many firms offering differentiated products. Oligopoly involves a small number of major firms whose decisions may influence one another.",
+          keyTerms: [
+            "Market structure: Organization and competitive characteristics of a market.",
+            "Perfect competition: Market structure with many buyers and sellers and similar products.",
+            "Monopoly: Market structure dominated by one supplier.",
+            "Monopolistic competition: Market with many firms selling differentiated products.",
+            "Oligopoly: Market dominated by a small number of major firms.",
+            "Barrier to entry: Factor that makes entering a market difficult."
+          ],
+          example: "A market with several major telecommunications providers may have characteristics of an oligopoly.",
+          activity: "Compare perfect competition, monopoly, monopolistic competition, and oligopoly.",
+          questions: [
+            {
+              question: "What is a monopoly?",
+              answer: "A market structure dominated by one supplier."
+            },
+            {
+              question: "What is an oligopoly?",
+              answer: "A market structure dominated by a small number of major firms."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define microeconomics.",
+          answer: "The study of individual economic units and specific markets."
+        },
+        {
+          question: "State the law of demand.",
+          answer: "Other things remaining equal, quantity demanded generally decreases when price increases."
+        },
+        {
+          question: "State the law of supply.",
+          answer: "Other things remaining equal, quantity supplied generally increases when price increases."
+        },
+        {
+          question: "What is market equilibrium?",
+          answer: "The situation where quantity demanded equals quantity supplied."
+        },
+        {
+          question: "Define shortage.",
+          answer: "A situation where quantity demanded exceeds quantity supplied."
+        },
+        {
+          question: "What is elasticity?",
+          answer: "A measure of responsiveness between economic variables."
+        },
+        {
+          question: "Define utility.",
+          answer: "The satisfaction or benefit received from consuming a good or service."
+        },
+        {
+          question: "Differentiate between fixed and variable costs.",
+          answer: "Fixed costs remain unchanged with output within a relevant period, while variable costs change with output."
+        },
+        {
+          question: "What is a monopoly?",
+          answer: "A market structure dominated by one supplier."
+        },
+        {
+          question: "Mention four major market structures.",
+          answer: "Perfect competition, monopoly, monopolistic competition, and oligopoly."
+        }
+      ],
+
+      summary: "Microeconomics studies the decisions of consumers, households, businesses, and individual markets. Its major topics include demand, supply, equilibrium, elasticity, utility, production costs, and market structures. These concepts help explain how prices are formed and how resources are allocated within markets."
+    },
+
+    {
+      id: "macroeconomics",
+      title: "Macroeconomics",
+      faculty: "Economics",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces macroeconomics, the branch of economics that studies the economy as a whole. Students learn about national income, gross domestic product, inflation, unemployment, economic growth, fiscal policy, monetary policy, and international trade. The course explains how governments and central banks influence economic activities.",
+
+      objectives: [
+        "Define macroeconomics and explain its importance.",
+        "Understand national income and GDP.",
+        "Explain inflation and its effects.",
+        "Understand unemployment and its causes.",
+        "Identify factors that influence economic growth.",
+        "Understand fiscal policy.",
+        "Understand monetary policy.",
+        "Explain international trade and exchange rates."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Macroeconomics",
+          explanation: "Macroeconomics is the branch of economics that studies the economy as a whole rather than individual consumers or businesses. It examines national production, employment, inflation, economic growth, government spending, and international trade. Governments use macroeconomic information to understand economic conditions and develop policies that promote stability and development.",
+          keyTerms: [
+            "Macroeconomics: Study of the economy as a whole.",
+            "National economy: Economic activities within a country.",
+            "Economic growth: Increase in the production of goods and services over time.",
+            "Inflation: General increase in the prices of goods and services.",
+            "Unemployment: Situation where people willing and able to work cannot find jobs."
+          ],
+          example: "When economists study Nigeria's overall inflation rate, national output, and unemployment, they are studying macroeconomics.",
+          activity: "Explain five economic issues that affect an entire country.",
+          questions: [
+            {
+              question: "What is macroeconomics?",
+              answer: "The study of the economy as a whole."
+            },
+            {
+              question: "Mention three topics studied in macroeconomics.",
+              answer: "Inflation, unemployment, and economic growth."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: National Income and Gross Domestic Product",
+          explanation: "National income refers to the income earned by individuals and businesses through economic activities in an economy, depending on the measurement used. Gross Domestic Product (GDP) is the total monetary value of final goods and services produced within a country's borders during a particular period. GDP can be measured using the production, income, or expenditure approach. GDP helps economists assess economic activity, but it does not show how income is distributed or fully measure people's quality of life.",
+          keyTerms: [
+            "National income: Income generated through economic activities in an economy.",
+            "GDP: Monetary value of final goods and services produced within a country during a period.",
+            "Final goods: Goods purchased for final use rather than further production.",
+            "Nominal GDP: GDP measured using current prices.",
+            "Real GDP: GDP adjusted for changes in prices.",
+            "Per capita GDP: GDP divided by the population."
+          ],
+          example: "If Nigeria produces more final goods and services within a year than in the previous year, its real GDP may increase.",
+          activity: "Explain three ways GDP can be measured.",
+          questions: [
+            {
+              question: "What does GDP measure?",
+              answer: "The monetary value of final goods and services produced within a country's borders during a period."
+            },
+            {
+              question: "What is the difference between nominal GDP and real GDP?",
+              answer: "Nominal GDP uses current prices, while real GDP adjusts for changes in prices."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Inflation and Price Stability",
+          explanation: "Inflation is a sustained increase in the general price level of goods and services over time. When inflation occurs, the purchasing power of money generally falls. Demand-pull inflation can occur when total demand grows faster than the economy's ability to supply goods and services. Cost-push inflation can occur when production costs increase and businesses pass some of those costs to consumers. Governments and central banks may use different policies to manage inflation.",
+          keyTerms: [
+            "Inflation: Sustained increase in the general price level.",
+            "Purchasing power: Amount of goods and services money can buy.",
+            "Demand-pull inflation: Inflation caused by strong overall demand.",
+            "Cost-push inflation: Inflation caused by rising production costs.",
+            "Deflation: Sustained decrease in the general price level.",
+            "Price stability: A situation where prices remain relatively stable."
+          ],
+          example: "If transport, food, and housing prices generally rise over time, households may find that the same amount of money buys fewer goods and services.",
+          activity: "Identify five ways inflation can affect households and businesses.",
+          questions: [
+            {
+              question: "What is inflation?",
+              answer: "A sustained increase in the general price level of goods and services."
+            },
+            {
+              question: "What happens to purchasing power when prices rise faster than income?",
+              answer: "Purchasing power decreases."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Unemployment and Employment",
+          explanation: "Unemployment occurs when people who are available for work and actively seeking employment cannot find jobs. Economists distinguish between different forms of unemployment. Frictional unemployment occurs when people are temporarily between jobs. Structural unemployment happens when workers' skills do not match available jobs. Cyclical unemployment is associated with economic downturns. Reducing unemployment requires education, skills development, investment, and a favourable business environment.",
+          keyTerms: [
+            "Unemployment: Situation where people available for and seeking work cannot find jobs.",
+            "Labour force: People who are employed or actively seeking employment.",
+            "Frictional unemployment: Temporary unemployment while changing jobs.",
+            "Structural unemployment: Unemployment caused by a mismatch between skills and available jobs.",
+            "Cyclical unemployment: Unemployment associated with changes in economic activity.",
+            "Employment: Work performed in exchange for income or other benefits."
+          ],
+          example: "A graduate who is actively searching for a suitable job but has not found one may be counted as unemployed under the relevant labour-force definition.",
+          activity: "Describe four possible causes of unemployment in a developing economy.",
+          questions: [
+            {
+              question: "What is unemployment?",
+              answer: "A situation where people available for and seeking work cannot find jobs."
+            },
+            {
+              question: "What is structural unemployment?",
+              answer: "Unemployment caused by a mismatch between workers' skills and available jobs."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Economic Growth and Development",
+          explanation: "Economic growth refers to an increase in the quantity of goods and services produced by an economy over time, commonly measured using real GDP. Economic development is broader because it includes improvements in living standards, education, healthcare, infrastructure, opportunities, and general welfare. A country may experience economic growth without all citizens benefiting equally. Sustainable development considers the needs of present and future generations.",
+          keyTerms: [
+            "Economic growth: Increase in real national output over time.",
+            "Economic development: Improvement in economic and social well-being.",
+            "Human capital: Knowledge, skills, and abilities of people.",
+            "Infrastructure: Essential facilities such as roads, electricity, and water systems.",
+            "Productivity: Output produced relative to inputs used.",
+            "Sustainable development: Development that considers present and future needs."
+          ],
+          example: "Building reliable electricity infrastructure can help factories produce more goods and create employment opportunities.",
+          activity: "Explain five factors that can promote economic growth in Nigeria.",
+          questions: [
+            {
+              question: "What is economic growth?",
+              answer: "An increase in real national output over time."
+            },
+            {
+              question: "How is economic development different from economic growth?",
+              answer: "Economic development includes wider improvements in living standards and social well-being."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Fiscal Policy and Government Spending",
+          explanation: "Fiscal policy refers to the use of government taxation and spending to influence economic activity. During an economic slowdown, a government may increase spending or reduce taxes to support demand. During periods of excessive demand, it may reduce spending or increase taxes. Fiscal policy can support infrastructure, education, healthcare, employment, and public services. However, governments must also consider budget deficits and public debt.",
+          keyTerms: [
+            "Fiscal policy: Government use of taxation and spending to influence the economy.",
+            "Taxation: Compulsory payments collected by government under the law.",
+            "Government expenditure: Money spent by government on public services and other activities.",
+            "Budget: Financial plan showing expected revenue and expenditure.",
+            "Budget deficit: Situation where government expenditure exceeds revenue.",
+            "Budget surplus: Situation where government revenue exceeds expenditure."
+          ],
+          example: "A government may invest in road construction to improve transportation and support economic activity.",
+          activity: "Prepare a simple imaginary government budget with revenue and expenditure categories.",
+          questions: [
+            {
+              question: "What is fiscal policy?",
+              answer: "The use of government taxation and spending to influence economic activity."
+            },
+            {
+              question: "What is a budget deficit?",
+              answer: "A situation where government expenditure exceeds revenue."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Monetary Policy and the Central Bank",
+          explanation: "Monetary policy refers to actions taken by a country's central bank to influence money supply, credit conditions, and interest rates. Its objectives may include price stability, financial stability, and support for sustainable economic activity. Central banks may change policy interest rates, conduct open market operations, or adjust reserve requirements. In Nigeria, the Central Bank of Nigeria (CBN) is responsible for monetary policy.",
+          keyTerms: [
+            "Monetary policy: Central bank actions that influence money and credit conditions.",
+            "Central bank: Institution responsible for managing a country's monetary system.",
+            "Interest rate: Cost of borrowing money or return on savings.",
+            "Money supply: Total amount of money available in an economy under a chosen definition.",
+            "Reserve requirement: Minimum reserves banks are required to hold under applicable rules.",
+            "Open market operations: Central bank purchases or sales of financial securities to influence liquidity."
+          ],
+          example: "A central bank may increase its policy interest rate to help reduce inflationary pressure.",
+          activity: "Explain three tools that central banks may use to influence monetary conditions.",
+          questions: [
+            {
+              question: "What is monetary policy?",
+              answer: "Central bank actions that influence money supply, credit conditions, and interest rates."
+            },
+            {
+              question: "Which institution manages monetary policy in Nigeria?",
+              answer: "The Central Bank of Nigeria."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: International Trade and Exchange Rates",
+          explanation: "International trade involves the exchange of goods and services between countries. Exports are goods and services sold to other countries, while imports are goods and services purchased from other countries. Countries trade because they have different resources, skills, technologies, and production costs. An exchange rate is the price of one currency expressed in another currency. Changes in exchange rates can influence import prices, export competitiveness, and international payments.",
+          keyTerms: [
+            "International trade: Exchange of goods and services between countries.",
+            "Export: Good or service sold to another country.",
+            "Import: Good or service purchased from another country.",
+            "Exchange rate: Price of one currency in terms of another.",
+            "Trade balance: Difference between the value of exports and imports of goods.",
+            "Foreign exchange: Currencies used in international transactions."
+          ],
+          example: "A Nigerian business importing machinery from another country may need foreign currency to pay its supplier.",
+          activity: "List five goods Nigeria exports and five goods it imports, using reliable information.",
+          questions: [
+            {
+              question: "What is an export?",
+              answer: "A good or service sold to another country."
+            },
+            {
+              question: "What is an exchange rate?",
+              answer: "The price of one currency expressed in another currency."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define macroeconomics.",
+          answer: "The study of the economy as a whole."
+        },
+        {
+          question: "What does GDP measure?",
+          answer: "The monetary value of final goods and services produced within a country during a period."
+        },
+        {
+          question: "Define inflation.",
+          answer: "A sustained increase in the general price level."
+        },
+        {
+          question: "What is unemployment?",
+          answer: "A situation where people available for and seeking work cannot find jobs."
+        },
+        {
+          question: "Differentiate between economic growth and development.",
+          answer: "Growth is an increase in real output, while development includes wider improvements in living standards and social well-being."
+        },
+        {
+          question: "What is fiscal policy?",
+          answer: "Government use of taxation and spending to influence economic activity."
+        },
+        {
+          question: "What is monetary policy?",
+          answer: "Central bank actions that influence money supply, credit conditions, and interest rates."
+        },
+        {
+          question: "Which institution manages monetary policy in Nigeria?",
+          answer: "The Central Bank of Nigeria."
+        },
+        {
+          question: "Differentiate between imports and exports.",
+          answer: "Imports are goods and services purchased from other countries, while exports are sold to other countries."
+        },
+        {
+          question: "What is an exchange rate?",
+          answer: "The price of one currency expressed in another currency."
+        }
+      ],
+
+      summary: "Macroeconomics examines the performance of the entire economy. It covers national income, GDP, inflation, unemployment, economic growth, fiscal policy, monetary policy, and international trade. These concepts help explain how economic conditions change and how governments and central banks respond to national economic challenges."
+    },
+
+    {
+      id: "business-economics",
+      title: "Business Economics",
+      faculty: "Economics",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces business economics and explains how economic principles help businesses make better decisions. Students learn about business objectives, demand forecasting, pricing decisions, production planning, cost analysis, competition, profit management, and business risk. Practical examples show how businesses use economic information to improve efficiency and sustainability.",
+
+      objectives: [
+        "Define business economics and explain its importance.",
+        "Understand business objectives and decision-making.",
+        "Explain demand forecasting.",
+        "Understand pricing strategies.",
+        "Identify production and operating costs.",
+        "Understand revenue and profit.",
+        "Explain competition and market strategy.",
+        "Understand business risk and economic planning."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Business Economics",
+          explanation: "Business economics applies economic theories and principles to business decisions. It helps managers understand customer demand, production costs, prices, competition, and market conditions. Businesses operate with limited resources, so they must decide how to use money, labour, equipment, and materials efficiently. Business economics supports planning and helps organizations make informed decisions.",
+          keyTerms: [
+            "Business economics: Application of economic principles to business decisions.",
+            "Business decision: A choice made to achieve business objectives.",
+            "Resource allocation: Distribution of available resources among different uses.",
+            "Efficiency: Achieving results while avoiding unnecessary waste.",
+            "Opportunity cost: Value of the next best alternative given up."
+          ],
+          example: "A bakery compares the cost of producing different bread sizes before deciding which products to offer.",
+          activity: "Explain five ways economic knowledge can help a small business.",
+          questions: [
+            {
+              question: "What is business economics?",
+              answer: "The application of economic principles to business decisions."
+            },
+            {
+              question: "What is opportunity cost?",
+              answer: "The value of the next best alternative given up when making a choice."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Business Objectives and Decision-Making",
+          explanation: "Businesses establish objectives to guide their activities and measure performance. Common objectives include earning profit, increasing sales, satisfying customers, expanding operations, improving quality, and maintaining long-term survival. Business decisions should consider available resources, customer needs, market conditions, and possible risks. Good decision-making involves identifying a problem, collecting information, evaluating alternatives, choosing an option, and reviewing the result.",
+          keyTerms: [
+            "Business objective: A result an organization aims to achieve.",
+            "Profit maximization: Attempt to achieve the highest possible profit under given conditions.",
+            "Sales growth: Increase in the value or quantity of sales.",
+            "Customer satisfaction: The extent to which products and services meet customer expectations.",
+            "Decision-making: Process of selecting among available alternatives.",
+            "Business strategy: A plan for achieving organizational objectives."
+          ],
+          example: "A shop may decide to extend its opening hours after studying customer demand and operating costs.",
+          activity: "Write five objectives for a small business and explain how each can be measured.",
+          questions: [
+            {
+              question: "Mention four common business objectives.",
+              answer: "Profit, sales growth, customer satisfaction, and business survival."
+            },
+            {
+              question: "What is decision-making?",
+              answer: "The process of selecting among available alternatives."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Demand Forecasting and Market Research",
+          explanation: "Demand forecasting is the process of estimating how much customers may purchase in the future. Businesses use past sales records, customer surveys, market trends, seasonal patterns, and economic conditions to prepare forecasts. Market research involves collecting and analysing information about customers, competitors, and market opportunities. Accurate forecasting can help businesses plan inventory, staffing, production, and budgets.",
+          keyTerms: [
+            "Demand forecasting: Estimating future demand for goods or services.",
+            "Market research: Collection and analysis of market information.",
+            "Sales data: Records of completed sales transactions.",
+            "Consumer preference: A customer's likes and purchasing choices.",
+            "Market trend: A pattern of change in a market.",
+            "Seasonality: Repeated changes in demand at particular times of the year."
+          ],
+          example: "A bakery may examine previous sales records to estimate how many loaves customers are likely to buy during a festive period.",
+          activity: "Design five survey questions that a small business could ask its customers.",
+          questions: [
+            {
+              question: "What is demand forecasting?",
+              answer: "The process of estimating future demand for goods or services."
+            },
+            {
+              question: "Why is market research important?",
+              answer: "It helps businesses understand customers, competitors, and market opportunities."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Pricing Decisions and Strategies",
+          explanation: "Pricing is the process of determining how much customers should pay for a product or service. Businesses consider production costs, customer demand, competitors' prices, product quality, and their business objectives. Cost-based pricing uses costs as a starting point, while competition-based pricing considers prices charged by competitors. Value-based pricing considers the value customers believe they receive. Businesses should also consider affordability and applicable laws when setting prices.",
+          keyTerms: [
+            "Pricing: Process of determining the selling price of a product or service.",
+            "Cost-based pricing: Pricing method based on production and operating costs.",
+            "Competition-based pricing: Pricing that considers competitors' prices.",
+            "Value-based pricing: Pricing based on perceived customer value.",
+            "Markup: Amount added to cost to determine a selling price.",
+            "Price strategy: Planned approach to setting and adjusting prices."
+          ],
+          example: "A business calculates its production cost and studies competitors before choosing a suitable selling price.",
+          activity: "Create a fictional pricing plan for a product, showing its cost and proposed selling price.",
+          questions: [
+            {
+              question: "What is pricing?",
+              answer: "The process of determining the selling price of a product or service."
+            },
+            {
+              question: "Mention three pricing methods.",
+              answer: "Cost-based pricing, competition-based pricing, and value-based pricing."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Cost Analysis and Production Planning",
+          explanation: "Cost analysis involves identifying and examining the expenses associated with business activities. Businesses may have fixed costs, variable costs, direct costs, and indirect costs. Production planning determines what to produce, how much to produce, and what resources are required. Good planning helps reduce waste, control expenses, improve productivity, and ensure that products are available when customers need them.",
+          keyTerms: [
+            "Cost analysis: Examination of business expenses.",
+            "Fixed cost: Cost that remains unchanged with output within a relevant period.",
+            "Variable cost: Cost that changes with production or sales volume.",
+            "Direct cost: Expense that can be directly linked to a particular product or activity.",
+            "Indirect cost: Expense that supports operations but cannot easily be linked to one product.",
+            "Production planning: Organizing resources and activities for production."
+          ],
+          example: "A bakery identifies flour and packaging as production-related costs and considers rent and administration when preparing its overall budget.",
+          activity: "Prepare a simple production budget for a fictional business and classify its expenses.",
+          questions: [
+            {
+              question: "What is cost analysis?",
+              answer: "The examination of business expenses."
+            },
+            {
+              question: "What is production planning?",
+              answer: "The process of organizing resources and activities required for production."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Revenue, Profit, and Break-Even Analysis",
+          explanation: "Revenue is the income a business receives from selling goods or services before deducting expenses. Total revenue is commonly calculated by multiplying selling price by quantity sold. Profit is the amount remaining when total costs are deducted from total revenue. A business breaks even when total revenue equals total costs. Break-even analysis helps managers estimate the sales level required to cover costs and understand how changes in prices or expenses affect business performance.",
+          keyTerms: [
+            "Revenue: Income received from business sales before deducting expenses.",
+            "Total revenue: Selling price multiplied by quantity sold.",
+            "Profit: Amount remaining after total costs are deducted from revenue.",
+            "Loss: Situation where total costs exceed total revenue.",
+            "Break-even point: Level of sales where total revenue equals total costs.",
+            "Contribution per unit: Selling price per unit minus variable cost per unit."
+          ],
+          example: "If a business sells 100 items at ₦500 each, its total revenue is ₦50,000 before expenses are deducted.",
+          activity: "Calculate total revenue when 80 products are sold at ₦750 each. Then explain why revenue is not the same as profit.",
+          questions: [
+            {
+              question: "How is total revenue calculated?",
+              answer: "Selling price multiplied by quantity sold."
+            },
+            {
+              question: "What is the break-even point?",
+              answer: "The level of sales where total revenue equals total costs."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Competition and Business Strategy",
+          explanation: "Competition occurs when businesses seek to attract customers who have choices among different sellers. Businesses compete through price, product quality, customer service, innovation, convenience, and brand reputation. Competitive analysis helps an organization understand its strengths, weaknesses, opportunities, and threats. A clear strategy allows businesses to differentiate their products, serve customers effectively, and respond to changes in the market.",
+          keyTerms: [
+            "Competition: Rivalry between businesses seeking customers.",
+            "Competitive advantage: A strength that helps a business perform better than competitors.",
+            "Differentiation: Making a product or service distinct from alternatives.",
+            "Innovation: Introduction of new or improved ideas, products, or processes.",
+            "SWOT analysis: Examination of strengths, weaknesses, opportunities, and threats.",
+            "Brand reputation: Public perception of a business or its products."
+          ],
+          example: "A bakery may attract customers through consistent product quality, reliable delivery, and good customer service.",
+          activity: "Prepare a simple SWOT analysis for a fictional small business.",
+          questions: [
+            {
+              question: "What is competitive advantage?",
+              answer: "A strength that helps a business perform better than competitors."
+            },
+            {
+              question: "What does SWOT stand for?",
+              answer: "Strengths, Weaknesses, Opportunities, and Threats."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Business Risk and Economic Planning",
+          explanation: "Business risk refers to uncertainty that may affect an organization's ability to achieve its objectives. Risks may arise from changing customer demand, rising costs, competition, supply interruptions, technology changes, or economic conditions. Businesses can manage risks by identifying possible problems, assessing their likelihood and impact, developing contingency plans, keeping accurate records, and reviewing performance regularly. Economic planning helps businesses prepare for future opportunities and challenges.",
+          keyTerms: [
+            "Business risk: Uncertainty that may affect business objectives.",
+            "Risk assessment: Process of identifying and evaluating possible risks.",
+            "Contingency plan: Alternative plan prepared for unexpected situations.",
+            "Business budget: Financial plan for expected income and expenses.",
+            "Cash flow: Movement of money into and out of a business.",
+            "Business sustainability: Ability of a business to continue operating over time."
+          ],
+          example: "A business that depends on one supplier may identify alternative suppliers in case deliveries are interrupted.",
+          activity: "Identify five risks facing a small business and suggest a reasonable response to each.",
+          questions: [
+            {
+              question: "What is business risk?",
+              answer: "Uncertainty that may affect an organization's ability to achieve its objectives."
+            },
+            {
+              question: "What is a contingency plan?",
+              answer: "An alternative plan prepared for unexpected situations."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define business economics.",
+          answer: "The application of economic principles to business decisions."
+        },
+        {
+          question: "Mention four common business objectives.",
+          answer: "Profit, sales growth, customer satisfaction, and business survival."
+        },
+        {
+          question: "What is demand forecasting?",
+          answer: "Estimating future demand for goods or services."
+        },
+        {
+          question: "Mention three pricing methods.",
+          answer: "Cost-based pricing, competition-based pricing, and value-based pricing."
+        },
+        {
+          question: "Differentiate between fixed and variable costs.",
+          answer: "Fixed costs remain unchanged with output within a relevant period, while variable costs change with output."
+        },
+        {
+          question: "How is total revenue calculated?",
+          answer: "Selling price multiplied by quantity sold."
+        },
+        {
+          question: "What is profit?",
+          answer: "The amount remaining after total costs are deducted from revenue."
+        },
+        {
+          question: "Define competitive advantage.",
+          answer: "A strength that helps a business perform better than competitors."
+        },
+        {
+          question: "What does SWOT stand for?",
+          answer: "Strengths, Weaknesses, Opportunities, and Threats."
+        },
+        {
+          question: "What is a contingency plan?",
+          answer: "An alternative plan prepared for unexpected situations."
+        }
+      ],
+
+      summary: "Business economics applies economic knowledge to practical business decisions. It helps organizations understand customer demand, set prices, manage production costs, calculate revenue and profit, compete effectively, and prepare for business risks. These skills support informed planning and long-term business sustainability."
+    },
+
+    {
+      id: "financial-literacy",
+      title: "Financial Literacy",
+      faculty: "Economics",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "This course introduces financial literacy and teaches students how to manage money responsibly. Students learn about budgeting, saving, banking, financial planning, responsible borrowing, investment fundamentals, financial risks, and entrepreneurship. The course develops practical knowledge for making informed financial decisions and building long-term financial stability.",
+
+      objectives: [
+        "Define financial literacy and explain its importance.",
+        "Understand personal budgeting.",
+        "Learn the importance of saving money.",
+        "Understand banking and financial services.",
+        "Explain responsible borrowing and debt management.",
+        "Understand basic investment concepts and risks.",
+        "Develop financial planning skills.",
+        "Understand financial fraud prevention and consumer protection."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Financial Literacy",
+          explanation: "Financial literacy is the ability to understand and manage money effectively. It includes knowing how to earn, spend, save, borrow, and plan money. Financially literate individuals can make informed decisions about their financial needs and responsibilities. Financial literacy is important for students, workers, entrepreneurs, and families because it helps them avoid unnecessary financial difficulties and plan for future goals.",
+          keyTerms: [
+            "Financial literacy: Knowledge and skills needed to make informed financial decisions.",
+            "Personal finance: Management of an individual's money and financial activities.",
+            "Income: Money received from work, business, or other sources.",
+            "Expenses: Money spent on goods, services, and obligations.",
+            "Financial goal: A specific objective a person wants to achieve using financial resources."
+          ],
+          example: "A student who understands financial literacy can plan how to use available money for transportation, learning materials, savings, and other needs.",
+          activity: "Write five reasons why financial literacy is important in everyday life.",
+          questions: [
+            {
+              question: "What is financial literacy?",
+              answer: "The knowledge and skills needed to make informed financial decisions."
+            },
+            {
+              question: "Mention three areas of personal finance.",
+              answer: "Budgeting, saving, and responsible borrowing."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 2: Budgeting and Money Management",
+          explanation: "A budget is a financial plan showing expected income and expenses over a particular period. Budgeting helps people understand where their money comes from and where it goes. A good budget distinguishes between needs and wants and allows room for savings. People should review their budgets regularly and adjust them when income or expenses change. Spending more than available income without a sustainable plan can create financial difficulties.",
+          keyTerms: [
+            "Budget: A plan for expected income and expenses.",
+            "Income: Money received from different sources.",
+            "Expense: Money spent on goods and services.",
+            "Needs: Essential items required for everyday living.",
+            "Wants: Non-essential items people may desire.",
+            "Cash flow: Movement of money into and out of a person or business."
+          ],
+          example: "A person receiving ₦100,000 monthly can prepare a budget that allocates money to essential expenses, savings, education, and other responsibilities.",
+          activity: "Prepare a fictional monthly budget using an income of ₦100,000. Include at least five spending categories and a savings allocation.",
+          questions: [
+            {
+              question: "What is a budget?",
+              answer: "A financial plan showing expected income and expenses."
+            },
+            {
+              question: "Differentiate between needs and wants.",
+              answer: "Needs are essential for living, while wants are non-essential desires."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 3: Saving and Emergency Funds",
+          explanation: "Saving means keeping part of available income for future use instead of spending everything immediately. People save for education, business plans, emergencies, family responsibilities, and other goals. An emergency fund is money reserved for unexpected necessary expenses. Saving regularly can help individuals become more financially prepared. The amount saved depends on income, responsibilities, and personal circumstances.",
+          keyTerms: [
+            "Saving: Keeping money for future use.",
+            "Savings goal: A target amount a person intends to save.",
+            "Emergency fund: Money reserved for unexpected necessary expenses.",
+            "Interest: Money paid or earned for the use of money.",
+            "Compound interest: Interest calculated on the original amount and previously accumulated interest.",
+            "Financial discipline: Consistent habits that support responsible money management."
+          ],
+          example: "A person who saves a small amount regularly may gradually build money for education or unexpected expenses.",
+          activity: "Create a simple three-month savings plan using a fictional monthly income.",
+          questions: [
+            {
+              question: "What is saving?",
+              answer: "Keeping money for future use rather than spending it immediately."
+            },
+            {
+              question: "What is an emergency fund?",
+              answer: "Money reserved for unexpected necessary expenses."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 4: Banking and Financial Services",
+          explanation: "Banks and other regulated financial institutions provide services that help individuals and businesses manage money. These services may include savings accounts, current accounts, transfers, payment services, and loans. Customers should understand account terms, charges, transaction records, and security requirements before using financial services. In Nigeria, the Central Bank of Nigeria regulates the banking system, while other relevant authorities supervise different categories of financial institutions.",
+          keyTerms: [
+            "Bank: Financial institution that provides banking services.",
+            "Savings account: Account designed primarily for keeping money.",
+            "Current account: Account commonly used for frequent transactions.",
+            "Bank transfer: Movement of money from one account to another.",
+            "Transaction statement: Record of financial transactions.",
+            "Financial regulation: Rules and supervision governing financial institutions."
+          ],
+          example: "A business owner may use a bank account to receive customer payments, pay suppliers, and maintain transaction records.",
+          activity: "Compare the general purposes of savings accounts and current accounts.",
+          questions: [
+            {
+              question: "Mention four services offered by financial institutions.",
+              answer: "Savings accounts, transfers, payment services, and loans."
+            },
+            {
+              question: "Why should customers review transaction statements?",
+              answer: "To monitor transactions and identify possible errors or unauthorized activity."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 5: Borrowing, Credit, and Debt Management",
+          explanation: "Borrowing involves receiving money or resources with an agreement to repay them, often with interest and additional charges. Credit can help individuals and businesses meet financial needs, but borrowing creates obligations. Before accepting a loan, borrowers should understand the interest rate, repayment period, total repayment amount, penalties, and other conditions. Responsible debt management involves borrowing only when appropriate and making realistic repayment plans.",
+          keyTerms: [
+            "Loan: Money borrowed under agreed repayment conditions.",
+            "Credit: An arrangement that allows payment or borrowing now and repayment later.",
+            "Interest rate: Percentage charged on borrowed money or earned on savings.",
+            "Principal: Original amount borrowed or invested.",
+            "Repayment: Payment made to settle a financial obligation.",
+            "Debt management: Planning and controlling outstanding financial obligations."
+          ],
+          example: "A small business considering a loan should calculate whether its expected income can reasonably support the agreed repayments.",
+          activity: "List six questions someone should ask before accepting a loan.",
+          questions: [
+            {
+              question: "What is a loan?",
+              answer: "Money borrowed under agreed repayment conditions."
+            },
+            {
+              question: "Why is it important to understand loan terms?",
+              answer: "To know the repayment obligations, interest, charges, and possible risks."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 6: Introduction to Investment",
+          explanation: "Investment involves committing money or other resources to an asset or activity with the expectation of receiving future benefits. Examples include business ownership, government securities, and shares. Investments involve different levels of risk, and returns are not guaranteed. Before making an investment decision, individuals should understand the product, its risks, costs, time horizon, and whether the provider is properly regulated. Investment decisions should be based on research rather than promises of guaranteed high returns.",
+          keyTerms: [
+            "Investment: Commitment of resources with the expectation of future benefits.",
+            "Return: Gain or loss resulting from an investment.",
+            "Risk: Possibility that an actual outcome differs from the expected outcome.",
+            "Diversification: Spreading resources across different investments.",
+            "Asset: Something with economic value owned or controlled by a person or organization.",
+            "Liquidity: How easily an asset can be converted into cash."
+          ],
+          example: "A person researching government securities should understand their terms, maturity dates, risks, and expected returns before making a decision.",
+          activity: "Compare savings and investment by explaining their purposes, potential benefits, and risks.",
+          questions: [
+            {
+              question: "What is investment?",
+              answer: "The commitment of resources with the expectation of future benefits."
+            },
+            {
+              question: "What is diversification?",
+              answer: "Spreading resources across different investments to manage risk."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 7: Financial Planning and Financial Goals",
+          explanation: "Financial planning is the process of organizing financial resources to meet present responsibilities and future objectives. Financial goals should be clear, realistic, and measurable. Short-term goals may involve saving for learning materials, while long-term goals may include education or business development. A financial plan should consider income, expenses, savings, possible risks, and changing circumstances. Regular review helps individuals remain aware of their progress.",
+          keyTerms: [
+            "Financial planning: Organizing money to meet financial objectives.",
+            "Short-term goal: A financial objective intended for a relatively near future.",
+            "Long-term goal: A financial objective requiring a longer planning period.",
+            "Financial target: A measurable amount or result to achieve.",
+            "Net worth: Difference between total assets and total liabilities.",
+            "Financial review: Examination of financial progress and decisions."
+          ],
+          example: "Someone planning to start a small business may estimate startup expenses, identify possible income sources, and prepare a savings target.",
+          activity: "Prepare a fictional financial plan with one short-term goal and one long-term goal.",
+          questions: [
+            {
+              question: "What is financial planning?",
+              answer: "The process of organizing money to meet financial objectives."
+            },
+            {
+              question: "What is net worth?",
+              answer: "The difference between total assets and total liabilities."
+            }
+          ]
+        },
+
+        {
+          title: "Lesson 8: Financial Security, Fraud Prevention, and Consumer Protection",
+          explanation: "Financial security involves protecting money, personal information, and financial accounts from unauthorized access and fraud. Financial fraud may involve false investment offers, impersonation, fake payment notifications, or requests for confidential account information. People should protect their passwords and PINs, verify transaction details, use official financial service channels, and review account activity. They should never share confidential security information with strangers. Consumers should understand their rights and know how to report suspicious financial activities through appropriate official channels.",
+          keyTerms: [
+            "Financial security: Protection of money and financial information.",
+            "Fraud: Dishonest activity intended to obtain money or benefits.",
+            "Phishing: Attempt to obtain confidential information through deceptive messages or websites.",
+            "Identity theft: Unauthorized use of another person's identifying information.",
+            "Consumer protection: Measures that safeguard customers against unfair or deceptive practices.",
+            "Transaction verification: Checking that a financial transaction is genuine and accurate."
+          ],
+          example: "A person receives a message claiming to be from a bank and requesting their PIN. The person should not share the PIN and should contact the bank through its official channel.",
+          activity: "Identify five warning signs of financial fraud and explain how consumers can protect themselves.",
+          questions: [
+            {
+              question: "What is phishing?",
+              answer: "An attempt to obtain confidential information through deceptive messages or websites."
+            },
+            {
+              question: "Should someone share their banking PIN with a caller claiming to be a bank officer?",
+              answer: "No. Banking PINs and passwords must remain confidential."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define financial literacy.",
+          answer: "The knowledge and skills needed to make informed financial decisions."
+        },
+        {
+          question: "What is a budget?",
+          answer: "A financial plan showing expected income and expenses."
+        },
+        {
+          question: "Differentiate between needs and wants.",
+          answer: "Needs are essential items, while wants are non-essential desires."
+        },
+        {
+          question: "What is an emergency fund?",
+          answer: "Money reserved for unexpected necessary expenses."
+        },
+        {
+          question: "Mention four services offered by financial institutions.",
+          answer: "Savings accounts, transfers, payment services, and loans."
+        },
+        {
+          question: "What is a loan?",
+          answer: "Money borrowed under agreed repayment conditions."
+        },
+        {
+          question: "Why should people understand investment risks?",
+          answer: "Because investment returns are not guaranteed and money can be lost."
+        },
+        {
+          question: "Define diversification.",
+          answer: "Spreading resources across different investments to manage risk."
+        },
+        {
+          question: "What is net worth?",
+          answer: "The difference between total assets and total liabilities."
+        },
+        {
+          question: "Mention three ways to protect financial information.",
+          answer: "Keep PINs confidential, use official financial channels, and verify suspicious transactions."
+        }
+      ],
+
+      summary: "Financial literacy provides practical knowledge for managing money responsibly. It covers budgeting, saving, banking, borrowing, investment, financial planning, and fraud prevention. These skills help individuals make informed decisions, protect their financial information, manage obligations, and prepare for future goals."
+    }
+
