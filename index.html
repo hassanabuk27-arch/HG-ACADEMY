@@ -3,9 +3,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#082b24">
-<title>HG ACADEMY</title>
+<title>HG ACADEMY | Learn Today. Build Tomorrow.</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f3f6fa;color:#172033;font-family:Arial,sans-serif}
@@ -13,10 +13,11 @@ header{background:#082b24;color:white;padding:24px 18px}
 header h1{color:#d5b45b;font-size:32px;margin:0}
 header p{margin:8px 0}
 nav{display:flex;flex-wrap:wrap;gap:8px;background:white;padding:12px;position:sticky;top:0;z-index:5;box-shadow:0 2px 8px #ddd}
-button{background:#087b58;color:white;border:0;border-radius:8px;padding:13px 16px;font-weight:bold;cursor:pointer}
+button{background:#087b58;color:white;border:0;border-radius:8px;padding:12px 15px;font-weight:bold;cursor:pointer;margin:3px}
+button:disabled{opacity:.5;cursor:not-allowed}
 button.light{background:#e5f2ec;color:#075b43}
-main{max-width:1000px;margin:auto;padding:16px}
-.panel,.card,.course{background:white;padding:20px;border-radius:13px;margin:12px 0;box-shadow:0 2px 12px #0000000b}
+main{max-width:1050px;margin:auto;padding:16px}
+.panel,.card,.course{background:white;padding:18px;border-radius:13px;margin:12px 0;box-shadow:0 2px 12px #0000000b}
 input{width:100%;padding:13px;border:1px solid #ccd4df;border-radius:8px;margin:8px 0 14px;font-size:16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
 .hidden{display:none!important}
@@ -29,6 +30,11 @@ h2,h3,h4{color:#075b43}
 .notice{padding:12px;background:#fff0d6;color:#744b00;border-radius:8px;margin:10px 0;display:none;overflow-wrap:anywhere}
 .success{background:#e4f6e9;color:#14532d}
 .small{font-size:13px;color:#64748b}
+.progress{height:10px;background:#e5e7eb;border-radius:20px;overflow:hidden;margin:10px 0}
+.progress span{display:block;height:100%;background:#087b58;width:0}
+.quiz-option{display:block;background:white;border:1px solid #d5dce5;padding:12px;border-radius:8px;margin:7px 0;cursor:pointer}
+.quiz-option input{width:auto;margin:0 8px 0 0}
+.lesson-content img{max-width:100%;border-radius:10px}
 footer{text-align:center;padding:30px;color:#64748b}
 </style>
 </head>
@@ -81,6 +87,11 @@ footer{text-align:center;padding:30px;color:#64748b}
 <div class="card"><h3>37 Courses</h3><p>Build your knowledge and skills.</p></div>
 <div class="card"><h3>Learning Room</h3><p>Access your enrolled courses.</p></div>
 </div>
+<div class="panel">
+<h3>My Learning Progress</h3>
+<p id="overallProgress">0 lessons completed</p>
+<div class="progress"><span id="overallBar"></span></div>
+</div>
 </section>
 
 <section id="faculties" class="hidden">
@@ -105,6 +116,7 @@ footer{text-align:center;padding:30px;color:#64748b}
 <p id="learningFaculty"></p>
 <div id="courseIntroduction"></div>
 <h3>Course Lessons</h3>
+<p class="small">Zaɓi darasi domin fara karatu.</p>
 <div id="lessonList"></div>
 <div id="lessonContent" class="card lesson-content">
 <p>Select a lesson to begin learning.</p>
@@ -125,6 +137,7 @@ footer{text-align:center;padding:30px;color:#64748b}
 <footer>
 <strong>HG ACADEMY</strong>
 <p>Learn Today. Build Tomorrow.</p>
+<p class="small">Educational learning platform.</p>
 </footer>
 
 <script type="module">
@@ -153,6 +166,7 @@ const auth=getAuth(app);
 const db=getFirestore(app);
 let currentUser=null;
 let activeLessons=[];
+let activeCourse=null;
 
 const faculties={
 "Computer Engineering":["Computer Fundamentals","HTML and CSS","JavaScript","Python Programming","Web Development","Database Systems"],
@@ -174,148 +188,339 @@ Object.keys(faculties).forEach(faculty=>{
  });
 });
 
-/* DETAILED COMPUTER FUNDAMENTALS COURSE */
+/* LESSON CONTENT */
 
 const lessonBank={
+
 "Computer Fundamentals":[
+
 {
 title:"Module 1 - Lesson 1: What is a Computer?",
 sections:[
-["Introduction","A computer is an electronic device that accepts data, processes that data according to instructions, stores information and produces useful results. Computers are important tools in modern society. They are used in schools, hospitals, banks, offices, homes, factories and research centres."],
-["Understanding the meaning of Data","Data means raw facts that have not yet been organised into meaningful information. Data can include numbers, names, dates, words, measurements or symbols. For example, the numbers 45, 60 and 75 are data when presented without explanation."],
+["Introduction","A computer is an electronic device that accepts data, processes that data according to instructions, stores information and produces useful results. Computers are used in schools, hospitals, banks, offices, homes and research centres."],
+["Understanding Data","Data means raw facts that have not yet been organised into meaningful information. Data can include numbers, names, dates, words, measurements or symbols. For example, the numbers 45, 60 and 75 are data when presented without explanation."],
 ["Understanding Information","Information is data that has been processed and organised so that it becomes meaningful. If 45, 60 and 75 are examination scores, their average is 60. The average gives us useful information about performance."],
-["How a computer works","A computer generally follows four major stages: Input, Processing, Output and Storage. Input is the data entered into the computer. Processing is the work performed on the data. Output is the result. Storage keeps data and information for future use."],
-["Why computers are useful","Computers can perform calculations quickly, store large amounts of information, help people communicate and support research. However, computers depend on instructions and information supplied by people or other systems."]
+["How a Computer Works","A computer generally follows four major stages: Input, Processing, Output and Storage. Input is the data entered into the computer. Processing is the work performed on the data. Output is the result. Storage keeps data for future use."],
+["Why Computers Are Useful","Computers perform calculations quickly, store large amounts of information, help people communicate and support research. However, computers depend on instructions and information supplied by people or other systems."]
 ],
 examples:[
-"Example 1: A school enters students' examination scores into a computer. The scores are input data. The computer calculates the average. The average is output information.",
-"Example 2: A shop records the prices of items sold each day. The computer can calculate total sales and store the results for future reference."
+"A school enters students' examination scores into a computer. The scores are input data. The computer calculates the average. The average is output information.",
+"A shop records the prices of items sold each day. A computer can calculate total sales and store the results."
 ],
-practical:"Imagine that you manage a small shop. Write down five items and their prices. Add the prices together manually. Identify the input, processing and output in this activity.",
-keyPoints:["A computer is an electronic device.","Data consists of raw facts.","Information is processed, meaningful data.","The computer cycle includes Input, Processing, Output and Storage.","Computers require instructions to perform tasks."],
+practical:"Imagine that you manage a small shop. Write down five items and their prices. Add the prices together. Identify the input, processing and output.",
+keyPoints:["A computer is an electronic device.","Data consists of raw facts.","Information is processed data.","The computer cycle includes Input, Processing, Output and Storage."],
 questions:["What is a computer?","Explain the difference between data and information.","Name the four basic stages of computer operation.","Give two examples of where computers are used."]
 },
+
 {
 title:"Module 1 - Lesson 2: Characteristics of Computers",
 sections:[
-["Introduction","Computers have special characteristics that make them useful for many tasks. These characteristics explain why computers are used in education, business, science and communication."],
-["Speed","Computers can perform many operations very quickly. A person may need a long time to calculate a large collection of figures manually, while a computer can perform the calculations much faster."],
-["Accuracy","A computer can produce accurate results when it receives correct data and instructions. Incorrect input or incorrect instructions can still produce incorrect results. This is why people must check the information entered into a computer."],
-["Storage Capacity","Computers can store documents, pictures, videos, records and many other types of files. These files can be organised and retrieved when needed."],
-["Automation","After a task has been properly programmed or configured, a computer can perform it automatically. For example, a computer can generate a monthly sales report using recorded sales data."],
-["Consistency and Reliability","A computer can repeat the same operation many times and produce consistent results when the data and instructions remain the same. Reliability also depends on proper maintenance and a suitable working environment."]
+["Introduction","Computers have special characteristics that make them useful for many tasks."],
+["Speed","Computers can perform many operations very quickly. A person may need a long time to calculate many figures manually, while a computer can perform the calculations much faster."],
+["Accuracy","A computer can produce accurate results when it receives correct data and instructions. Incorrect input can still produce incorrect results."],
+["Storage Capacity","Computers can store documents, pictures, videos, records and many other types of files."],
+["Automation","After a task has been properly programmed, a computer can perform it automatically. For example, it can generate a monthly sales report."],
+["Consistency and Reliability","A computer can repeat the same operation many times and produce consistent results when the data and instructions remain the same."]
 ],
-examples:[
-"A bank uses computer systems to calculate account balances. Speed helps it process many transactions.",
-"A school uses a spreadsheet to calculate examination totals. Accuracy depends on entering the correct marks and using the correct formula."
-],
+examples:["A bank uses computer systems to calculate account balances.","A school uses a spreadsheet to calculate examination totals."],
 practical:"Think of three activities in your community that could be made easier with computers. Explain how speed, accuracy or storage could help.",
-keyPoints:["Speed allows fast processing.","Accuracy depends on correct input and instructions.","Storage keeps information for future use.","Automation allows programmed tasks to run automatically.","Computers can repeat operations consistently."],
+keyPoints:["Speed allows fast processing.","Accuracy depends on correct input.","Storage keeps information.","Automation allows programmed tasks to run automatically."],
 questions:["Explain three characteristics of computers.","Why can a computer produce an incorrect answer?","What is automation?","Give one example of computer storage."]
 },
+
 {
 title:"Module 1 - Lesson 3: Limitations of Computers",
 sections:[
 ["Introduction","Although computers are powerful tools, they also have limitations. Understanding these limitations helps people use computers responsibly."],
-["Dependence on Instructions","A computer needs instructions or software to perform tasks. It does not independently understand every human problem. Its output depends on the instructions and data it receives."],
+["Dependence on Instructions","A computer needs instructions or software to perform tasks. Its output depends on the instructions and data it receives."],
 ["Incorrect Input","If incorrect information is entered, the computer may produce an incorrect result. This is often described as garbage in, garbage out."],
-["Power and Equipment","Many computers require electricity or charged batteries. Hardware faults, damaged storage devices and network problems can interrupt work."],
-["Security and Privacy","Computer systems can be exposed to security risks if they are poorly protected. Users should use strong passwords, update software and avoid suspicious links."],
-["Human Responsibility","People remain responsible for checking important information and making appropriate decisions. Computers are tools that support human work."]
+["Power and Equipment","Many computers require electricity or charged batteries. Hardware faults and network problems can interrupt work."],
+["Security and Privacy","Computer systems can face security risks if poorly protected. Users should use strong passwords and avoid suspicious links."],
+["Human Responsibility","People remain responsible for checking important information and making appropriate decisions."]
 ],
-examples:[
-"If a cashier enters ₦5,000 instead of ₦500, the computer may calculate the wrong total. The problem began with incorrect input.",
-"If a computer loses power before work is saved, some unsaved information may be lost."
-],
-practical:"Imagine that a school computer displays the wrong examination result. List three possible causes and explain how the school could check the result.",
-keyPoints:["Computers need instructions.","Incorrect input can produce incorrect output.","Computers may depend on electricity and working equipment.","Security and privacy require attention.","People must verify important results."],
-questions:["What does garbage in, garbage out mean?","Mention three limitations of computers.","Why should users protect their information?","Who is responsible for checking important computer results?"]
+examples:["If a cashier enters ₦5,000 instead of ₦500, the computer may calculate the wrong total.","If a computer loses power before work is saved, some unsaved information may be lost."],
+practical:"Imagine that a school computer displays the wrong examination result. List three possible causes.",
+keyPoints:["Computers need instructions.","Incorrect input can produce incorrect output.","Computers may depend on electricity.","People must verify important results."],
+questions:["What does garbage in, garbage out mean?","Mention three limitations of computers.","Why should users protect their information?","Who is responsible for checking important results?"]
 },
+
 {
 title:"Module 1 - Lesson 4: Types of Computers",
 sections:[
-["Introduction","Computers come in different forms and sizes. They can be classified according to their purpose, capacity and the kind of data they process."],
-["Desktop Computers","A desktop computer is usually designed to stay in one location, such as a home, school or office. It commonly uses a separate monitor, keyboard and mouse."],
-["Laptop Computers","A laptop is a portable computer with a built-in screen, keyboard and battery. It allows users to work in different locations."],
-["Tablet Computers","A tablet is a portable device with a touchscreen. It is commonly used for reading, learning, browsing and communication."],
-["Servers","A server is a computer system that provides services or resources to other computers over a network. For example, a school may use a server to manage shared files."],
-["Supercomputers and Embedded Computers","Supercomputers are designed for highly demanding calculations and scientific work. Embedded computers are built into other devices, such as vehicles and household equipment."]
+["Introduction","Computers come in different forms and sizes. They can be classified according to their purpose and capacity."],
+["Desktop Computers","A desktop computer is usually designed to stay in one location, such as a home, school or office."],
+["Laptop Computers","A laptop is a portable computer with a built-in screen, keyboard and battery."],
+["Tablet Computers","A tablet is a portable device with a touchscreen. It is commonly used for reading, learning and communication."],
+["Servers","A server is a computer system that provides services or resources to other computers over a network."],
+["Supercomputers and Embedded Computers","Supercomputers are designed for demanding calculations. Embedded computers are built into other devices, such as vehicles and household equipment."]
 ],
-examples:[
-"A student may use a laptop to prepare an assignment at home.",
-"A hospital may use server systems to manage access to digital records.",
-"A washing machine may contain an embedded computer that controls its operations."
-],
-practical:"Identify five computer-based devices around you. Write down what each device is used for and whether it is portable or fixed.",
+examples:["A student may use a laptop to prepare an assignment.","A hospital may use server systems to manage access to digital records.","A washing machine may contain an embedded computer."],
+practical:"Identify five computer-based devices around you. Write down what each device is used for.",
 keyPoints:["Desktop computers are usually stationary.","Laptops are portable.","Tablets commonly use touchscreens.","Servers provide shared services.","Embedded computers control other devices."],
 questions:["What is a laptop?","Explain the function of a server.","Give two examples of embedded computers.","What is one difference between a desktop and a tablet?"]
 },
+
 {
 title:"Module 1 - Lesson 5: Uses of Computers in Society",
 sections:[
-["Education","Schools use computers to prepare learning materials, conduct research, organise student records and support online learning. Students can use computers to write assignments and practise new skills."],
-["Healthcare","Healthcare organisations use computer systems for administrative records, appointment management, research and other authorised tasks. Professional judgement remains essential in healthcare."],
-["Business and Banking","Businesses use computers to record sales, prepare reports, manage stock and communicate with customers. Banks use computer systems to support account services and transaction processing."],
-["Communication","Computers support email, video meetings, messaging and online collaboration. These tools help people communicate across different locations."],
-["Agriculture","Computers can help farmers organise records, study weather information, manage business activities and access agricultural learning resources."],
-["Responsible Use","Users should respect privacy, protect passwords, verify information and follow applicable laws and organisational rules."]
+["Education","Schools use computers to prepare learning materials, conduct research, organise student records and support online learning."],
+["Healthcare","Healthcare organisations use computer systems for administrative records, appointment management and research."],
+["Business and Banking","Businesses use computers to record sales, prepare reports, manage stock and communicate with customers."],
+["Communication","Computers support email, video meetings, messaging and online collaboration."],
+["Agriculture","Computers can help farmers organise records, study weather information and access agricultural learning resources."],
+["Responsible Use","Users should respect privacy, protect passwords, verify information and follow applicable rules."]
 ],
-examples:[
-"A farmer records the quantity of crops harvested each season and compares the records to understand production changes.",
-"A bakery uses a spreadsheet to record daily bread sales and calculate the total revenue."
+examples:["A farmer records the quantity of crops harvested each season.","A bakery uses a spreadsheet to record daily bread sales."],
+practical:"Choose one business in your community. Describe three ways a computer could help it.",
+keyPoints:["Computers support education and research.","They help organisations manage information.","They support communication and business activities.","Responsible use protects information."],
+questions:["Mention four uses of computers in society.","How can a computer help a small business?","Give two examples of computer use in education.","Why is privacy important?"]
+},
+
+{
+title:"Module 2 - Lesson 1: Meaning of Computer Hardware",
+sections:[
+["Introduction","Computer Hardware means the physical parts of a computer that can be seen and touched. Hardware includes the keyboard, mouse, monitor, processor, storage devices and other physical components."],
+["Hardware and Software","Hardware is the physical equipment. Software is the set of programs and instructions that tell the computer what to do. Both work together to make a computer useful."],
+["Internal Hardware","Internal hardware is found inside the computer case. Examples include the motherboard, CPU, RAM and storage drives."],
+["External Hardware","External hardware is connected to the computer from outside. Examples include a keyboard, mouse, monitor, printer and speakers."],
+["Why Hardware Matters","Hardware provides the physical equipment needed to enter, process, store and display information."]
 ],
-practical:"Choose one business in your community. Describe three ways a computer could help it improve its daily operations.",
-keyPoints:["Computers support education and research.","They help organisations manage information.","They support communication and business activities.","They can assist agricultural record keeping.","Responsible use protects people and information."],
-questions:["Mention four uses of computers in society.","How can a computer help a small business?","Give two examples of computer use in education.","Why is privacy important when using computers?"]
+examples:["When you type a letter, the keyboard is hardware. The word-processing application is software.","A monitor displays the work created by the computer. The monitor is hardware."],
+practical:"Look at a computer or laptop. Write down five physical parts you can identify. Classify them as internal or external hardware where possible.",
+keyPoints:["Hardware is physical equipment.","Software consists of programs and instructions.","Hardware can be internal or external.","Hardware and software work together."],
+questions:["What is computer hardware?","Give five examples of hardware.","What is the difference between hardware and software?","Mention two internal hardware components."]
+},
+
+{
+title:"Module 2 - Lesson 2: Input Devices",
+sections:[
+["Introduction","Input devices are computer components used to enter data and instructions into a computer. They allow people to communicate with computer systems."],
+["Keyboard","A keyboard is used to enter letters, numbers, symbols and commands. For example, a student can use it to type an assignment."],
+["Mouse","A mouse controls the pointer on the screen. It can be used to select items, open files, click buttons and scroll through pages."],
+["Scanner","A scanner captures printed documents or photographs and converts them into digital files that a computer can store."],
+["Microphone","A microphone captures sound and sends it into a computer. It can be used for voice recording and online meetings."],
+["Webcam","A webcam captures images and video. It is useful for video calls and online lessons."],
+["Other Input Devices","Touchscreens, barcode readers, game controllers and biometric readers are also examples of input devices."]
+],
+examples:["A student types a name using a keyboard.","A teacher uses a microphone during an online class.","An office scans a paper document to create a digital copy."],
+practical:"Identify three input devices. Explain what information each one sends into a computer.",
+keyPoints:["Input devices enter data.","Keyboard enters text.","Mouse controls the pointer.","Scanner captures documents.","Microphone captures sound.","Webcam captures video."],
+questions:["What is an input device?","Mention five input devices.","What is the function of a scanner?","How does a microphone help a computer user?"]
+},
+
+{
+title:"Module 2 - Lesson 3: Output Devices",
+sections:[
+["Introduction","Output devices present the results of computer processing. Output may be displayed visually, printed on paper or delivered as sound."],
+["Monitor","A monitor displays text, images, video and other visual information. It is also called a display screen."],
+["Printer","A printer produces a physical copy of digital information on paper. This printed result is often called a hard copy."],
+["Speakers","Speakers produce sound from a computer. They are used for music, recorded lessons, alerts and other audio."],
+["Projector","A projector displays computer images on a large screen or wall so that many people can view them."],
+["Headphones","Headphones allow one person to listen to audio from a computer without using external speakers."]
+],
+examples:["A student reads a lesson on a monitor.","A school prints examination timetables using a printer.","A lecturer uses a projector to display slides."],
+practical:"Imagine you are preparing a classroom lesson. Explain how a monitor, printer and projector could help.",
+keyPoints:["Output devices present results.","Monitor displays visual information.","Printer produces paper copies.","Speakers produce sound.","Projectors display large images."],
+questions:["What is an output device?","Mention four output devices.","What is a hard copy?","What is the function of a projector?"]
+},
+
+{
+title:"Module 2 - Lesson 4: Storage Devices",
+sections:[
+["Introduction","Storage devices are used to keep digital information so that it can be accessed later. Information may include documents, photographs, videos and applications."],
+["Hard Disk Drive (HDD)","An HDD stores information on magnetic rotating disks. It is commonly used for storing operating systems, documents and other files."],
+["Solid State Drive (SSD)","An SSD stores data using flash memory chips. It has no moving mechanical disks and is generally faster than a traditional HDD."],
+["USB Flash Drive","A flash drive is a small portable storage device that connects through a USB port. It can be used to transfer files between compatible devices."],
+["Memory Card","Memory cards are small storage devices commonly used in cameras and some other electronic devices."],
+["Optical Discs","CDs and DVDs store information using optical technology. They are less common today than many modern storage options."],
+["Backup and Safe Storage","A backup is an additional copy of important information. Keeping backups helps protect files if the original copy is lost or damaged."]
+],
+examples:["A student saves a PDF lesson on a computer SSD.","A teacher copies a presentation to a USB flash drive to use on another computer.","A photographer stores pictures on a memory card."],
+practical:"Write down three types of storage devices. Explain one situation in which each could be useful.",
+keyPoints:["Storage devices keep digital information.","HDD uses magnetic storage.","SSD uses flash memory.","Flash drives are portable.","Backups help protect important files."],
+questions:["What is a storage device?","What is one difference between HDD and SSD?","What is a USB flash drive used for?","Why are backups important?"]
+},
+
+{
+title:"Module 2 - Lesson 5: CPU - The Brain of the Computer",
+sections:[
+["Introduction","CPU means Central Processing Unit. It is the main processing component of a computer. It executes instructions, performs calculations and coordinates many operations."],
+["Why CPU is Called the Brain","The CPU processes instructions from programs and works with other computer components. It helps the computer perform tasks such as calculations, opening applications and managing operations."],
+["Arithmetic Logic Unit (ALU)","The ALU performs arithmetic operations such as addition and subtraction. It also performs logical comparisons, such as checking whether one value is greater than another."],
+["Control Unit (CU)","The Control Unit coordinates the execution of instructions. It helps direct the movement of information between the CPU, memory and other components."],
+["Registers","Registers are very small and very fast storage locations inside the CPU. They temporarily hold information that the processor needs while executing instructions."],
+["CPU Clock and Cores","A CPU clock helps coordinate processor operations. Modern CPUs may contain multiple cores, allowing them to handle multiple streams of work more efficiently."],
+["CPU and Other Components","The CPU works with RAM, storage and input/output devices. It is important to understand that the CPU does not permanently store all the user's files."]
+],
+examples:["When you calculate 25 + 15 in a calculator application, the CPU processes the instructions.","When you open a document, the CPU executes program instructions while working with memory and storage."],
+practical:"Use a calculator to work out 25 + 15, 100 - 45 and 12 × 5. Explain how a processor helps a digital device perform calculations.",
+keyPoints:["CPU means Central Processing Unit.","It executes instructions.","ALU handles arithmetic and logical operations.","Control Unit coordinates instructions.","Registers provide very fast temporary storage.","CPU works with RAM and other components."],
+questions:["What is the full meaning of CPU?","Why is the CPU called the brain of the computer?","What is the function of ALU?","What does the Control Unit do?","What are registers?"]
+},
+
+{
+title:"Module 2 - Lesson 6: RAM and ROM",
+sections:[
+["Introduction","RAM and ROM are two important types of computer memory. Both help a computer use information, but they have different purposes."],
+["RAM - Random Access Memory","RAM is working memory used by a computer while programs and tasks are running. It temporarily holds information that the processor may need quickly."],
+["Volatile Memory","RAM is normally volatile memory. This means that its stored contents are lost when power is removed. Unsaved work can therefore be lost if a device suddenly switches off."],
+["ROM - Read Only Memory","ROM refers to memory used to store firmware and other important instructions. Firmware helps a device perform basic operations, including starting up."],
+["Non-volatile Memory","ROM and other non-volatile memory technologies can retain information without continuous power. Modern devices may use different forms of rewritable flash memory for firmware."],
+["RAM and ROM Compared","RAM is mainly used as working memory for current tasks. ROM is associated with firmware and instructions needed by the device. Their purposes are different."],
+["Why Both Matter","RAM helps applications run and allows the processor to access working information. Firmware stored in non-volatile memory helps the device perform essential operations."]
+],
+examples:["When you open a browser, RAM helps hold information used by the running application.","A device uses firmware during its startup process. That firmware is stored in non-volatile memory."],
+practical:"Think about using your phone. Name one activity that uses RAM and explain why the device needs firmware when it starts.",
+keyPoints:["RAM means Random Access Memory.","ROM means Read Only Memory.","RAM is normally volatile.","ROM is associated with firmware.","RAM and ROM have different purposes."],
+questions:["What is the full meaning of RAM?","What is the full meaning of ROM?","What does volatile memory mean?","What is firmware?","Give two differences between RAM and ROM."]
+},
+
+{
+title:"Module 2 - Lesson 7: Motherboard and Its Components",
+sections:[
+["Introduction","The motherboard is the main circuit board in a computer. It provides connections that allow important components to communicate."],
+["CPU Socket","The CPU socket is the part of a compatible motherboard where the processor is installed. Different processors require compatible sockets and motherboard designs."],
+["RAM Slots","RAM slots hold memory modules. The number and type of supported modules depend on the motherboard."],
+["Storage Connections","Motherboards provide connections for storage devices, such as SATA drives and supported M.2 devices."],
+["Expansion Slots","Expansion slots allow compatible cards to be added to a computer. Examples include graphics cards and some network or sound cards."],
+["Power Connectors","Power connectors deliver electrical power from the power supply to the motherboard and its components."],
+["Ports and Connectors","A motherboard provides connections for external devices, including USB devices, displays, audio equipment and network cables."],
+["Why the Motherboard Matters","The motherboard helps components work together. Compatibility is important when selecting a processor, memory or other parts."]
+],
+examples:["A desktop computer's RAM modules connect to slots on the motherboard.","A compatible graphics card may connect through an expansion slot."],
+practical:"Look at a labelled motherboard diagram or photograph. Identify the CPU socket, RAM slots and expansion slots.",
+keyPoints:["The motherboard is the main circuit board.","The CPU connects through a compatible socket.","RAM uses memory slots.","Expansion slots support additional cards.","Ports connect external devices."],
+questions:["What is a motherboard?","What is the function of RAM slots?","What is an expansion slot?","Why is hardware compatibility important?"]
 }
 ],
 
-"HTML and CSS":[
-{
+"HTML and CSS":[{
 title:"Lesson 1: Introduction to HTML and CSS",
 sections:[
-["What is HTML?","HTML means HyperText Markup Language. It is used to organise the content of a web page. HTML tells a browser which parts are headings, paragraphs, links, images and other elements."],
+["What is HTML?","HTML means HyperText Markup Language. It organises the content of a web page. HTML tells a browser which parts are headings, paragraphs, links and images."],
 ["What is CSS?","CSS means Cascading Style Sheets. It controls the appearance of web pages, including colours, fonts, spacing, borders and layout."],
-["How they work together","HTML provides the structure of a page while CSS controls its appearance. JavaScript can later be added to make the page interactive."]
+["How They Work Together","HTML provides the structure of a page while CSS controls its appearance. JavaScript can later make the page interactive."]
 ],
-examples:["A website title can be written using an HTML heading element. CSS can make that heading green, larger and centred."],
+examples:["An HTML heading displays a page title. CSS can make that heading green, larger and centred."],
 practical:"Write down three things you would like to display on your first web page: a heading, a paragraph and a link.",
 keyPoints:["HTML structures web content.","CSS styles web content.","Both technologies are commonly used together."],
 questions:["What does HTML stand for?","What is the purpose of CSS?","What is one difference between HTML and CSS?"]
-}
-],
+}],
 
-"JavaScript":[
-{
+"JavaScript":[{
 title:"Lesson 1: Introduction to JavaScript",
 sections:[
 ["What is JavaScript?","JavaScript is a programming language used to make websites interactive. It can respond to user actions, calculate values and change what appears on a page."],
-["Where JavaScript is used","JavaScript is used in websites, web applications and some server-side systems. It can control menus, forms and interactive learning tools."],
-["Basic programming idea","A program is a set of instructions that a computer follows. JavaScript statements are written to describe the operations the program should perform."]
+["Where JavaScript is Used","JavaScript is used in websites, web applications and some server-side systems. It can control menus, forms and interactive learning tools."],
+["Basic Programming Idea","A program is a set of instructions that a computer follows. JavaScript statements describe operations the program should perform."]
 ],
 examples:["A website button can use JavaScript to display a welcome message when a user clicks it."],
 practical:"Think of a button on a learning website. Describe what should happen when a student clicks it.",
 keyPoints:["JavaScript is a programming language.","It makes web pages interactive.","Programs contain instructions."],
 questions:["What is JavaScript?","Give two examples of interactive website features.","What is a program?"]
-}
-],
+}],
 
-"Python Programming":[
-{
+"Python Programming":[{
 title:"Lesson 1: Introduction to Python",
 sections:[
 ["What is Python?","Python is a general-purpose programming language used in automation, data analysis, web development, scientific work and artificial intelligence."],
-["Why Python is useful","Python has a readable syntax that helps learners understand programming concepts. It supports different styles of programming and has many libraries."],
-["Programs and instructions","A Python program contains instructions that are executed by the Python interpreter. Programmers write these instructions to solve problems."]
+["Why Python is Useful","Python has readable syntax that helps learners understand programming concepts. It supports different styles of programming and has many libraries."],
+["Programs and Instructions","A Python program contains instructions that are executed by the Python interpreter. Programmers write these instructions to solve problems."]
 ],
 examples:["A simple Python program can display a greeting or calculate the total price of items in a shop."],
 practical:"Describe a simple task you would like a computer program to perform, such as adding the prices of three products.",
 keyPoints:["Python is a general-purpose language.","It is used in several technology fields.","A program contains instructions."],
 questions:["What is Python?","Mention three areas where Python is used.","What is a program?"]
-}
+}]
+};
+
+/* QUIZZES */
+
+const quizBank={
+"Module 1 - Lesson 1: What is a Computer?":[
+["What is a computer?","An electronic device that processes data",0],
+["What is raw, unprocessed fact called?","Data",0],
+["Which stage produces a result?","Output",0]
+],
+"Module 2 - Lesson 1: Meaning of Computer Hardware":[
+["What is hardware?","Physical parts of a computer",0],
+["Which is an example of hardware?","Keyboard",0],
+["What is software?","Programs and instructions",0]
+],
+"Module 2 - Lesson 2: Input Devices":[
+["Which device is used for typing?","Keyboard",0],
+["Which device captures sound?","Microphone",0],
+["Which device scans paper documents?","Scanner",0]
+],
+"Module 2 - Lesson 3: Output Devices":[
+["Which device displays visual information?","Monitor",0],
+["Which device produces paper copies?","Printer",0],
+["Which device produces sound?","Speaker",0]
+],
+"Module 2 - Lesson 4: Storage Devices":[
+["Which device uses flash memory?","SSD",0],
+["Which device is portable and connects through USB?","Flash Drive",0],
+["Why are backups important?","To protect copies of information",0]
+],
+"Module 2 - Lesson 5: CPU - The Brain of the Computer":[
+["What does CPU stand for?","Central Processing Unit",0],
+["Which CPU part performs arithmetic operations?","ALU",0],
+["Which part coordinates instructions?","Control Unit",0]
+],
+"Module 2 - Lesson 6: RAM and ROM":[
+["What does RAM stand for?","Random Access Memory",0],
+["Which memory is normally volatile?","RAM",0],
+["What is ROM commonly associated with?","Firmware",0]
+],
+"Module 2 - Lesson 7: Motherboard and Its Components":[
+["What is the motherboard?","The main circuit board",0],
+["Where is RAM installed?","RAM slots",0],
+["What do expansion slots support?","Additional cards",0]
 ]
 };
 
+const quizChoices={
+"Module 1 - Lesson 1: What is a Computer?":[
+["An electronic device that processes data","A type of furniture","A paper notebook"],
+["Data","Output","Software"],
+["Output","Input","Storage"]
+],
+"Module 2 - Lesson 1: Meaning of Computer Hardware":[
+["Physical parts of a computer","Internet connection","Computer instructions"],
+["Keyboard","Application","Website"],
+["Programs and instructions","A monitor","An electrical cable"]
+],
+"Module 2 - Lesson 2: Input Devices":[
+["Keyboard","Monitor","Speaker"],
+["Microphone","Printer","Monitor"],
+["Scanner","Speaker","Projector"]
+],
+"Module 2 - Lesson 3: Output Devices":[
+["Monitor","Keyboard","Mouse"],
+["Printer","Microphone","Scanner"],
+["Speaker","Keyboard","Webcam"]
+],
+"Module 2 - Lesson 4: Storage Devices":[
+["SSD","Monitor","Mouse"],
+["Flash Drive","Speaker","Projector"],
+["To protect copies of information","To make a screen brighter","To increase sound"]
+],
+"Module 2 - Lesson 5: CPU - The Brain of the Computer":[
+["Central Processing Unit","Computer Personal Unit","Central Program Utility"],
+["ALU","Monitor","Keyboard"],
+["Control Unit","Speaker","Printer"]
+],
+"Module 2 - Lesson 6: RAM and ROM":[
+["Random Access Memory","Read Access Machine","Rapid Action Memory"],
+["RAM","ROM","Printer"],
+["Firmware","Printed documents","Speaker sound"]
+],
+"Module 2 - Lesson 7: Motherboard and Its Components":[
+["The main circuit board","A computer screen","A storage folder"],
+["RAM slots","Audio speakers","Printer tray"],
+["Additional cards","Paper documents","Web pages"]
+]
+};
 
 /* GENERAL FUNCTIONS */
 
@@ -329,6 +534,33 @@ function notify(text,success=false){
 function hideNotice(){
  document.getElementById("message").style.display="none";
 }
+function progressKey(){
+ return "hg_academy_progress_"+(currentUser?.uid||"guest");
+}
+function getProgress(){
+ try{return JSON.parse(localStorage.getItem(progressKey())||"{}")}
+ catch(e){return {}}
+}
+function saveProgress(data){
+ localStorage.setItem(progressKey(),JSON.stringify(data));
+}
+function lessonKey(course,index){
+ return course+"_"+index;
+}
+function isCompleted(course,index){
+ return !!getProgress()[lessonKey(course,index)]?.completed;
+}
+function updateOverallProgress(){
+ const progress=getProgress();
+ const completed=Object.values(progress).filter(x=>x.completed).length;
+ document.getElementById("overallProgress").textContent=completed+" lessons completed";
+ document.getElementById("overallBar").style.width=Math.min(100,completed/20*100)+"%";
+}
+function escapeHTML(value){
+ return String(value).replace(/[&<>"']/g,c=>({
+ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"
+ }[c]));
+}
 
 window.showPage=function(page){
  document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));
@@ -336,6 +568,7 @@ window.showPage=function(page){
  hideNotice();
  if(page==="mycourses")loadMyCourses();
  if(page==="account")showAccount();
+ if(page==="home")updateOverallProgress();
 };
 
 window.register=async function(){
@@ -357,9 +590,8 @@ window.login=async function(){
  const email=document.getElementById("loginEmail").value.trim();
  const password=document.getElementById("loginPassword").value;
  if(!email||!password)return notify("Enter your email and password.");
- try{
-  await signInWithEmailAndPassword(auth,email,password);
- }catch(e){notify("Login error: "+e.code+" — "+e.message);}
+ try{await signInWithEmailAndPassword(auth,email,password);}
+ catch(e){notify("Login error: "+e.code+" — "+e.message);}
 };
 
 window.logout=async function(){
@@ -388,15 +620,14 @@ onAuthStateChanged(auth,async user=>{
 
 function renderFaculties(){
  document.getElementById("facultyList").innerHTML=Object.keys(faculties).map(f=>`
- <div class="card"><h3>${f}</h3>
+ <div class="card"><h3>${escapeHTML(f)}</h3>
  <p>${faculties[f].length} courses</p>
  <button onclick="filterFaculty('${f}')">View Courses</button></div>`).join("");
 }
-
 function renderCourses(list=allCourses){
  document.getElementById("courseList").innerHTML=list.map(c=>`
- <div class="course"><h3>${c.name}</h3>
- <p class="small">${c.faculty}</p>
+ <div class="course"><h3>${escapeHTML(c.name)}</h3>
+ <p class="small">${escapeHTML(c.faculty)}</p>
  <button onclick="enroll('${c.id}')">Enroll Now</button></div>`).join("");
 }
 window.filterFaculty=function(f){
@@ -443,76 +674,113 @@ async function loadMyCourses(){
    const name=d.courseName||c?.name||"Enrolled Course";
    const faculty=d.faculty||c?.faculty||"HG ACADEMY";
    const id=d.courseId||c?.id||"";
-   return `<div class="course"><h3>${name}</h3><p>${faculty}</p>
+   return `<div class="course"><h3>${escapeHTML(name)}</h3><p>${escapeHTML(faculty)}</p>
    <button onclick="openLearning('${id}')">Open Learning Room</button></div>`;
   }).join("");
  }catch(e){area.innerHTML="Unable to load courses: "+e.code;}
 };
 
-function escapeHTML(value){
- return String(value).replace(/[&<>"']/g,c=>({
- "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"
- }[c]));
-}
-
 window.openLearning=function(id){
  const course=allCourses.find(c=>c.id===id);
  if(!course)return notify("Course information not found.");
+ activeCourse=course;
  document.getElementById("learningTitle").textContent=course.name;
  document.getElementById("learningFaculty").textContent="Faculty: "+course.faculty;
-
  activeLessons=lessonBank[course.name]||[{
   title:"Lesson 1: Course Introduction",
   sections:[
    ["Introduction","Welcome to "+course.name+". This course belongs to the "+course.faculty+" faculty at HG ACADEMY."],
-   ["Learning approach","Each course will receive detailed learning materials, practical examples and assessment activities as its content is developed."]
+   ["Learning Approach","Detailed lessons and practical learning materials for this course will be added as the curriculum is developed."]
   ],
   examples:["Think about how the knowledge from this course could be useful in education, work or everyday life."],
   practical:"Write down what you already know about this subject and one thing you want to learn.",
-  keyPoints:["Understand the purpose of the course.","Study each lesson carefully.","Complete the learning activities."],
+  keyPoints:["Understand the purpose of the course.","Study each lesson carefully.","Complete learning activities."],
   questions:["What do you hope to learn from this course?","How could this subject be useful in real life?"]
  }];
-
  document.getElementById("courseIntroduction").innerHTML=`
  <div class="card"><h3>About this course</h3>
- <p>This course contains learning lessons and activities. Read each lesson carefully and complete its revision questions.</p></div>`;
-
- document.getElementById("lessonList").innerHTML=activeLessons.map((l,i)=>`
- <button class="lesson-button" onclick="showLesson(${i})">${escapeHTML(l.title)}</button>
- `).join("");
-
+ <p>This course contains learning lessons and activities. Read each lesson carefully and complete its revision questions.</p>
+ <p class="small">Some courses are still being developed. Their full curriculum will be added in future updates.</p></div>`;
+ renderLessonList();
  document.getElementById("lessonContent").innerHTML="<p>Select a lesson to begin.</p>";
  showPage("learning");
 };
 
+function renderLessonList(){
+ document.getElementById("lessonList").innerHTML=activeLessons.map((l,i)=>`
+ <button class="lesson-button light" onclick="showLesson(${i})">
+ ${isCompleted(activeCourse.name,i)?"✓ ":""}${escapeHTML(l.title)}
+ </button>`).join("");
+}
+
 window.showLesson=function(index){
  const lesson=activeLessons[index];
  if(!lesson)return;
-
  let html=`<h3>${escapeHTML(lesson.title)}</h3>`;
-
  lesson.sections.forEach(section=>{
   html+=`<h4>${escapeHTML(section[0])}</h4><p>${escapeHTML(section[1])}</p>`;
  });
-
  html+="<h4>Practical Examples</h4>";
  (lesson.examples||[]).forEach((example,i)=>{
   html+=`<div class="example"><strong>Example ${i+1}</strong><p>${escapeHTML(example)}</p></div>`;
  });
-
- html+=`<h4>Practical Activity</h4><div class="example"><p>${escapeHTML(lesson.practical||"Review the lesson and write down what you have learned.")}</p></div>`;
-
+ html+=`<h4>Practical Activity</h4><div class="example"><p>${escapeHTML(lesson.practical||"Review the lesson.")}</p></div>`;
  html+="<h4>Important Points to Remember</h4><ul>";
  (lesson.keyPoints||[]).forEach(point=>html+=`<li>${escapeHTML(point)}</li>`);
  html+="</ul><h4>Revision Questions</h4>";
-
  (lesson.questions||[]).forEach((question,i)=>{
   html+=`<div class="question"><strong>Question ${i+1}</strong><p>${escapeHTML(question)}</p></div>`;
  });
-
+ html+=`<h4>Lesson Summary</h4><p>${escapeHTML(lesson.sections[0][1])}</p>`;
+ html+=buildQuiz(lesson,index);
  html+=`<p class="small">HG ACADEMY • Learn Today. Build Tomorrow.</p>`;
  document.getElementById("lessonContent").innerHTML=html;
  window.scrollTo({top:0,behavior:"smooth"});
+};
+
+function buildQuiz(lesson,index){
+ const questions=quizChoices[lesson.title];
+ if(!questions)return `<div class="example"><strong>Assessment</strong><p>Revision questions are available for this lesson. An interactive quiz will be added when its question bank is prepared.</p></div>`;
+ let html=`<h3>Lesson Quiz</h3><p>Choose one answer for each question.</p><form id="quizForm">`;
+ questions.forEach((choices,i)=>{
+  html+=`<div class="question"><strong>${i+1}. ${escapeHTML(quizBank[lesson.title][i][0])}</strong>`;
+  choices.forEach((choice,j)=>{
+   html+=`<label class="quiz-option"><input type="radio" name="q${i}" value="${j}" required>${escapeHTML(choice)}</label>`;
+  });
+  html+="</div>";
+ });
+ html+=`<button type="button" onclick="submitQuiz(${index})">Submit Quiz</button></form><div id="quizResult"></div>`;
+ return html;
+}
+
+window.submitQuiz=function(index){
+ const lesson=activeLessons[index];
+ const choices=quizChoices[lesson.title];
+ if(!choices)return;
+ let score=0;
+ for(let i=0;i<choices.length;i++){
+  const selected=document.querySelector('input[name="q'+i+'"]:checked');
+  if(!selected)return notify("Please answer all quiz questions.");
+  if(Number(selected.value)===0)score++;
+ }
+ const percent=Math.round(score/choices.length*100);
+ const data=getProgress();
+ const key=lessonKey(activeCourse.name,index);
+ const previous=data[key]||{};
+ data[key]={
+  completed:percent>=50,
+  score:Math.max(previous.score||0,percent),
+  lastScore:percent
+ };
+ saveProgress(data);
+ document.getElementById("quizResult").innerHTML=`
+ <div class="example">
+ <h3>Quiz Result: ${score}/${choices.length}</h3>
+ <p>Percentage: ${percent}%</p>
+ <p>${percent>=50?"Congratulations! You passed this quiz.":"Keep studying and try again. You need at least 50% to complete this lesson."}</p>
+ </div>`;
+ renderLessonList();
+ updateOverallProgress();
 };
 
 async function showAccount(){
@@ -529,7 +797,6 @@ async function showAccount(){
 
 renderFaculties();
 renderCourses();
-
 </script>
 </body>
 </html>
