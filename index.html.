@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HG ACADEMY | Learn, Create & Earn</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7f6;color:#172b29}
+header{background:#102d29;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:bold;color:#e8c66a}
+nav button{background:transparent;color:white;border:0;padding:9px;cursor:pointer}
+.hero{background:#103b32;color:white;padding:65px 7%;text-align:center}
+.hero h1{font-size:38px;margin:10px}
+.hero p{color:#d8e7df}
+.btn{background:#d9b75d;color:#17332c;border:0;padding:12px 20px;border-radius:7px;font-weight:bold;cursor:pointer}
+section{padding:35px 6%}
+h2{color:#174c3c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card,.panel{background:white;border-radius:12px;padding:20px;box-shadow:0 3px 14px #0000000c}
+.card h3{color:#174c3c}
+.card p{color:#64736d;line-height:1.5}
+.panel{max-width:450px;margin:25px auto}
+input{width:100%;padding:13px;margin:8px 0;border:1px solid #ccd7d2;border-radius:7px}
+button{cursor:pointer}
+.hidden{display:none!important}
+#message{padding:10px;color:#a33}
+footer{background:#102d29;color:white;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">HG ACADEMY</div>
+  <nav>
+    <button onclick="showHome()">Home</button>
+    <button onclick="showAuth()">Student Login</button>
+  </nav>
+</header>
+
+<div id="home">
+  <div class="hero">
+    <h1>Learn. Create. Earn.</h1>
+    <p>Digital Education, Professional Skills and Innovation.</p>
+    <p>Build your knowledge. Create solutions. Develop your future.</p>
+    <button class="btn" onclick="showAuth()">Join HG Academy</button>
+  </div>
+
+  <section>
+    <h2>Our Faculties</h2>
+    <div class="grid" id="faculties"></div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h2>Innovation & Entrepreneurship Hub</h2>
+      <p>Learn practical skills, develop projects, create products and build businesses.</p>
+    </div>
+  </section>
+</div>
+
+<div id="auth" class="hidden">
+  <div class="panel">
+    <h2>Student Registration</h2>
+    <form id="signupForm">
+      <input id="name" placeholder="Full Name" required>
+      <input id="signupEmail" type="email" placeholder="Email Address" required>
+      <input id="signupPassword" type="password" placeholder="Password (minimum 6 characters)" minlength="6" required>
+      <button class="btn" type="submit">Create Account</button>
+    </form>
+
+    <hr>
+    <h2>Student Login</h2>
+    <form id="loginForm">
+      <input id="loginEmail" type="email" placeholder="Email Address" required>
+      <input id="loginPassword" type="password" placeholder="Password" required>
+      <button class="btn" type="submit">Login</button>
+    </form>
+    <p id="message"></p>
+    <button onclick="showHome()">Back to Home</button>
+  </div>
+</div>
+
+<div id="dashboard" class="hidden">
+  <section>
+    <h2>Student Dashboard</h2>
+    <div class="card">
+      <h3 id="welcome">Welcome Student</h3>
+      <p>Welcome to HG ACADEMY. Your learning journey starts here.</p>
+      <p id="studentEmail"></p>
+      <button class="btn" onclick="logout()">Logout</button>
+    </div>
+    <h2>Available Faculties</h2>
+    <div class="grid" id="studentFaculties"></div>
+  </section>
+</div>
+
+<footer>
+  <h3>HG ACADEMY</h3>
+  <p>Learn Today. Build Tomorrow.</p>
+  <p>© 2026 HG ACADEMY</p>
+</footer>
+
+<script type="module">
+import {initializeApp} from
+"https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+
+import {
+ getAuth,
+ createUserWithEmailAndPassword,
+ signInWithEmailAndPassword,
+ onAuthStateChanged,
+ signOut,
+ updateProfile
+} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+
+import {
+ getFirestore,
+ doc,
+ setDoc,
+ getDoc,
+ serverTimestamp
+} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+
+const firebaseConfig = {
+ apiKey: "AIzaSyBm0ROr9cdTdlfpIeB459fZVVGNbwkGBd4",
+ authDomain: "hg-academy-49add.firebaseapp.com",
+ projectId: "hg-academy-49add",
+ storageBucket: "hg-academy-49add.firebasestorage.app",
+ messagingSenderId: "831617686785",
+ appId: "1:831617686785:web:c252d11b14f59dd9a44f00",
+ measurementId: "G-GY6V6PHGNM"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+const faculties = [
+ "Computer Engineering",
+ "Fisheries",
+ "Agriculture",
+ "Nursing",
+ "Medicine",
+ "Pharmacy",
+ "Economics"
+];
+
+function renderFaculties(id){
+ document.getElementById(id).innerHTML = faculties.map((f,i)=>`
+ <div class="card">
+ <h3>${i+1}. ${f}</h3>
+ <p>Explore learning materials, professional knowledge and practical projects.</p>
+ </div>`).join("");
+}
+renderFaculties("faculties");
+renderFaculties("studentFaculties");
+
+window.showHome=()=>{
+ document.getElementById("home").classList.remove("hidden");
+ document.getElementById("auth").classList.add("hidden");
+ document.getElementById("dashboard").classList.add("hidden");
+};
+
+window.showAuth=()=>{
+ document.getElementById("home").classList.add("hidden");
+ document.getElementById("auth").classList.remove("hidden");
+ document.getElementById("dashboard").classList.add("hidden");
+};
+
+function message(text){
+ document.getElementById("message").textContent=text;
+}
+
+document.getElementById("signupForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ const name=document.getElementById("name").value.trim();
+ const email=document.getElementById("signupEmail").value.trim();
+ const password=document.getElementById("signupPassword").value;
+
+ try{
+  const result=await createUserWithEmailAndPassword(auth,email,password);
+  await updateProfile(result.user,{displayName:name});
+
+  await setDoc(doc(db,"users",result.user.uid),{
+   fullName:name,
+   email:email,
+   role:"student",
+   createdAt:serverTimestamp()
+  });
+
+  message("Account created successfully!");
+ }catch(error){
+  message(error.message);
+ }
+});
+
+document.getElementById("loginForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ try{
+  await signInWithEmailAndPassword(
+   auth,
+   document.getElementById("loginEmail").value.trim(),
+   document.getElementById("loginPassword").value
+  );
+ }catch(error){
+  message(error.message);
+ }
+});
+
+onAuthStateChanged(auth,async user=>{
+ if(user){
+  document.getElementById("home").classList.add("hidden");
+  document.getElementById("auth").classList.add("hidden");
+  document.getElementById("dashboard").classList.remove("hidden");
+
+  const profile=await getDoc(doc(db,"users",user.uid));
+  const name=profile.exists()?profile.data().fullName:user.displayName;
+
+  document.getElementById("welcome").textContent="Welcome, "+(name||"Student");
+  document.getElementById("studentEmail").textContent=user.email;
+ }else{
+  showHome();
+ }
+});
+
+window.logout=async()=>{
+ await signOut(auth);
+ showHome();
+};
+</script>
+</body>
+</html>
