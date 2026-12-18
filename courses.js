@@ -45,9 +45,483 @@ The basic activities of a computer are input, processing, output and storage.`,
             {
               question: "What is the difference between data and information?",
               answer: "Data is raw facts, while information is processed data that has meaning."
+            
+    },
+    {
+      name: "HTML and CSS",
+      introduction: `HTML and CSS are two essential technologies used to create websites. HTML provides the structure and content of a webpage, while CSS controls its appearance, layout and design.
+
+This course introduces students to website development from the beginning. Students will learn how to create webpages, add headings, paragraphs, images, links, lists, forms and tables, and style them using CSS.
+
+At the end of this course, students should understand how HTML and CSS work together to create a basic responsive website.`,
+      objectives: [
+        "Understand the meaning and purpose of HTML.",
+        "Understand the meaning and purpose of CSS.",
+        "Create a basic HTML document.",
+        "Use headings, paragraphs and text formatting.",
+        "Add images and hyperlinks.",
+        "Create lists and tables.",
+        "Build simple HTML forms.",
+        "Apply CSS colours, fonts, spacing and borders.",
+        "Understand CSS selectors and the box model.",
+        "Create a simple responsive webpage."
+      ],
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to HTML",
+          explanation: `HTML means HyperText Markup Language. It is the standard markup language used to organise content on webpages.
+
+HTML uses elements to describe different parts of a webpage. For example, a heading is written using a heading element, while a paragraph is written using a paragraph element.
+
+HTML is not a programming language because it mainly describes the structure of content rather than providing programming logic.
+
+Most HTML elements have an opening tag and a closing tag. Some elements, such as image elements, do not require a closing tag.
+
+A browser reads HTML and displays the webpage to the user.`,
+          keyTerms: [
+            "HTML: HyperText Markup Language.",
+            "Element: A part of an HTML document.",
+            "Tag: Markup used to identify an HTML element.",
+            "Browser: Software used to open websites."
+          ],
+          example: `<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Website</title>
+</head>
+<body>
+  <h1>Welcome to My Website</h1>
+  <p>I am learning HTML.</p>
+</body>
+</html>`,
+          activity: "Create a webpage with a title, one heading and one paragraph.",
+          questions: [
+            {
+              question: "What does HTML stand for?",
+              answer: "HyperText Markup Language."
+            },
+            {
+              question: "Is HTML a programming language?",
+              answer: "No. It is a markup language."
             }
           ]
         },
+        {
+          title: "Lesson 2: HTML Document Structure",
+          explanation: `Every normal HTML document has a basic structure.
+
+The DOCTYPE declaration tells the browser to use modern HTML standards.
+
+The html element contains the entire document.
+
+The head element contains information about the webpage, such as its title, character encoding and links to CSS files.
+
+The title element gives the webpage a title displayed in the browser tab.
+
+The body element contains the visible content of the webpage.
+
+The meta viewport setting helps webpages display properly on mobile devices.`,
+          keyTerms: [
+            "DOCTYPE: Declares the HTML document type.",
+            "Head: Contains document information.",
+            "Body: Contains visible webpage content.",
+            "Title: The name shown in the browser tab.",
+            "Viewport: The visible area of a webpage."
+          ],
+          example: `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HG Academy</title>
+</head>
+<body>
+  <h1>Welcome to HG Academy</h1>
+</body>
+</html>`,
+          activity: "Write a complete HTML document and change its title to your own website name.",
+          questions: [
+            {
+              question: "Which element contains visible webpage content?",
+              answer: "The body element."
+            },
+            {
+              question: "What is the purpose of the title element?",
+              answer: "It sets the webpage title shown in the browser tab."
+            }
+          ]
+        },
+        {
+          title: "Lesson 3: Headings, Paragraphs and Text",
+          explanation: `HTML provides six heading levels, from h1 to h6. H1 is the highest-level heading, while h6 is the lowest.
+
+The p element creates paragraphs.
+
+The strong element indicates important text, and the em element gives emphasis.
+
+The br element creates a line break. The hr element represents a thematic break, often displayed as a horizontal line.
+
+Use headings in a logical order so that visitors and assistive technologies can understand the organisation of your page.`,
+          keyTerms: [
+            "Heading: A title or section label.",
+            "Paragraph: A block of written text.",
+            "Strong: Marks important content.",
+            "Emphasis: Gives text additional emphasis.",
+            "Line break: Moves text to a new line."
+          ],
+          example: `<h1>About HG Academy</h1>
+<h2>Our Mission</h2>
+<p>We help students develop useful skills.</p>
+<p><strong>Learn today.</strong> Build tomorrow.</p>
+<p><em>Education creates opportunities.</em></p>
+<hr>`,
+          activity: "Create a page about yourself using at least three headings and four paragraphs.",
+          questions: [
+            {
+              question: "How many standard HTML heading levels are available?",
+              answer: "Six, from h1 to h6."
+            },
+            {
+              question: "Which element creates a paragraph?",
+              answer: "The p element."
+            }
+          ]
+        },
+        {
+          title: "Lesson 4: Links and Images",
+          explanation: `A hyperlink allows a visitor to move from one webpage or resource to another.
+
+The a element creates a link. Its href attribute specifies the destination.
+
+Images are added using the img element. The src attribute specifies the image location, while alt provides alternative text describing the image.
+
+Alternative text helps users who cannot see the image and improves accessibility.
+
+You should use meaningful link text and appropriate image descriptions.`,
+          keyTerms: [
+            "Hyperlink: A clickable connection to another resource.",
+            "Anchor: The HTML a element used to create links.",
+            "href: An attribute specifying a link destination.",
+            "Image: A visual element displayed on a webpage.",
+            "alt: Alternative text describing an image."
+          ],
+          example: `<a href="https://example.com">Visit Example</a>
+
+<img src="school.jpg"
+     alt="Students learning in a classroom"
+     width="300">`,
+          activity: "Add one image and two working links to your webpage.",
+          questions: [
+            {
+              question: "Which attribute specifies the destination of a link?",
+              answer: "The href attribute."
+            },
+            {
+              question: "Why is alt text important?",
+              answer: "It describes an image for accessibility and when an image cannot be displayed."
+            }
+          ]
+        },
+        {
+          title: "Lesson 5: HTML Lists and Tables",
+          explanation: `HTML lists organise related items.
+
+An unordered list uses ul and displays items with bullet points. An ordered list uses ol and displays items in a sequence. Each list item is written using li.
+
+Tables organise information into rows and columns.
+
+The table element creates a table, tr creates a row, th creates a heading cell and td creates a normal data cell.
+
+Tables should be used for tabular information rather than for arranging the entire webpage.`,
+          keyTerms: [
+            "ul: Unordered list.",
+            "ol: Ordered list.",
+            "li: List item.",
+            "table: Table container.",
+            "tr: Table row.",
+            "th: Table heading cell.",
+            "td: Table data cell."
+          ],
+          example: `<h2>My Subjects</h2>
+<ul>
+  <li>Computer Science</li>
+  <li>Mathematics</li>
+</ul>
+
+<table border="1">
+  <tr>
+    <th>Name</th>
+    <th>Score</th>
+  </tr>
+  <tr>
+    <td>Amina</td>
+    <td>85</td>
+  </tr>
+</table>`,
+          activity: "Create a list of five subjects and a table showing three students and their scores.",
+          questions: [
+            {
+              question: "Which element creates an ordered list?",
+              answer: "The ol element."
+            },
+            {
+              question: "Which element creates a table row?",
+              answer: "The tr element."
+            }
+          ]
+        },
+        {
+          title: "Lesson 6: HTML Forms",
+          explanation: `HTML forms collect information from website visitors.
+
+The form element contains form controls. Input elements allow users to enter different kinds of information.
+
+Common input types include text, email, password, number, date and checkbox.
+
+The label element describes an input field. The required attribute tells the browser that a field must be completed before normal form submission.
+
+The button element can submit a form.
+
+HTML forms provide the interface for collecting information. A real registration system also needs suitable server-side or backend processing to securely handle the submitted information.`,
+          keyTerms: [
+            "Form: A webpage section used to collect information.",
+            "Input: A field where a user enters data.",
+            "Label: Text describing a form field.",
+            "Required: An attribute indicating a necessary field.",
+            "Submit: Sending form information for processing."
+          ],
+          example: `<form>
+  <label for="student">Full Name</label>
+  <input id="student" type="text" required>
+
+  <label for="email">Email</label>
+  <input id="email" type="email" required>
+
+  <button type="submit">Register</button>
+</form>`,
+          activity: "Create a student registration form with name, email and phone fields. Do not collect real passwords in this practice exercise.",
+          questions: [
+            {
+              question: "What is the purpose of an HTML form?",
+              answer: "To collect information from users."
+            },
+            {
+              question: "What does the required attribute do?",
+              answer: "It makes a field necessary before normal form submission."
+            }
+          ]
+        },
+        {
+          title: "Lesson 7: Introduction to CSS",
+          explanation: `CSS means Cascading Style Sheets. It controls the appearance and layout of HTML webpages.
+
+CSS can change colours, fonts, backgrounds, spacing, borders and the position of elements.
+
+There are three common ways to add CSS.
+
+Inline CSS is written inside an HTML element using the style attribute.
+
+Internal CSS is written inside a style element in the HTML head.
+
+External CSS is written in a separate .css file and connected using a link element.
+
+External CSS is useful for larger websites because one stylesheet can control the appearance of many pages.`,
+          keyTerms: [
+            "CSS: Cascading Style Sheets.",
+            "Style: The visual appearance of an element.",
+            "Inline CSS: CSS written inside an HTML element.",
+            "Internal CSS: CSS written in a style element.",
+            "External CSS: CSS stored in a separate file."
+          ],
+          example: `<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>My Website</h1>
+</body>
+
+/* In style.css */
+h1 {
+  color: green;
+  text-align: center;
+}`,
+          activity: "Create a file named style.css and connect it to your HTML page.",
+          questions: [
+            {
+              question: "What does CSS stand for?",
+              answer: "Cascading Style Sheets."
+            },
+            {
+              question: "Which CSS method uses a separate file?",
+              answer: "External CSS."
+            }
+          ]
+        },
+        {
+          title: "Lesson 8: CSS Selectors, Colours and Fonts",
+          explanation: `CSS selectors identify the HTML elements that should receive a style.
+
+An element selector targets an HTML element such as p or h1.
+
+A class selector begins with a dot and targets elements with a matching class attribute.
+
+An ID selector begins with a hash symbol and targets an element with a matching ID.
+
+CSS colours can be written using colour names, hexadecimal values, RGB and other supported colour formats.
+
+Font properties control text appearance, including font-family, font-size and font-weight.`,
+          keyTerms: [
+            "Selector: Identifies elements to style.",
+            "Class: A reusable HTML identifier for styling.",
+            "ID: An identifier intended to be unique on a page.",
+            "Hex colour: A colour represented using hexadecimal notation.",
+            "Font family: The typeface used for text."
+          ],
+          example: `h1 {
+  color: blue;
+}
+
+.note {
+  background-color: lightyellow;
+}
+
+#main-title {
+  font-size: 30px;
+}
+
+p {
+  font-family: Arial, sans-serif;
+}`,
+          activity: "Style a heading using an element selector, a paragraph using a class and another element using an ID.",
+          questions: [
+            {
+              question: "What symbol begins a CSS class selector?",
+              answer: "A dot (.)."
+            },
+            {
+              question: "What symbol begins an ID selector?",
+              answer: "A hash (#)."
+            }
+          ]
+        },
+        {
+          title: "Lesson 9: CSS Box Model and Layout",
+          explanation: `Every HTML element can be understood as a rectangular box.
+
+The CSS box model contains content, padding, border and margin.
+
+Content is the actual text or image inside an element.
+
+Padding is the space between the content and its border.
+
+Border surrounds the content and padding.
+
+Margin is the space outside the border.
+
+CSS layout tools such as Flexbox and Grid help developers arrange elements into organised page layouts.
+
+The box-sizing property can make width calculations easier. With border-box, an element's declared width includes its padding and border.`,
+          keyTerms: [
+            "Content: The actual material inside an element.",
+            "Padding: Space inside the border.",
+            "Border: The boundary surrounding an element.",
+            "Margin: Space outside the border.",
+            "Flexbox: A CSS layout system for arranging items.",
+            "Grid: A CSS layout system using rows and columns."
+          ],
+          example: `.card {
+  width: 300px;
+  padding: 20px;
+  border: 2px solid gray;
+  margin: 15px;
+  box-sizing: border-box;
+}`,
+          activity: "Create three cards and arrange them using CSS Flexbox.",
+          questions: [
+            {
+              question: "Which box model property creates space inside the border?",
+              answer: "Padding."
+            },
+            {
+              question: "Which property creates space outside the border?",
+              answer: "Margin."
+            }
+          ]
+        },
+        {
+          title: "Lesson 10: Responsive Web Design and Final Project",
+          explanation: `Responsive web design allows a webpage to adapt to different screen sizes, including phones, tablets and computers.
+
+A responsive page should remain readable and usable on small and large screens.
+
+The viewport meta tag helps browsers display pages according to the device width.
+
+CSS media queries apply styles when certain conditions are met, such as a maximum screen width.
+
+Flexible layouts, percentage widths, Flexbox and Grid can also help create responsive designs.
+
+The final project brings together the HTML and CSS skills learned in this course.`,
+          keyTerms: [
+            "Responsive design: A layout that adapts to different screens.",
+            "Media query: A CSS rule that applies styles under specified conditions.",
+            "Viewport: The visible area of a webpage.",
+            "Mobile-first: A design approach that starts with smaller screens."
+          ],
+          example: `/* Default layout */
+.container {
+  display: flex;
+  gap: 15px;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+}`,
+          activity: "Build a responsive student profile webpage containing a heading, profile image, biography, list of skills and contact section. Test it on a phone and a computer.",
+          questions: [
+            {
+              question: "What is responsive web design?",
+              answer: "A method of designing websites so they adapt to different screen sizes."
+            },
+            {
+              question: "What is the purpose of a CSS media query?",
+              answer: "It applies CSS styles when specified conditions, such as screen width, are met."
+            }
+          ]
+        }
+      ],
+      finalAssessment: [
+        {
+          question: "Explain the difference between HTML and CSS.",
+          answer: "HTML structures webpage content, while CSS controls its appearance and layout."
+        },
+        {
+          question: "Write the basic structure of an HTML document.",
+          answer: "A document includes DOCTYPE, html, head, title and body elements."
+        },
+        {
+          question: "What is the purpose of the href attribute?",
+          answer: "It specifies the destination of a hyperlink."
+        },
+        {
+          question: "Explain the difference between class and ID selectors.",
+          answer: "A class can be reused on many elements, while an ID should identify one unique element on a page."
+        },
+        {
+          question: "Name the four parts of the CSS box model.",
+          answer: "Content, padding, border and margin."
+        },
+        {
+          question: "What is a media query?",
+          answer: "A CSS feature used to apply styles under specified conditions, such as screen width."
+        }
+      ],
+      summary: `Students have learned the foundations of HTML and CSS, including document structure, text, links, images, lists, tables, forms, styling, selectors, the box model and responsive design. They should now be able to create and style a basic webpage and understand how to continue into JavaScript and full web development.`
+    }
+
         {
           title: "Lesson 2: History and Generations of Computers",
           explanation: `Computers developed over many years. Early calculating tools helped people perform mathematical operations. Later, mechanical and electronic machines made calculations faster.
