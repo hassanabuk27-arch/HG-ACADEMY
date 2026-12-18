@@ -2259,3 +2259,208 @@ This project demonstrates your ability to combine HTML and CSS.
       summary: "This course introduces database systems and their role in modern applications. Students learn database types, tables, rows, columns, primary keys, foreign keys, SQL, data manipulation, relationships, normalisation, security and backups. The final project involves designing a student registration database using three related tables."
     }
   ],
+
+  "Fisheries": [
+    {
+      id: "introduction-to-fisheries",
+      title: "Introduction to Fisheries",
+      faculty: "Fisheries",
+      level: "Beginner",
+      duration: "6 Lessons",
+
+      objectives: [
+        "Understand the meaning and importance of fisheries.",
+        "Identify major fisheries resources.",
+        "Understand capture fisheries and aquaculture.",
+        "Identify different fishing environments.",
+        "Understand the economic and social importance of fisheries.",
+        "Learn the principles of sustainable fisheries management."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Meaning and Introduction to Fisheries",
+          explanation: "Fisheries is the field concerned with fish and other aquatic organisms, including their production, harvesting, processing, distribution and management. It covers activities that take place in oceans, rivers, lakes, ponds and fish farms. Fisheries provides food, employment, income and raw materials for different industries. It also involves scientific research and responsible management of aquatic resources. Students of fisheries learn how aquatic environments support fish populations and how people can use these resources responsibly.",
+          keyTerms: {
+            "Fisheries": "The study and management of fish and other aquatic resources.",
+            "Aquatic": "Related to water.",
+            "Fishery resources": "Fish and other useful organisms found in aquatic environments.",
+            "Harvesting": "Collecting fish or other aquatic products.",
+            "Aquaculture": "The farming of aquatic organisms."
+          },
+          example: "Examples of fisheries activities include fish farming, fish harvesting, fish processing, fish marketing and aquatic research.",
+          activity: "Write a short explanation of fisheries and identify five activities that are connected to the fisheries industry.",
+          questions: [
+            {
+              question: "What is fisheries?",
+              answer: "It is the field concerned with fish and other aquatic resources, including their production, harvesting and management."
+            },
+            {
+              question: "Mention two activities in fisheries.",
+              answer: "Fish farming and fish processing."
+            }
+          ]
+        },
+        {
+          title: "Lesson 2: Types of Fisheries",
+          explanation: "Fisheries can be grouped into different types according to how aquatic resources are obtained. Capture fisheries involve collecting fish from natural water bodies such as rivers, lakes and oceans. Aquaculture involves raising fish and other aquatic organisms under managed conditions. Fisheries can also be classified according to their purpose, including subsistence, commercial and recreational activities. Understanding these categories helps students recognise how different fisheries systems operate and contribute to food production.",
+          keyTerms: {
+            "Capture fisheries": "Obtaining fish from natural aquatic environments.",
+            "Aquaculture": "Raising aquatic organisms under managed conditions.",
+            "Subsistence fisheries": "Fishing mainly to provide food for the fisher or household.",
+            "Commercial fisheries": "Fishing activities carried out mainly for sale and income.",
+            "Recreational fisheries": "Fishing carried out mainly for leisure."
+          },
+          example: "A person harvesting fish from a natural river is involved in capture fisheries. A farmer raising catfish in a managed pond is involved in aquaculture.",
+          activity: "Create a table comparing capture fisheries and aquaculture. Include their meaning, environment and one example each.",
+          questions: [
+            {
+              question: "What is capture fisheries?",
+              answer: "It involves obtaining fish from natural water bodies."
+            },
+            {
+              question: "What is aquaculture?",
+              answer: "It is the farming of fish and other aquatic organisms under managed conditions."
+            }
+          ]
+        },
+        {
+          title: "Lesson 3: Aquatic Environments and Fish Habitats",
+          explanation: "Fish live in different aquatic environments depending on their biological characteristics and environmental requirements. Freshwater environments include rivers, lakes and ponds, while marine environments include seas and oceans. Brackish water contains a mixture of freshwater and seawater and is commonly found in estuaries and coastal areas. A habitat provides the conditions an organism needs to live, grow and reproduce. Important habitat conditions include temperature, dissolved oxygen, water quality, food availability and suitable shelter.",
+          keyTerms: {
+            "Freshwater": "Water containing relatively low concentrations of dissolved salts.",
+            "Marine water": "Saltwater found in seas and oceans.",
+            "Brackish water": "Water containing a mixture of freshwater and seawater.",
+            "Habitat": "The natural environment where an organism lives.",
+            "Dissolved oxygen": "Oxygen present in water and available to aquatic organisms."
+          },
+          example: "Examples of aquatic environments include rivers, lakes, ponds, reservoirs, estuaries and oceans.",
+          activity: "Identify three aquatic environments in Nigeria and describe the kinds of fish habitats they may support.",
+          questions: [
+            {
+              question: "What is a habitat?",
+              answer: "The natural environment where an organism lives."
+            },
+            {
+              question: "What is brackish water?",
+              answer: "Water containing a mixture of freshwater and seawater."
+            }
+          ]
+        },
+        {
+          title: "Lesson 4: Importance of Fisheries to Society",
+          explanation: "Fisheries contributes to society in several important ways. Fish provides protein and other nutrients that support human nutrition. The industry creates employment in fish farming, harvesting, transportation, processing, equipment supply and marketing. Fisheries also supports household income, trade and local economic development. In many communities, fish is an important part of traditional food systems. Responsible fisheries development can improve food availability and create economic opportunities while protecting aquatic ecosystems.",
+          keyTerms: {
+            "Food security": "The condition in which people have reliable access to sufficient and nutritious food.",
+            "Employment": "Work that provides people with income.",
+            "Nutrition": "The process of obtaining and using nutrients from food.",
+            "Value chain": "The connected activities involved in producing and delivering a product.",
+            "Economic development": "Improvement in economic opportunities and living conditions."
+          },
+          example: "A fish farmer may produce catfish, a processor may prepare it for sale, a transporter may deliver it to a market and a retailer may sell it to consumers.",
+          activity: "Explain five ways fisheries can support families and communities in Nigeria.",
+          questions: [
+            {
+              question: "Mention two nutritional benefits of fish.",
+              answer: "Fish provides protein and important nutrients such as vitamins and minerals."
+            },
+            {
+              question: "How does fisheries create employment?",
+              answer: "It creates work in farming, harvesting, processing, transportation and marketing."
+            }
+          ]
+        },
+        {
+          title: "Lesson 5: Fisheries Resources and Management",
+          explanation: "Fisheries resources include fish, aquatic plants, shellfish and other useful organisms found in water environments. These resources are valuable but can be affected by pollution, habitat destruction, excessive harvesting and climate-related changes. Fisheries management involves planning and responsible practices that help maintain aquatic resources. Sustainable management aims to balance present human needs with the ability of aquatic ecosystems to support future generations. It includes habitat protection, responsible harvesting, monitoring and public awareness.",
+          keyTerms: {
+            "Fisheries resources": "Useful living resources found in aquatic environments.",
+            "Overfishing": "Harvesting fish at a level that can reduce populations over time.",
+            "Pollution": "The introduction of harmful substances or materials into the environment.",
+            "Conservation": "Protection and responsible use of natural resources.",
+            "Sustainability": "Using resources in a way that supports their continued availability."
+          },
+          example: "Responsible fisheries management may include protecting breeding habitats, monitoring fish populations, reducing pollution and following applicable fishing regulations.",
+          activity: "List four threats to aquatic resources and suggest one responsible management approach for each.",
+          questions: [
+            {
+              question: "What is overfishing?",
+              answer: "Harvesting fish at a level that can reduce fish populations over time."
+            },
+            {
+              question: "What is conservation?",
+              answer: "The protection and responsible use of natural resources."
+            }
+          ]
+        },
+        {
+          title: "Lesson 6: Fisheries Development and Career Opportunities",
+          explanation: "The fisheries sector offers opportunities in production, research, business, education and environmental management. People can work as fish farmers, fisheries officers, aquatic researchers, fish processors, quality assurance workers, extension officers and fisheries entrepreneurs. Developing the sector requires scientific knowledge, practical skills, investment, suitable infrastructure and responsible environmental practices. Students should understand that professional fisheries work may require further formal education, relevant training and compliance with applicable regulations.",
+          keyTerms: {
+            "Fisheries officer": "A professional who works in fisheries development, monitoring or management.",
+            "Research": "Systematic investigation to develop knowledge.",
+            "Extension services": "Support that helps producers access useful information and practices.",
+            "Entrepreneur": "A person who develops and operates a business.",
+            "Quality assurance": "Processes used to help ensure products meet required standards."
+          },
+          example: "Possible fisheries careers include aquaculture production, fish processing, fisheries research, fish marketing and aquatic environmental management.",
+          activity: "Choose three fisheries careers and explain the knowledge and skills that may be needed for each.",
+          questions: [
+            {
+              question: "Mention three career opportunities in fisheries.",
+              answer: "Fish farming, fisheries research and fish processing."
+            },
+            {
+              question: "Why is fisheries research important?",
+              answer: "It helps improve knowledge, production methods and sustainable resource management."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "What is fisheries?",
+          answer: "The field concerned with fish and other aquatic resources, including their production and management."
+        },
+        {
+          question: "What is capture fisheries?",
+          answer: "Obtaining fish from natural water bodies."
+        },
+        {
+          question: "What is aquaculture?",
+          answer: "Raising aquatic organisms under managed conditions."
+        },
+        {
+          question: "Mention two freshwater environments.",
+          answer: "Rivers and lakes."
+        },
+        {
+          question: "What is a fish habitat?",
+          answer: "The environment where a fish lives."
+        },
+        {
+          question: "Mention two benefits of fisheries.",
+          answer: "Food production and employment."
+        },
+        {
+          question: "What is overfishing?",
+          answer: "Harvesting fish at a level that can reduce populations over time."
+        },
+        {
+          question: "What is fisheries conservation?",
+          answer: "Protecting and responsibly using aquatic resources."
+        },
+        {
+          question: "Mention two threats to aquatic environments.",
+          answer: "Pollution and habitat destruction."
+        },
+        {
+          question: "Mention two careers in fisheries.",
+          answer: "Fish farming and fisheries research."
+        }
+      ],
+
+      summary: "This course introduces fisheries and its importance to society. Students learn the meaning and types of fisheries, aquatic environments, fish habitats, nutritional and economic benefits, fisheries resources, conservation and career opportunities. The course establishes a foundation for further study in fish biology, aquaculture, fish nutrition and fish processing."
+    }
+  ],
