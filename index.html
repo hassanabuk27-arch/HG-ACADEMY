@@ -266,3 +266,159 @@ function renderAccount(){
   document.getElementById("accountName").textContent="Name: "+(profile.exists()?profile.data().name:"Student");
  });
 }
+
+function renderDashboard(){
+ if(!currentUser)return;
+ const progress=getProgress();
+ let completed=0,total=0;
+ allCourses.forEach(course=>{
+  course.lessons.forEach((lesson,index)=>{
+   total++;
+   if(progress[course.name+"_"+index])completed++;
+  });
+ });
+ document.getElementById("overallProgress").textContent=completed+" daga cikin "+total+" lessons completed";
+ document.getElementById("overallBar").style.width=(total?completed/total*100:0)+"%";
+ const scores=Object.values(getScores());
+ const average=scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length):0;
+ document.getElementById("quizAverage").textContent="Average quiz score: "+average+"%";
+}
+async function openCourse(courseName){
+ const course=allCourses.find(c=>c.name===courseName);
+ if(!course){showMessage("Ba a samu wannan course ba.");return;}
+ const enrolled=await getEnrollments();
+ if(!enrolled.includes(courseName)){
+  showMessage("Sai ka yi enrollment kafin fara karatu.");return;
+ }
+ activeCourse=course;
+ activeLessons=course.lessons;
+ currentLessonIndex=0;
+ document.getElementById("learningTitle").textContent=course.name;
+ document.getElementById("learningFaculty").textContent="Faculty: "+course.faculty;
+ document.getElementById("courseIntroduction").innerHTML=
+  "<div class='example'><h3>About this course</h3><p>Wannan course yana koyar da muhimman batutuwa na "+course.name+". Za ka bi darussa a jere, ka karanta bayanai, ka yi ayyukan gwaji sannan ka amsa tambayoyin fahimta.</p><p><strong>Yawan lessons:</strong> "+course.lessons.length+"</p></div>";
+ showPage("learning");
+ renderLessons();
+ openLesson(0);
+}
+function renderLessons(){
+ const area=document.getElementById("lessonList");
+ area.innerHTML="";
+ const progress=getProgress();
+ activeLessons.forEach((lesson,index)=>{
+  const btn=document.createElement("button");
+  btn.className="lesson-button light";
+  btn.textContent=(progress[activeCourse.name+"_"+index]?"✓ ":"")+(index+1)+". "+lesson;
+  btn.onclick=()=>openLesson(index);
+  area.appendChild(btn);
+ });
+ updateCourseProgress();
+}
+function updateCourseProgress(){
+ if(!activeCourse)return;
+ const progress=getProgress();
+ const completed=activeLessons.filter((lesson,index)=>progress[activeCourse.name+"_"+index]).length;
+ const percent=Math.round(completed/activeLessons.length*100);
+ document.getElementById("courseProgress").textContent=completed+" / "+activeLessons.length+" lessons completed ("+percent+"%)";
+ document.getElementById("courseBar").style.width=percent+"%";
+}
+function makeLessonContent(topic,course,index){
+ return `
+ <h2>${index+1}. ${topic}</h2>
+ <p><span class="tag">${course.faculty}</span> <span class="tag">${course.name}</span></p>
+ <h3>1. Gabatarwa</h3>
+ <p>Wannan darasi yana bayyana ma'anar <strong>${topic}</strong> da muhimmancinsa a fannin ${course.name}. Za mu kalli yadda wannan batu yake aiki, inda ake amfani da shi, da dalilin da ya sa yake da amfani wajen samun ilimi da warware matsaloli.</p>
+ <h3>2. Muhimman bayanai</h3>
+ <p><strong>Ma'ana:</strong> ${topic} wani muhimmin batu ne da ke taimakawa wajen fahimtar fannin ${course.name}. Fahimtar ma'anarsa ita ce matakin farko na koyon wannan darasi.</p>
+ <p><strong>Dalilin muhimmancinsa:</strong> Yana taimakawa wajen gina ilimi, fahimtar yadda abubuwa suke aiki, da kuma amfani da ilimin wajen magance matsaloli na yau da kullum.</p>
+ <p><strong>Abubuwan da ya kamata ka fahimta:</strong> Ka kula da ma'ana, nau'o'i, siffofi, amfani, misalai da kuma dangantakar wannan batu da sauran abubuwan da ka koya.</p>
+ <h3>3. Bayani dalla-dalla</h3>
+ <p>Da farko, ka fahimci tushen wannan batu. Bayan haka, ka raba shi zuwa ƙananan sassa domin sauƙaƙa karatu. Ka karanta kowanne sashe a hankali, ka rubuta muhimman kalmomi, sannan ka yi ƙoƙarin bayyana abin da ka fahimta da kalmominka.</p>
+ <p>Haka kuma, ka fahimci cewa ilimi ba wai haddace ma'ana kawai ba ne. Ya kamata ka iya danganta abin da ka koya da yanayin rayuwa, makaranta, aiki ko kasuwanci.</p>
+ <h3>4. Misali na farko</h3>
+ <div class="example"><strong>Misali:</strong><p>Ka ɗauka kana koyon ${topic}. Ka fara da gano ma'anarsa, sannan ka nemo inda ake amfani da shi a rayuwa. Ka rubuta misalai biyu da kanka, ka bayyana yadda suke da alaƙa da darasin.</p></div>
+ <h3>5. Misali na biyu</h3>
+ <div class="example"><strong>Misali na aikace-aikace:</strong><p>Ka yi tunanin wani yanayi na yau da kullum da ya shafi ${course.name}. Ka bayyana matsalar, ka nuna yadda ilimin wannan darasi zai taimaka wajen fahimtar matsalar, sannan ka rubuta abin da ka koya.</p></div>
+ <h3>6. Aikin gwaji (Practical Activity)</h3>
+ <p>Ka yi waɗannan ayyukan:</p>
+ <ol><li>Rubuta ma'anar ${topic} da kalmominka.</li><li>Bayyana dalilai uku da suka sa wannan batu yake da muhimmanci.</li><li>Nemo misalai biyu da suka shafi wannan darasi.</li><li>Ka rubuta taƙaitaccen bayani na abin da ka koya.</li></ol>
+ <h3>7. Abubuwan da za ka tuna</h3>
+ <ul><li>Ka fahimci ma'anar darasin.</li><li>Ka san muhimmancinsa.</li><li>Ka iya kawo misalai.</li><li>Ka iya danganta shi da sauran darussa.</li><li>Ka yi aikin gwaji domin ƙara fahimta.</li></ul>
+ <h3>8. Tambayoyin bitar darasi</h3>
+ <ol><li>Menene ${topic}?</li><li>Me ya sa wannan batu yake da muhimmanci?</li><li>Ka kawo misalai biyu.</li><li>Ta yaya za ka yi amfani da abin da ka koya?</li></ol>
+ <h3>9. Takaitawa</h3>
+ <p>A wannan darasi mun yi bayani game da ${topic}. Ka sake karanta muhimman bayanai, ka kammala aikin gwaji, sannan ka amsa quiz domin tantance fahimtarka.</p>
+ <div id="quizArea"></div>
+ <div class="example"><p><strong>Shawara:</strong> Kada ka yi gaggawar wuce darasi. Ka tabbatar ka fahimci abin da ka karanta kafin ka ci gaba.</p></div>
+ `;
+}
+function openLesson(index){
+ if(!activeCourse)return;
+ if(index<0||index>=activeLessons.length)return;
+ currentLessonIndex=index;
+ const topic=activeLessons[index];
+ const area=document.getElementById("lessonContent");
+ area.innerHTML=makeLessonContent(topic,activeCourse,index)+`
+ <div class="panel"><button id="previousLesson" class="light">Previous Lesson</button>
+ <button id="completeLesson">Mark as Completed</button>
+ <button id="nextLesson">Next Lesson</button></div>`;
+ document.getElementById("previousLesson").disabled=index===0;
+ document.getElementById("nextLesson").disabled=index===activeLessons.length-1;
+ document.getElementById("previousLesson").onclick=()=>openLesson(index-1);
+ document.getElementById("nextLesson").onclick=()=>openLesson(index+1);
+ document.getElementById("completeLesson").onclick=()=>completeLesson(index);
+ renderQuiz(topic,index);
+ area.scrollIntoView({behavior:"smooth",block:"start"});
+}
+function completeLesson(index){
+ const progress=getProgress();
+ progress[activeCourse.name+"_"+index]=true;
+ saveProgress(progress);
+ renderLessons();
+ renderDashboard();
+ showMessage("Madalla! An kammala wannan darasi.",true);
+}
+function renderQuiz(topic,index){
+ const questions=[
+ {q:"Menene babban abin da wannan darasi yake koyarwa?",a:["Fahimtar "+topic,"Wasa kawai","Babu wani abu","Barin karatu"],correct:0},
+ {q:"Me ya kamata ɗalibi ya yi bayan karanta darasi?",a:["Ya manta da shi","Ya yi aikin gwaji kuma ya sake dubawa","Ya daina karatu","Ya tsallake duk tambayoyi"],correct:1},
+ {q:"Wanne abu ne zai taimaka wajen ƙara fahimta?",a:["Rashin karantawa","Gaggawa","Misalai da aiki da ilimi","Barin tambayoyi"],correct:2},
+ {q:"Me ya kamata ka yi idan wani batu bai maka kyau ba?",a:["Ka daina gaba ɗaya","Ka yi watsi da shi","Ka yi ƙoƙarin fahimtarsa ta hanyar sake karatu","Ka tsallake duk darussan"],correct:2}
+ ];
+ const area=document.getElementById("quizArea");
+ area.innerHTML="<h3>10. Quiz – Test Your Understanding</h3><p>Amsa tambayoyin nan domin tantance fahimtarka.</p>";
+ questions.forEach((question,i)=>{
+  const div=document.createElement("div");div.className="question";
+  const title=document.createElement("strong");title.textContent=(i+1)+". "+question.q;div.appendChild(title);
+  question.a.forEach((option,j)=>{
+   const label=document.createElement("label");label.className="quiz-option";
+   const radio=document.createElement("input");radio.type="radio";radio.name="quiz_"+i;radio.value=j;
+   label.append(radio,document.createTextNode(option));div.appendChild(label);
+  });
+  area.appendChild(div);
+ });
+ const button=document.createElement("button");button.textContent="Submit Quiz";
+ button.onclick=()=>submitQuiz(questions,topic,index);
+ area.appendChild(button);
+ const result=document.createElement("p");result.id="quizResult";area.appendChild(result);
+}
+function submitQuiz(questions,topic,index){
+ let score=0,answered=0;
+ questions.forEach((question,i)=>{
+  const selected=document.querySelector('input[name="quiz_'+i+'"]:checked');
+  if(selected){answered++;if(Number(selected.value)===question.correct)score++;}
+ });
+ if(answered!==questions.length){
+  showMessage("Ka amsa dukkan tambayoyin kafin submit.");return;
+ }
+ const percent=Math.round(score/questions.length*100);
+ const scores=getScores();scores[activeCourse.name+"_"+index]=percent;saveScores(scores);
+ const result=document.getElementById("quizResult");
+ result.textContent="Sakamako: "+score+" / "+questions.length+" ("+percent+"%). "+(percent>=75?"Madalla! Ka nuna kyakkyawar fahimta.":"Ka sake nazarin darasin domin ƙara fahimta.");
+ result.style.fontWeight="bold";
+ renderDashboard();
+}
+renderFaculties();
+</script>
+</body>
+</html>
