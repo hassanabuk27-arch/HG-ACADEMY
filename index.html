@@ -2,869 +2,109 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#082b24">
 <title>HG ACADEMY | Learn Today. Build Tomorrow.</title>
-
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#f3f6fa;color:#172033;font-family:Arial,sans-serif}
-header{background:#082b24;color:white;padding:24px 18px}
-header h1{color:#d5b45b;font-size:32px;margin:0}
-nav{display:flex;flex-wrap:wrap;gap:6px;background:white;padding:10px;position:sticky;top:0;z-index:5;box-shadow:0 2px 8px #ddd}
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#172033;font-family:Arial,sans-serif}
+header{background:#082b24;color:white;padding:22px 18px}header h1{margin:0;color:#d5b45b;font-size:30px}
+nav{display:flex;flex-wrap:wrap;gap:5px;background:#fff;padding:9px;position:sticky;top:0;z-index:5;box-shadow:0 2px 8px #ddd}
 button{background:#087b58;color:white;border:0;border-radius:8px;padding:11px 14px;font-weight:bold;cursor:pointer;margin:3px}
-button:disabled{opacity:.4}
-button.light{background:#e5f2ec;color:#075b43}
-main{max-width:1050px;margin:auto;padding:15px}
-.panel,.card,.course{background:white;padding:17px;border-radius:13px;margin:12px 0;box-shadow:0 2px 12px #0000000b}
+button:disabled{opacity:.4}.light{background:#e5f2ec;color:#075b43}
+main{max-width:1100px;margin:auto;padding:15px}.panel,.card,.course{background:#fff;padding:17px;border-radius:13px;margin:12px 0;box-shadow:0 2px 12px #0000000b}
 input{width:100%;padding:13px;border:1px solid #ccd4df;border-radius:8px;margin:8px 0 14px;font-size:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.hidden{display:none!important}
-h2,h3,h4{color:#075b43}
-.lesson-button{display:block;width:100%;text-align:left;margin:7px 0}
-.lesson-content{line-height:1.8;font-size:16px}
-.example{background:#edf7f1;padding:14px;border-left:4px solid #087b58;border-radius:7px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.hidden{display:none!important}
+h2,h3,h4{color:#075b43}.lesson-button{display:block;width:100%;text-align:left;margin:7px 0}
+.lesson-content{line-height:1.8;font-size:16px}.example{background:#edf7f1;padding:14px;border-left:4px solid #087b58;border-radius:7px;margin:12px 0}
 .question{background:#f3f6fa;padding:13px;border-radius:8px;margin:10px 0}
 .notice{padding:12px;background:#fff0d6;color:#744b00;border-radius:8px;margin:10px 0;display:none;overflow-wrap:anywhere}
-.success{background:#e4f6e9;color:#14532d}
-.small{font-size:13px;color:#64748b}
-.progress{height:11px;background:#e5e7eb;border-radius:20px;overflow:hidden;margin:10px 0}
-.progress span{display:block;height:100%;background:#087b58;width:0;transition:width .3s}
+.success{background:#e4f6e9;color:#14532d}.small{font-size:13px;color:#64748b}
+.progress{height:11px;background:#e5e7eb;border-radius:20px;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:#087b58;width:0}
 .quiz-option{display:block;background:white;border:1px solid #d5dce5;padding:12px;border-radius:8px;margin:7px 0}
-.quiz-option input{width:auto;margin:0 8px 0 0}
-footer{text-align:center;padding:25px;color:#64748b}
+.quiz-option input{width:auto;margin:0 8px 0 0}footer{text-align:center;padding:25px;color:#64748b}
+.lesson-content h4{margin-top:22px}.tag{display:inline-block;background:#e5f2ec;color:#075b43;padding:5px 9px;border-radius:20px;font-size:12px}
 </style>
 </head>
-
 <body>
-<header>
-<h1>HG ACADEMY</h1>
-<p>Learn Today. Build Tomorrow.</p>
-<p>Learn • Create • Grow</p>
-</header>
-
+<header><h1>HG ACADEMY</h1><p>Learn Today. Build Tomorrow.</p><p>Learn • Create • Grow</p></header>
 <nav id="navigation" class="hidden">
-<button onclick="showPage('home')">Home</button>
-<button onclick="showPage('faculties')">Faculties</button>
-<button onclick="showPage('courses')">Courses</button>
-<button onclick="showPage('mycourses')">My Courses</button>
-<button onclick="showPage('account')">Account</button>
-<button onclick="logout()">Logout</button>
+<button onclick="showPage('home')">Home</button><button onclick="showPage('faculties')">Faculties</button>
+<button onclick="showPage('courses')">Courses</button><button onclick="showPage('mycourses')">My Courses</button>
+<button onclick="showPage('account')">Account</button><button onclick="logout()">Logout</button>
 </nav>
-
-<main>
-<div id="message" class="notice"></div>
-
-<section id="auth">
-<div class="panel">
-<h2>Welcome to HG ACADEMY</h2>
+<main><div id="message" class="notice"></div>
+<section id="auth"><div class="panel"><h2>Welcome to HG ACADEMY</h2>
 <p>Learn new skills, gain knowledge and build your future.</p>
-<h3>Student Registration</h3>
-<input id="regName" placeholder="Full Name">
-<input id="regEmail" type="email" placeholder="Email Address">
-<input id="regPassword" type="password" placeholder="Create Password">
-<button onclick="register()">Create Account</button>
-<hr>
-<h3>Student Login</h3>
-<input id="loginEmail" type="email" placeholder="Email Address">
-<input id="loginPassword" type="password" placeholder="Password">
-<button onclick="login()">Login</button>
-</div>
-</section>
-
-<section id="home" class="hidden">
-<div class="panel">
-<h2>Student Dashboard</h2>
-<h3 id="studentWelcome"></h3>
-<p>Welcome to HG ACADEMY. Learn, practise and grow.</p>
-<button onclick="showPage('courses')">Explore Courses</button>
-</div>
-<div class="grid">
-<div class="card"><h3>7 Faculties</h3><p>Explore different fields of study.</p></div>
-<div class="card"><h3>37 Courses</h3><p>Build your knowledge and skills.</p></div>
-<div class="card"><h3>Learning Room</h3><p>Study your enrolled courses.</p></div>
-</div>
-<div class="panel">
-<h3>Overall Learning Progress</h3>
-<p id="overallProgress">0 lessons completed</p>
-<div class="progress"><span id="overallBar"></span></div>
-<p id="quizAverage" class="small"></p>
-</div>
-</section>
-
-<section id="faculties" class="hidden">
-<h2>Our Faculties</h2>
-<div id="facultyList" class="grid"></div>
-</section>
-
-<section id="courses" class="hidden">
-<h2>Course Catalogue</h2>
-<div id="courseList" class="grid"></div>
-</section>
-
-<section id="mycourses" class="hidden">
-<h2>My Courses</h2>
-<div id="myCourseList" class="grid"></div>
-</section>
-
-<section id="learning" class="hidden">
-<div class="panel">
-<button class="light" onclick="showPage('mycourses')">Back to My Courses</button>
-<h2 id="learningTitle"></h2>
-<p id="learningFaculty"></p>
-<div id="courseProgress"></div>
-<div class="progress"><span id="courseBar"></span></div>
-<div id="courseIntroduction"></div>
-<h3>Course Lessons</h3>
-<div id="lessonList"></div>
-<div id="lessonContent" class="card lesson-content">
-<p>Select a lesson to begin.</p>
-</div>
-</div>
-</section>
-
-<section id="account" class="hidden">
-<div class="panel">
-<h2>Student Account</h2>
-<p id="accountName"></p>
-<p id="accountEmail"></p>
-<p>Account type: Student</p>
-</div>
-</section>
-</main>
-
-<footer>
-<strong>HG ACADEMY</strong>
-<p>Learn Today. Build Tomorrow.</p>
-<p class="small">Educational learning platform.</p>
-</footer>
-
+<h3>Student Registration</h3><input id="regName" placeholder="Full Name">
+<input id="regEmail" type="email" placeholder="Email Address"><input id="regPassword" type="password" placeholder="Create Password">
+<button onclick="register()">Create Account</button><hr><h3>Student Login</h3>
+<input id="loginEmail" type="email" placeholder="Email Address"><input id="loginPassword" type="password" placeholder="Password">
+<button onclick="login()">Login</button></div></section>
+<section id="home" class="hidden"><div class="panel"><h2>Student Dashboard</h2><h3 id="studentWelcome"></h3>
+<p>Welcome to HG ACADEMY. Learn, practise and grow.</p><button onclick="showPage('courses')">Explore Courses</button></div>
+<div class="grid"><div class="card"><h3>7 Faculties</h3><p>37 courses available.</p></div><div class="card"><h3>Structured Learning</h3><p>Modules, lessons, activities and quizzes.</p></div><div class="card"><h3>Learning Room</h3><p>Study your enrolled courses.</p></div></div>
+<div class="panel"><h3>Overall Learning Progress</h3><p id="overallProgress">0 lessons completed</p><div class="progress"><span id="overallBar"></span></div><p id="quizAverage" class="small"></p></div></section>
+<section id="faculties" class="hidden"><h2>Our Faculties</h2><div id="facultyList" class="grid"></div></section>
+<section id="courses" class="hidden"><h2>Course Catalogue</h2><button class="light" onclick="renderAllCourses()">Show All Courses</button><div id="courseList" class="grid"></div></section>
+<section id="mycourses" class="hidden"><h2>My Courses</h2><div id="myCourseList" class="grid"></div></section>
+<section id="learning" class="hidden"><div class="panel"><button class="light" onclick="showPage('mycourses')">Back to My Courses</button>
+<h2 id="learningTitle"></h2><p id="learningFaculty"></p><div id="courseProgress"></div><div class="progress"><span id="courseBar"></span></div>
+<div id="courseIntroduction"></div><h3>Course Modules and Lessons</h3><div id="lessonList"></div>
+<div id="lessonContent" class="card lesson-content"><p>Select a lesson to begin.</p></div></div></section>
+<section id="account" class="hidden"><div class="panel"><h2>Student Account</h2><p id="accountName"></p><p id="accountEmail"></p><p>Account type: Student</p></div></section>
+</main><footer><strong>HG ACADEMY</strong><p>Learn Today. Build Tomorrow.</p><p class="small">Educational learning platform. Courses are educational and do not grant professional licences.</p></footer>
 <script type="module">
 import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
-import {
-getAuth,createUserWithEmailAndPassword,
-signInWithEmailAndPassword,signOut,onAuthStateChanged
-} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
-import {
-getFirestore,doc,setDoc,getDoc,
-collection,query,where,getDocs,serverTimestamp
-} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+import {getAuth,createUserWithEmailAndPassword,signInWithEmailAndPassword,signOut,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+import {getFirestore,doc,setDoc,getDoc,collection,query,where,getDocs,serverTimestamp} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+const firebaseConfig={apiKey:"AIzaSyBm0ROr9cdTdlfpIeB459fZVVGNbwkGBd4",authDomain:"hg-academy-49add.firebaseapp.com",projectId:"hg-academy-49add",storageBucket:"hg-academy-49add.firebasestorage.app",messagingSenderId:"831617686785",appId:"1:831617686785:web:c252d11b14f59dd9a44f00",measurementId:"G-GY6V6PHGNM"};
+const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app);
+let currentUser=null,activeCourse=null,activeLessons=[],currentLessonIndex=0;
+const curricula={
+"Computer Engineering":{
+"Computer Fundamentals":["Meaning and history of computers","Characteristics, uses and limitations","Types and generations of computers","Computer hardware and software","Input, output and storage devices","CPU, RAM, ROM and motherboard","Operating systems and file management","Computer networks and internet safety"],
+"HTML and CSS":["How the web works and tools for web development","HTML document structure, elements and attributes","Headings, paragraphs, links and navigation","Images, lists, tables and semantic HTML","Forms, labels and accessible inputs","CSS syntax, selectors and cascade","Colours, typography, spacing, borders and backgrounds","Box model, display, positioning and units","Flexbox, Grid and responsive design","Build and review a multi-page website"],
+"JavaScript":["JavaScript role in web development","Variables, values and data types","Operators and expressions","Conditions and decision making","Loops and iteration","Functions and scope","Arrays and objects","DOM selection and content changes","Events and form validation","Debugging and a small interactive project"],
+"Python Programming":["Python setup and first program","Variables, data types and input/output","Operators and expressions","Conditions and Boolean logic","Loops and iteration","Functions and reusable code","Lists, tuples and dictionaries","Files and exception handling","Modules and basic problem solving","Build a simple record-keeping program"],
+"Web Development":["Client, server and HTTP fundamentals","Planning pages and user journeys","Semantic HTML structure","CSS layout and responsive interfaces","JavaScript interaction","Forms and validation concepts","APIs and JSON fundamentals","Accessibility and usability","Testing, debugging and performance","Deployment, maintenance and project documentation"],
+"Database Systems":["Database concepts and use cases","Tables, rows, columns and data types","Primary and foreign keys","Relationships and ER diagrams","SQL SELECT and filtering","INSERT, UPDATE and DELETE concepts","Joins, grouping and aggregate functions","Normalisation and data integrity","Backups, access control and privacy","Design a small relational database"]
+},
+"Fisheries":{
 
-/* FIREBASE CONFIG */
-const firebaseConfig={
-apiKey:"AIzaSyBm0ROr9cdTdlfpIeB459fZVVGNbwkGBd4",
-authDomain:"hg-academy-49add.firebaseapp.com",
-projectId:"hg-academy-49add",
-storageBucket:"hg-academy-49add.firebasestorage.app",
-messagingSenderId:"831617686785",
-appId:"1:831617686785:web:c252d11b14f59dd9a44f00",
-measurementId:"G-GY6V6PHGNM"
-};
-
-const app=initializeApp(firebaseConfig);
-const auth=getAuth(app);
-const db=getFirestore(app);
-
-let currentUser=null;
-let activeCourse=null;
-let activeLessons=[];
-let currentLessonIndex=0;
-
-const faculties={
-"Computer Engineering":["Computer Fundamentals","HTML and CSS","JavaScript","Python Programming","Web Development","Database Systems"],
-"Fisheries":["Introduction to Fisheries","Fish Biology","Aquaculture","Fish Nutrition","Fish Processing"],
-"Agriculture":["Introduction to Agriculture","Crop Production","Soil Science","Animal Production","Agricultural Economics","Farm Management"],
-"Nursing":["Introduction to Nursing","Human Anatomy","First Aid Education","Community Health","Basic Patient Care"],
-"Medicine":["Introduction to Medical Science","Human Physiology","Medical Terminology","Public Health","Medical Ethics"],
-"Pharmacy":["Introduction to Pharmacy","Pharmaceutical Science","Drug Safety Education","Pharmacology Basics","Pharmacy Practice"],
-"Economics":["Introduction to Economics","Microeconomics","Macroeconomics","Business Economics","Financial Literacy"]
-};
-
-const allCourses=[];
-Object.entries(faculties).forEach(([faculty,names])=>{
-names.forEach((name,index)=>{
-allCourses.push({
-id:faculty.toLowerCase().replaceAll(" ","-")+"-"+index,
-name,faculty
-});
-});
-});
-
-/* LESSON CREATION HELPER */
-function lesson(title,intro,details,examples,activity,points,questions,summary,quiz){
-return {title,intro,details,examples,activity,points,questions,summary,quiz};
-}
-
-/* COMPUTER FUNDAMENTALS */
-const computerLessons=[
-lesson(
-"Module 1 - Lesson 1: What is a Computer?",
-"A computer is an electronic device that accepts data, processes it according to instructions, stores information and produces useful results.",
-[
-["Data","Data means raw facts that have not yet been organised into meaningful information. Examples include names, numbers, dates and measurements."],
-["Information","Information is data that has been processed and organised so it becomes meaningful. If examination scores are 45, 60 and 75, their average is 60."],
-["How a Computer Works","A computer follows four major stages: Input, Processing, Output and Storage. Input enters data. Processing works on the data. Output presents the result. Storage keeps information for later use."],
-["Why Computers Are Useful","Computers help people calculate, communicate, store information, conduct research and manage daily activities."]
-],
-["A school enters examination scores into a computer. The computer calculates the average. The scores are input and the average is useful output information.","A shop records daily sales and uses a computer to calculate the total."],
-"Imagine that you manage a small shop. List five products and prices. Add the prices and identify the input, processing and output.",
-["A computer is an electronic device.","Data is raw facts.","Information is processed data.","The computer cycle includes Input, Processing, Output and Storage."],
-["What is a computer?","Explain data and information.","Name the four stages of computer operation."],
-"A computer accepts data, processes it using instructions, stores information and produces results.",
-[
-["What is a computer?","An electronic device that processes data","A type of furniture","A paper notebook"],
-["What is raw fact called?","Data","Output","Software"],
-["Which stage presents the result?","Output","Input","Storage"]
-]),
-lesson(
-"Module 1 - Lesson 2: Characteristics of Computers",
-"Computers have special characteristics that make them useful for many tasks.",
-[
-["Speed","Computers can perform many operations quickly. A computer can calculate large amounts of figures much faster than manual calculation."],
-["Accuracy","A computer can produce accurate results when it receives correct data and instructions. Incorrect input can still produce incorrect results."],
-["Storage","Computers can store documents, pictures, videos and many other types of files."],
-["Automation","A computer can perform programmed tasks automatically, such as generating a monthly sales report."],
-["Consistency","A computer can repeat the same operation many times and produce consistent results when the instructions and data remain the same."]
-],
-["A bank uses computer systems to calculate account balances.","A school uses a spreadsheet to calculate examination totals."],
-"Think of three activities in your community that could be made easier with computers.",
-["Speed allows fast processing.","Accuracy depends on correct input.","Storage keeps information.","Automation performs programmed tasks."],
-["Explain three characteristics of computers.","Why can a computer produce a wrong answer?","What is automation?"],
-"Computers are useful because of their speed, accuracy, storage capacity, automation and consistency.",
-[
-["Which characteristic allows fast calculation?","Speed","Colour","Weight"],
-["What does storage do?","Keeps information","Deletes all data","Prints paper"],
-["What is automation?","Performing programmed tasks automatically","Switching off a computer","Typing manually"]
-]),
-lesson(
-"Module 1 - Lesson 3: Limitations of Computers",
-"Although computers are powerful tools, they also have limitations. People must use them responsibly.",
-[
-["Dependence on Instructions","A computer needs instructions or software to perform tasks. Its output depends on the instructions and data it receives."],
-["Incorrect Input","If incorrect information is entered, the computer may produce an incorrect result. This is called garbage in, garbage out."],
-["Power and Equipment","Many computers require electricity or charged batteries. Hardware faults can interrupt work."],
-["Security and Privacy","Computer systems can face security risks if poorly protected. Users should protect passwords and avoid suspicious links."],
-["Human Responsibility","People remain responsible for checking important information and making appropriate decisions."]
-],
-["If a cashier enters ₦5,000 instead of ₦500, the computer may calculate the wrong total.","Unsaved work may be lost if a device suddenly loses power."],
-"Imagine that a school computer displays the wrong examination result. List three possible causes.",
-["Computers need instructions.","Incorrect input can produce incorrect output.","Computers may depend on electricity.","People must verify important results."],
-["What does garbage in, garbage out mean?","Mention three limitations of computers.","Why should users protect information?"],
-"Computers are useful but depend on correct instructions, reliable equipment and responsible human supervision.",
-[
-["What does garbage in, garbage out mean?","Incorrect input can produce incorrect output","Computers never make mistakes","Computers do not need data"],
-["What do many computers require?","Electricity or battery power","Water","Petrol"],
-["Who should verify important results?","People","The keyboard","The monitor"]
-]),
-lesson(
-"Module 1 - Lesson 4: Types of Computers",
-"Computers come in different forms and sizes. They can be classified according to their purpose and capacity.",
-[
-["Desktop Computers","A desktop computer is usually designed to stay in one location, such as a home, school or office."],
-["Laptop Computers","A laptop is portable and has a built-in screen, keyboard and battery."],
-["Tablet Computers","A tablet is a portable device with a touchscreen. It is often used for reading, learning and communication."],
-["Servers","A server provides services or resources to other computers over a network."],
-["Supercomputers and Embedded Computers","Supercomputers perform demanding calculations. Embedded computers are built into other devices, such as vehicles and household equipment."]
-],
-["A student uses a laptop to prepare an assignment.","A washing machine may contain an embedded computer.","A school may use a server to provide shared resources."],
-"Identify five computer-based devices around you and write what each is used for.",
-["Desktops are usually stationary.","Laptops are portable.","Tablets use touchscreens.","Servers provide shared services.","Embedded computers control other devices."],
-["What is a laptop?","What is a server?","Give two examples of embedded computers."],
-"Different types of computers serve different needs, from portable learning devices to powerful servers.",
-[
-["Which computer is portable?","Laptop","Desktop","Server rack"],
-["What does a server provide?","Services to other computers","Paper","Electricity"],
-["Where can embedded computers be found?","Household equipment","Only in books","Only on paper"]
-]),
-lesson(
-"Module 1 - Lesson 5: Uses of Computers in Society",
-"Computers support many areas of society, including education, healthcare, business, communication and agriculture.",
-[
-["Education","Schools use computers to prepare learning materials, conduct research and organise student records."],
-["Healthcare","Healthcare organisations use computers for administrative records, appointment management and research."],
-["Business and Banking","Businesses use computers to record sales, prepare reports, manage stock and communicate with customers."],
-["Communication","Computers support email, video meetings, messaging and online collaboration."],
-["Agriculture","Computers help farmers organise records, study weather information and access agricultural learning resources."],
-["Responsible Use","Users should respect privacy, protect passwords and verify information."]
-],
-["A farmer records the quantity of crops harvested each season.","A bakery uses a spreadsheet to record daily bread sales."],
-"Choose one business in your community. Describe three ways a computer could help it.",
-["Computers support education and research.","They help organisations manage information.","They support communication and business.","Responsible use protects information."],
-["Mention four uses of computers.","How can a computer help a small business?","Why is privacy important?"],
-"Computers help people learn, communicate, organise businesses and manage information in society.",
-[
-["Which field uses computers for student records?","Education","Fishing only","Construction only"],
-["How can computers help a bakery?","Record sales","Bake bread without equipment","Replace all workers"],
-["Why is privacy important?","To protect personal information","To share every password","To delete all records"]
-]),
-lesson(
-"Module 2 - Lesson 1: Meaning of Computer Hardware",
-"Computer hardware means the physical parts of a computer that can be seen and touched.",
-[
-["Hardware and Software","Hardware is physical equipment. Software is the set of programs and instructions that tell the computer what to do."],
-["Internal Hardware","Internal hardware is found inside the computer case. Examples include the motherboard, CPU, RAM and storage drives."],
-["External Hardware","External hardware is connected from outside. Examples include a keyboard, mouse, monitor, printer and speakers."],
-["Why Hardware Matters","Hardware provides the physical equipment needed to enter, process, store and display information."]
-],
-["A keyboard is hardware. A word-processing application is software.","A monitor displays the work created by a computer."],
-"Identify five physical parts of a computer. Classify them as internal or external where possible.",
-["Hardware is physical equipment.","Software consists of programs.","Hardware can be internal or external.","Hardware and software work together."],
-["What is computer hardware?","Give five examples.","What is the difference between hardware and software?"],
-"Hardware is the physical equipment of a computer, while software contains the instructions that operate it.",
-[
-["What is hardware?","Physical parts of a computer","Internet connection","Computer instructions"],
-["Which is hardware?","Keyboard","Application","Website"],
-["What is software?","Programs and instructions","A monitor","An electrical cable"]
-]),
-lesson(
-"Module 2 - Lesson 2: Input Devices",
-"Input devices are computer components used to enter data and instructions into a computer.",
-[
-["Keyboard","A keyboard enters letters, numbers, symbols and commands."],
-["Mouse","A mouse controls the pointer. It selects items, opens files and scrolls through pages."],
-["Scanner","A scanner captures printed documents or photographs and converts them into digital files."],
-["Microphone","A microphone captures sound and sends it into a computer."],
-["Webcam","A webcam captures images and video. Other input devices include touchscreens and barcode readers."]
-],
-["A student types an assignment using a keyboard.","An office scans a paper document to create a digital copy.","A teacher uses a microphone during an online class."],
-"Identify three input devices and explain what information each sends into a computer.",
-["Input devices enter data.","Keyboard enters text.","Mouse controls the pointer.","Scanner captures documents.","Microphone captures sound."],
-["What is an input device?","Mention five input devices.","What is the function of a scanner?"],
-"Input devices allow people to send text, images, sound and other information into computers.",
-[
-["Which device is used for typing?","Keyboard","Monitor","Speaker"],
-["Which device captures sound?","Microphone","Printer","Monitor"],
-["Which device scans paper documents?","Scanner","Speaker","Projector"]
-]),
-lesson(
-"Module 2 - Lesson 3: Output Devices",
-"Output devices present the results of computer processing.",
-[
-["Monitor","A monitor displays text, images, video and other visual information."],
-["Printer","A printer produces a physical copy of digital information on paper. This is called a hard copy."],
-["Speakers","Speakers produce sound from a computer."],
-["Projector","A projector displays computer images on a large screen or wall."],
-["Headphones","Headphones allow one person to listen to audio from a computer."]
-],
-["A student reads a lesson on a monitor.","A school prints examination timetables.","A lecturer uses a projector to display slides."],
-"Explain how a monitor, printer and projector could help in a classroom.",
-["Output devices present results.","Monitor displays visual information.","Printer produces paper copies.","Speakers produce sound."],
-["What is an output device?","Mention four output devices.","What is a hard copy?"],
-"Output devices communicate processed information to users through images, printed documents and sound.",
-[
-["Which device displays visual information?","Monitor","Keyboard","Mouse"],
-["Which device produces paper copies?","Printer","Microphone","Scanner"],
-["Which device produces sound?","Speaker","Keyboard","Webcam"]
-]),
-lesson(
-"Module 2 - Lesson 4: Storage Devices",
-"Storage devices keep digital information so that it can be accessed later.",
-[
-["Hard Disk Drive","An HDD stores information on magnetic rotating disks."],
-["Solid State Drive","An SSD uses flash memory chips and is generally faster than a traditional HDD."],
-["USB Flash Drive","A flash drive is a small portable storage device that connects through a USB port."],
-["Memory Card","Memory cards are small storage devices commonly used in cameras and other electronic devices."],
-["Backup","A backup is an additional copy of important information. It helps protect files if the original copy is lost or damaged."]
-],
-["A student saves a PDF lesson on an SSD.","A teacher copies a presentation to a USB flash drive.","A photographer stores pictures on a memory card."],
-"Write down three types of storage devices and explain when each could be useful.",
-["Storage devices keep information.","HDD uses magnetic storage.","SSD uses flash memory.","Flash drives are portable.","Backups protect important files."],
-["What is a storage device?","Give one difference between HDD and SSD.","Why are backups important?"],
-"Storage devices preserve files and information for future use. Backups provide extra protection.",
-[
-["Which device uses flash memory?","SSD","Monitor","Mouse"],
-["Which device connects through USB?","Flash Drive","Speaker","Projector"],
-["Why are backups important?","To protect copies of information","To make a screen brighter","To increase sound"]
-]),
-lesson(
-"Module 2 - Lesson 5: CPU - The Brain of the Computer",
-"CPU means Central Processing Unit. It executes instructions, performs calculations and coordinates many computer operations.",
-[
-["Why It Is Called the Brain","The CPU processes instructions from programs and works with other computer components."],
-["Arithmetic Logic Unit","The ALU performs arithmetic operations such as addition and subtraction, and logical comparisons."],
-["Control Unit","The Control Unit coordinates instructions and helps direct information between the CPU, memory and other components."],
-["Registers","Registers are very small and very fast storage locations inside the CPU."],
-["Cores","Modern CPUs may contain multiple cores, allowing them to handle multiple streams of work more efficiently."]
-],
-["When you calculate 25 + 15 in a calculator application, the CPU processes the instructions.","When you open a document, the CPU executes program instructions while working with memory and storage."],
-"Use a calculator to work out 25 + 15 and 100 - 45. Explain how a processor helps a digital device calculate.",
-["CPU means Central Processing Unit.","It executes instructions.","ALU handles arithmetic and logical operations.","Control Unit coordinates instructions.","Registers provide fast temporary storage."],
-["What is the full meaning of CPU?","What does ALU do?","What does the Control Unit do?"],
-"The CPU executes program instructions and coordinates processing. It works with RAM and other components.",
-[
-["What does CPU stand for?","Central Processing Unit","Computer Personal Unit","Central Program Utility"],
-["Which CPU part performs arithmetic?","ALU","Monitor","Keyboard"],
-["Which part coordinates instructions?","Control Unit","Speaker","Printer"]
-]),
-lesson(
-"Module 2 - Lesson 6: RAM and ROM",
-"RAM and ROM are two important types of computer memory, but they have different purposes.",
-[
-["RAM","RAM means Random Access Memory. It is working memory used while programs and tasks are running."],
-["Volatile Memory","RAM is normally volatile. This means its stored contents are lost when power is removed."],
-["ROM","ROM means Read Only Memory. It is associated with firmware and other important device instructions."],
-["Non-volatile Memory","Non-volatile memory can retain information without continuous power."],
-["Why Both Matter","RAM helps applications run. Firmware stored in non-volatile memory helps a device perform essential operations."]
-],
-["When you open a browser, RAM helps hold information used by the running application.","A device uses firmware during its startup process."],
-"Name one activity on your phone that uses RAM. Explain why a device needs firmware.",
-["RAM means Random Access Memory.","ROM means Read Only Memory.","RAM is normally volatile.","ROM is associated with firmware."],
-["What does RAM stand for?","What does ROM stand for?","What does volatile mean?"],
-"RAM provides working memory for current tasks, while ROM is associated with important firmware instructions.",
-[
-["What does RAM stand for?","Random Access Memory","Read Access Machine","Rapid Action Memory"],
-["Which memory is normally volatile?","RAM","ROM","Printer"],
-["What is ROM commonly associated with?","Firmware","Printed documents","Speaker sound"]
-]),
-lesson(
-"Module 2 - Lesson 7: Motherboard and Its Components",
-"The motherboard is the main circuit board in a computer. It provides connections that allow important components to communicate.",
-[
-["CPU Socket","The CPU socket is where a compatible processor is installed."],
-["RAM Slots","RAM slots hold memory modules. The supported type depends on the motherboard."],
-["Storage Connections","Motherboards provide connections for storage devices, such as SATA and supported M.2 devices."],
-["Expansion Slots","Expansion slots allow compatible cards to be added, such as graphics cards."],
-["Power Connectors","Power connectors deliver electrical power to the motherboard and its components."],
-["Ports","Ports connect external devices, including USB devices, displays and audio equipment."]
-],
-["RAM modules connect to slots on the motherboard.","A compatible graphics card may connect through an expansion slot."],
-"Look at a labelled motherboard diagram. Identify the CPU socket, RAM slots and expansion slots.",
-["The motherboard is the main circuit board.","The CPU uses a compatible socket.","RAM uses memory slots.","Expansion slots support additional cards."],
-["What is a motherboard?","What is the function of RAM slots?","What is an expansion slot?"],
-"The motherboard connects major computer components and allows them to communicate.",
-[
-["What is the motherboard?","The main circuit board","A computer screen","A storage folder"],
-["Where is RAM installed?","RAM slots","Audio speakers","Printer tray"],
-["What do expansion slots support?","Additional cards","Paper documents","Web pages"]
-])
-];
-
-/* OTHER INTRODUCTORY COURSES */
-const lessonBank={
-"Computer Fundamentals":computerLessons,
-"HTML and CSS":[
-lesson("Lesson 1: Introduction to HTML and CSS",
-"HTML means HyperText Markup Language. It organises the content of a web page.",
-[
-["HTML","HTML tells a browser which parts are headings, paragraphs, links and images."],
-["CSS","CSS means Cascading Style Sheets. It controls colours, fonts, spacing, borders and page layout."],
-["Working Together","HTML provides the structure of a page while CSS controls its appearance. JavaScript can later make the page interactive."]
-],
-["An HTML heading displays a page title. CSS can make it green, larger and centred."],
-"Write down three things you would like to display on your first web page.",
-["HTML structures web content.","CSS styles web content.","Both are commonly used together."],
-["What does HTML stand for?","What is CSS used for?"],
-"HTML creates the structure of a page, while CSS controls how the page looks.",
-[
-["What does HTML stand for?","HyperText Markup Language","High Text Machine Language","Home Tool Markup Language"],
-["What does CSS control?","Appearance and layout","Computer power","Internet speed"],
-["Which provides web page structure?","HTML","CSS only","A printer"]
-])
-],
-"JavaScript":[
-lesson("Lesson 1: Introduction to JavaScript",
-"JavaScript is a programming language used to make websites interactive.",
-[
-["What It Does","JavaScript can respond to user actions, calculate values and change what appears on a page."],
-["Where It Is Used","It is used in websites, web applications and some server-side systems."],
-["Programs","A program is a set of instructions that a computer follows."]
-],
-["A website button can use JavaScript to display a welcome message when a user clicks it."],
-"Describe what should happen when a student clicks a button on a learning website.",
-["JavaScript is a programming language.","It makes web pages interactive.","Programs contain instructions."],
-["What is JavaScript?","Give two examples of interactive features."],
-"JavaScript allows websites to respond to users and perform programmed tasks.",
-[
-["What is JavaScript?","A programming language","A printer","A computer screen"],
-["What can JavaScript do?","Make websites interactive","Wash clothes","Print money"],
-["What is a program?","A set of instructions","A keyboard","A monitor"]
-])
-],
-"Python Programming":[
-lesson("Lesson 1: Introduction to Python",
-"Python is a general-purpose programming language used in automation, data analysis, web development and scientific work.",
-[
-["Why Python Is Useful","Python has readable syntax that helps learners understand programming concepts."],
-["Applications","Python is used in automation, data analysis, web development and artificial intelligence."],
-["Programs","A Python program contains instructions executed by the Python interpreter."]
-],
-["A simple Python program can display a greeting or calculate the total price of products in a shop."],
-"Describe a simple task you would like a computer program to perform.",
-["Python is a general-purpose language.","It is used in several technology fields.","A program contains instructions."],
-["What is Python?","Mention three areas where Python is used."],
-"Python is a programming language used to create programs and solve problems.",
-[
-["What is Python?","A programming language","A storage device","A printer"],
-["Python can be used for?","Data analysis","Only typing","Only printing"],
-["What does a program contain?","Instructions","Electricity","Paper"]
-])
-]
-};
-
-/* Other courses are introductory previews until their detailed curriculum is prepared. */
-function getLessons(course){
-return lessonBank[course]||[
-lesson(
-"Lesson 1: Course Introduction",
-"Welcome to "+course+". This course belongs to the "+(activeCourse?.faculty||"HG ACADEMY")+" faculty.",
-[
-["Introduction","This subject introduces important ideas, concepts and knowledge related to "+course+"."],
-["Learning Approach","Study each topic carefully. Use examples, take notes and complete the revision questions."],
-["Practical Learning","Connect what you learn to everyday life, education and responsible professional practice."]
-],
-["Think about how knowledge of "+course+" could be useful in your community."],
-"Write down three things you hope to learn from this course.",
-["Understand the purpose of the course.","Study each lesson carefully.","Complete learning activities."],
-["What do you hope to learn?","How could this subject be useful in real life?"],
-"This is an introductory preview. The detailed course curriculum will be added in a future update.",
-null
-)
-];
-}
-
-/* PROGRESS STORAGE */
-function progressKey(){
-return "hg_academy_progress_"+(currentUser?.uid||"guest");
-}
-function getProgress(){
-try{return JSON.parse(localStorage.getItem(progressKey())||"{}")}
-catch(e){return {}}
-}
-function saveProgress(data){
-localStorage.setItem(progressKey(),JSON.stringify(data));
-}
-function lessonKey(course,index){
-return course+"_"+index;
-}
-function getLessonProgress(course,index){
-return getProgress()[lessonKey(course,index)]||{};
-}
-function isCompleted(course,index){
-return !!getLessonProgress(course,index).completed;
-}
-function courseStats(course){
-const lessons=lessonBank[course]||[];
-let done=0;
-lessons.forEach((l,i)=>{if(isCompleted(course,i))done++});
-return {done,total:lessons.length,percent:lessons.length?Math.round(done/lessons.length*100):0};
-}
-function updateOverallProgress(){
-const data=getProgress();
-const entries=Object.values(data);
-const completed=entries.filter(x=>x.completed).length;
-const scores=entries.filter(x=>typeof x.lastScore==="number");
-const average=scores.length?Math.round(scores.reduce((a,b)=>a+b.lastScore,0)/scores.length):0;
-document.getElementById("overallProgress").textContent=completed+" lessons completed";
-document.getElementById("overallBar").style.width=Math.min(100,completed/20*100)+"%";
-document.getElementById("quizAverage").textContent="Average quiz score: "+average+"%";
-}
-
-/* GENERAL FUNCTIONS */
-function notify(text,success=false){
-const box=document.getElementById("message");
-box.textContent=text;
-box.className=success?"notice success":"notice";
-box.style.display="block";
-window.scrollTo({top:0,behavior:"smooth"});
-}
-function hideNotice(){
-document.getElementById("message").style.display="none";
-}
-function escapeHTML(value){
-return String(value).replace(/[&<>"']/g,c=>({
-"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"
-}[c]));
-}
-
-window.showPage=function(page){
-document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));
-document.getElementById(page).classList.remove("hidden");
-hideNotice();
-if(page==="mycourses")loadMyCourses();
-if(page==="account")showAccount();
-if(page==="home")updateOverallProgress();
-};
-
-/* AUTHENTICATION */
-window.register=async function(){
-const name=document.getElementById("regName").value.trim();
-const email=document.getElementById("regEmail").value.trim();
-const password=document.getElementById("regPassword").value;
-if(!name||!email||!password)return notify("Please complete all fields.");
-if(password.length<6)return notify("Password must contain at least 6 characters.");
-try{
-const result=await createUserWithEmailAndPassword(auth,email,password);
-await setDoc(doc(db,"users",result.user.uid),{
-fullName:name,email,role:"student",createdAt:serverTimestamp()
-});
-notify("Registration successful.",true);
-}catch(e){notify("Registration error: "+e.code+" — "+e.message);}
-};
-
-window.login=async function(){
-const email=document.getElementById("loginEmail").value.trim();
-const password=document.getElementById("loginPassword").value;
-if(!email||!password)return notify("Enter your email and password.");
-try{await signInWithEmailAndPassword(auth,email,password);}
-catch(e){notify("Login error: "+e.code+" — "+e.message);}
-};
-
-window.logout=async function(){
-try{await signOut(auth);}
-catch(e){notify(e.message);}
-};
-
-onAuthStateChanged(auth,async user=>{
-if(user){
-currentUser=user;
-let name="HG ACADEMY Student";
-try{
-const profile=await getDoc(doc(db,"users",user.uid));
-if(profile.exists())name=profile.data().fullName||name;
-}catch(e){}
-document.getElementById("auth").classList.add("hidden");
-document.getElementById("navigation").classList.remove("hidden");
-document.getElementById("studentWelcome").textContent="Welcome, "+name;
-showPage("home");
-}else{
-currentUser=null;
-document.getElementById("auth").classList.remove("hidden");
-document.getElementById("navigation").classList.add("hidden");
-document.querySelectorAll("main section:not(#auth)").forEach(s=>s.classList.add("hidden"));
-}
-});
-
-/* FACULTIES AND COURSES */
-function renderFaculties(){
-document.getElementById("facultyList").innerHTML=Object.keys(faculties).map(f=>`
-<div class="card">
-<h3>${escapeHTML(f)}</h3>
-<p>${faculties[f].length} courses</p>
-<button onclick="filterFaculty('${f}')">View Courses</button>
-</div>`).join("");
-}
-function renderCourses(list=allCourses){
-document.getElementById("courseList").innerHTML=list.map(c=>`
-<div class="course">
-<h3>${escapeHTML(c.name)}</h3>
-<p class="small">${escapeHTML(c.faculty)}</p>
-<button onclick="enroll('${c.id}')">Enroll Now</button>
-</div>`).join("");
-}
-window.filterFaculty=function(f){
-renderCourses(allCourses.filter(c=>c.faculty===f));
-showPage("courses");
-};
-window.renderAllCourses=function(){
-renderCourses();
-showPage("courses");
-};
-
-/* ENROLLMENT */
-window.enroll=async function(id){
-if(!currentUser)return notify("Please login first.");
-const course=allCourses.find(c=>c.id===id);
-if(!course)return notify("Course not found.");
-try{
-const enrollmentId=currentUser.uid+"_"+id;
-const ref=doc(db,"enrollments",enrollmentId);
-const existing=await getDoc(ref);
-if(existing.exists())return notify("You are already enrolled in this course.");
-await setDoc(ref,{
-studentId:currentUser.uid,
-courseId:course.id,
-courseName:course.name,
-createdAt:serverTimestamp()
-});
-notify("Enrollment successful: "+course.name,true);
-}catch(e){notify("Enrollment error: "+e.code+" — "+e.message);}
-};
-
-async function loadMyCourses(){
-const area=document.getElementById("myCourseList");
-area.innerHTML="Loading courses...";
-try{
-const q=query(collection(db,"enrollments"),where("studentId","==",currentUser.uid));
-const result=await getDocs(q);
-if(result.empty){
-area.innerHTML="<p>You have not enrolled in any course yet.</p>";
-return;
-}
-area.innerHTML=result.docs.map(snapshot=>{
-const d=snapshot.data();
-const c=allCourses.find(x=>x.id===d.courseId)||allCourses.find(x=>x.name===d.courseName);
-const name=d.courseName||c?.name||"Enrolled Course";
-const faculty=c?.faculty||"HG ACADEMY";
-const id=d.courseId||c?.id||"";
-const stats=courseStats(name);
-return `<div class="course">
-<h3>${escapeHTML(name)}</h3>
-<p>${escapeHTML(faculty)}</p>
-<p>${stats.done} of ${stats.total} lessons completed</p>
-<div class="progress"><span style="width:${stats.percent}%"></span></div>
-<button onclick="openLearning('${id}')">Open Learning Room</button>
-</div>`;
-}).join("");
-}catch(e){area.innerHTML="Unable to load courses: "+e.code;}
-}
-
-/* LEARNING ROOM */
-window.openLearning=function(id){
-const course=allCourses.find(c=>c.id===id);
-if(!course)return notify("Course information not found.");
-activeCourse=course;
-activeLessons=getLessons(course.name);
-document.getElementById("learningTitle").textContent=course.name;
-document.getElementById("learningFaculty").textContent="Faculty: "+course.faculty;
-document.getElementById("courseIntroduction").innerHTML=`
-<div class="card">
-<h3>About this course</h3>
-<p>Study each lesson carefully. Complete the activities and pass the quiz to mark a lesson as completed.</p>
-<p class="small">Some courses are introductory previews while their detailed curricula are being prepared.</p>
-</div>`;
-renderLessonList();
-updateCourseProgress();
-document.getElementById("lessonContent").innerHTML="<p>Select a lesson to begin learning.</p>";
-showPage("learning");
-};
-
-function updateCourseProgress(){
-if(!activeCourse)return;
-const stats=courseStats(activeCourse.name);
-document.getElementById("courseProgress").textContent=
-"Course Progress: "+stats.done+" of "+stats.total+" lessons completed ("+stats.percent+"%)";
-document.getElementById("courseBar").style.width=stats.percent+"%";
-}
-
-function renderLessonList(){
-document.getElementById("lessonList").innerHTML=activeLessons.map((l,i)=>`
-<button class="lesson-button light" onclick="showLesson(${i})">
-${isCompleted(activeCourse.name,i)?"✓ COMPLETED — ":""}${escapeHTML(l.title)}
-</button>`).join("");
-}
-
-/* DISPLAY LESSON */
-window.showLesson=function(index){
-if(index<0||index>=activeLessons.length)return;
-currentLessonIndex=index;
-const l=activeLessons[index];
-let html=`<h3>${escapeHTML(l.title)}</h3>`;
-html+=`<h4>Introduction</h4><p>${escapeHTML(l.intro)}</p>`;
-(l.details||[]).forEach(([heading,body])=>{
-html+=`<h4>${escapeHTML(heading)}</h4><p>${escapeHTML(body)}</p>`;
-});
-html+="<h4>Practical Examples</h4>";
-(l.examples||[]).forEach((example,i)=>{
-html+=`<div class="example"><strong>Example ${i+1}</strong><p>${escapeHTML(example)}</p></div>`;
-});
-html+=`<h4>Practical Activity</h4><div class="example">${escapeHTML(l.activity||"Review the lesson.")}</div>`;
-html+="<h4>Important Points to Remember</h4><ul>";
-(l.points||[]).forEach(p=>html+=`<li>${escapeHTML(p)}</li>`);
-html+="</ul><h4>Revision Questions</h4>";
-(l.questions||[]).forEach((q,i)=>{
-html+=`<div class="question"><strong>Question ${i+1}</strong><p>${escapeHTML(q)}</p></div>`;
-});
-html+=`<h4>Lesson Summary</h4><div class="example">${escapeHTML(l.summary)}</div>`;
-html+=buildQuiz(l,index);
-
-const state=getLessonProgress(activeCourse.name,index);
-if(state.completed){
-html+=`<div class="example"><strong>✓ Lesson Completed</strong><p>Your best quiz score: ${state.score||state.lastScore||0}%</p></div>`;
-}
-html+=`
-<div class="panel">
-<button class="light" onclick="previousLesson()" ${index===0?"disabled":""}>Previous Lesson</button>
-<button onclick="nextLesson()" ${index===activeLessons.length-1?"disabled":""}>Next Lesson</button>
-</div>
-<p class="small">HG ACADEMY • Learn Today. Build Tomorrow.</p>`;
-
-document.getElementById("lessonContent").innerHTML=html;
-window.scrollTo({top:0,behavior:"smooth"});
-};
-
-window.nextLesson=function(){
-if(currentLessonIndex<activeLessons.length-1){
-showLesson(currentLessonIndex+1);
-}else{
-notify("You have reached the final lesson in this course.",true);
-}
-};
-window.previousLesson=function(){
-if(currentLessonIndex>0)showLesson(currentLessonIndex-1);
-};
-
-/* QUIZ */
-function buildQuiz(l,index){
-if(!l.quiz||!l.quiz.length){
-return `<div class="example"><strong>Assessment</strong><p>Revision questions are available. An interactive quiz will be added when its question bank is prepared.</p></div>`;
-}
-let html=`<h3>Lesson Quiz</h3><p>Choose one answer for each question. You need at least 50% to pass.</p><form id="quizForm">`;
-l.quiz.forEach((q,i)=>{
-html+=`<div class="question"><strong>${i+1}. ${escapeHTML(q[0])}</strong>`;
-for(let j=1;j<q.length;j++){
-html+=`<label class="quiz-option"><input type="radio" name="q${i}" value="${j-1}">${escapeHTML(q[j])}</label>`;
-}
-html+="</div>";
-});
-html+=`<button type="button" onclick="submitQuiz(${index})">Submit Quiz</button></form><div id="quizResult"></div>`;
-return html;
-}
-
-window.submitQuiz=function(index){
-const l=activeLessons[index];
-if(!l.quiz)return;
-let score=0;
-for(let i=0;i<l.quiz.length;i++){
-const selected=document.querySelector('input[name="q'+i+'"]:checked');
-if(!selected)return notify("Please answer all quiz questions.");
-if(Number(selected.value)===0)score++;
-}
-const percent=Math.round(score/l.quiz.length*100);
-const data=getProgress();
-const key=lessonKey(activeCourse.name,index);
-const previous=data[key]||{};
-data[key]={
-completed:percent>=50||!!previous.completed,
-score:Math.max(previous.score||0,percent),
-lastScore:percent
-};
-saveProgress(data);
-
-let review="<h4>Answer Review</h4>";
-l.quiz.forEach((q,i)=>{
-const selected=document.querySelector('input[name="q'+i+'"]:checked');
-const correct=Number(selected.value)===0;
-review+=`<p>${i+1}. ${correct?"✓ Correct":"✗ Incorrect"} — Correct answer: <strong>${escapeHTML(q[1])}</strong></p>`;
-});
-
-document.getElementById("quizResult").innerHTML=`
-<div class="example">
-<h3>Quiz Result: ${score}/${l.quiz.length}</h3>
-<p>Percentage: ${percent}%</p>
-<p>${percent>=50?"Congratulations! You passed this quiz.":"Keep studying and try again. You need at least 50% to complete this lesson."}</p>
-${review}
-</div>`;
-renderLessonList();
-updateCourseProgress();
-updateOverallProgress();
-};
-
-/* ACCOUNT */
-async function showAccount(){
-if(!currentUser)return;
-document.getElementById("accountEmail").textContent="Email: "+currentUser.email;
-try{
-const profile=await getDoc(doc(db,"users",currentUser.uid));
-document.getElementById("accountName").textContent=
-"Student Name: "+(profile.exists()?profile.data().fullName:"HG ACADEMY Student");
-}catch(e){
-document.getElementById("accountName").textContent="HG ACADEMY Student";
-}
-}
-
-renderFaculties();
-renderCourses();
-</script>
-</body>
-</html>
+"Introduction to Fisheries":["Meaning, scope and importance of fisheries","Capture fisheries and culture fisheries","Freshwater, brackish and marine environments","Fisheries resources and ecosystem balance","Fisheries value chain and livelihoods","Responsible fisheries and conservation"],
+"Fish Biology":["Fish body plan and external features","Fish classification and diversity","Skeleton, muscles and movement","Respiration and gill function","Digestion and nutrition","Reproduction and life cycles","Fish behaviour and adaptation","Water quality and fish physiology"],
+"Aquaculture":["Meaning and history of aquaculture","Aquaculture systems and production models","Site selection and pond planning","Pond preparation and water quality concepts","Species selection and stocking principles","Feeding, growth and record keeping","Fish health observation and biosecurity","Harvesting, handling and farm economics"],
+"Fish Nutrition":["Nutrients and their functions","Protein, energy, fats and carbohydrates","Vitamins and minerals","Natural food and formulated feeds","Feed ingredients and feed quality","Feeding behaviour and growth","Feed storage and responsible use","Nutrition records and performance indicators"],
+"Fish Processing":["Quality and freshness of fish","Hygiene and food safety principles","Handling and temperature control","Traditional and modern preservation overview","Drying, smoking, chilling and freezing concepts","Packaging and labelling","Processing value addition","Storage, marketing and quality assurance"]
+},
+"Agriculture":{
+"Introduction to Agriculture":["Meaning, branches and importance of agriculture","History and development of farming","Types of farming systems","Agricultural resources: land, water and labour","Agriculture and food security","Agriculture, environment and sustainability"],
+"Crop Production":["Crop classification and uses","Seed quality and germination","Land preparation and planting concepts","Crop growth stages and development","Soil fertility and nutrient management","Weeds, pests and crop health concepts","Harvesting and post-harvest handling","Crop records and farm planning"],
+"Soil Science":["Soil formation and components","Soil texture and structure","Soil profile and horizons","Soil water, air and temperature","Soil pH and fertility","Organic matter and soil organisms","Erosion, degradation and conservation","Soil sampling and interpretation basics"],
+"Animal Production":["Livestock species and production systems","Animal anatomy and basic physiology","Housing, welfare and husbandry principles","Feed types and animal nutrition","Growth, reproduction and breeding concepts","Animal health observation and biosecurity","Livestock products and handling","Farm records and enterprise planning"],
+"Agricultural Economics":["Meaning and scope of agricultural economics","Scarcity, choice and opportunity cost","Demand, supply and market equilibrium","Production costs and farm revenue","Agricultural markets and value chains","Price changes and market information","Risk, uncertainty and farm decisions","Agricultural policy and rural development"],
+"Farm Management":["Farm goals and enterprise selection","Farm resources and planning","Farm budgeting and cash flow","Labour and machinery management","Production records and inventory","Risk management and decision making","Farm marketing and profitability","Sustainable farm business planning"]
+},
+"Nursing":{
+"Introduction to Nursing":["Meaning, history and purpose of nursing","Nursing roles and professional values","Communication and compassionate care","Patient dignity, privacy and rights","Teamwork and healthcare settings","Ethics, accountability and scope of practice"],
+"Human Anatomy":["Introduction to human body organisation","Cells, tissues and organs","Skeletal system overview","Muscular system overview","Circulatory system overview","Respiratory system overview","Digestive system overview","Nervous and endocrine systems","Urinary and reproductive systems"],
+"First Aid Education":["Meaning, aims and limits of first aid","Scene safety and getting qualified help","Emergency recognition and communication","Basic principles of bleeding and wound awareness","Burns and injury prevention concepts","Choking and breathing emergency awareness","Recovery and monitoring concepts","First aid kit awareness and community preparedness"],
+"Community Health":["Meaning and scope of community health","Social and environmental determinants of health","Health promotion and prevention","Clean water, sanitation and hygiene","Immunisation and public health education","Maternal and child health concepts","Communicable disease prevention","Community assessment and health communication"],
+"Basic Patient Care":["Dignity, comfort and person-centred care","Communication and patient identification","Infection prevention principles","Hand hygiene and protective equipment concepts","Nutrition, hydration and rest","Mobility, safety and fall prevention","Observation and accurate reporting","Documentation, confidentiality and teamwork"]
+},
+"Medicine":{
+"Introduction to Medical Science":["Meaning and branches of medical science","History and development of medicine","Scientific method and evidence","Health, illness and determinants","Healthcare teams and care settings","Medical ethics and patient-centred practice"],
+"Human Physiology":["Homeostasis and body regulation","Cell function and body fluids","Nervous system function","Endocrine regulation","Cardiovascular function","Respiratory function","Digestive system function","Kidney and fluid balance concepts","Immune and reproductive physiology"],
+"Medical Terminology":["Word roots, prefixes and suffixes","Directional and positional terms","Body planes and regions","Common abbreviations and safe communication","Terms for symptoms and signs","Diagnostic and laboratory vocabulary","Medical records and accurate spelling","Building and interpreting medical terms"],
+"Public Health":["Meaning, history and scope of public health","Population health and epidemiology concepts","Disease prevention levels","Health promotion and education","Environmental health and sanitation","Surveillance and outbreak concepts","Health systems and equity","Public health data and communication"],
+"Medical Ethics":["Ethical principles in healthcare","Respect, dignity and autonomy","Consent and decision making concepts","Privacy and confidentiality","Professional boundaries and accountability","Fairness and resource allocation","Ethical dilemmas and reflection","Research ethics and evidence"]
+},
+"Pharmacy":{
+"Introduction to Pharmacy":["Meaning, history and branches of pharmacy","Roles of pharmacists and pharmacy teams","Medicines and health systems overview","Pharmacy settings and services","Ethics, law and professional responsibility","Patient communication and medicine information"],
+"Pharmaceutical Science":["Introduction to dosage forms","Routes of administration overview","Basic pharmaceutical calculations concepts","Formulation ingredients and their roles","Stability, storage and packaging","Quality assurance and manufacturing overview","Biopharmaceutics introduction","Medicine information and evidence"],
+"Drug Safety Education":["Meaning of medicine safety","Correct medicine information and labels","Adverse effects and reporting concepts","Interactions and risk awareness","Storage, expiry and disposal","Medication errors and prevention systems","Patient counselling principles","Responsible use and avoiding self-medication"],
+"Pharmacology Basics":["Meaning and branches of pharmacology","Drug sources and classification","Pharmacokinetics overview: absorption and distribution","Metabolism and elimination concepts","Pharmacodynamics and receptors","Therapeutic effects and adverse effects","Factors affecting medicine response","Evidence, safety and professional supervision"],
+"Pharmacy Practice":["Pharmacy settings and workflow","Prescription terminology and legal awareness","Patient-centred communication","Medicine storage and inventory","Documentation and confidentiality","Quality assurance and safety systems","Public health role of pharmacy","Professional ethics and teamwork"]
+},
+"Economics":{
+"Introduction to Economics":["Meaning, scope and basic economic questions","Scarcity, choice and opportunity cost","Needs, wants and resources","Factors of production","Economic systems overview","Microeconomics and macroeconomics","Economics in daily life"]
