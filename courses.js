@@ -2721,3 +2721,262 @@ This project demonstrates your ability to combine HTML and CSS.
       summary: "Fish biology explains how fish are structured, how their organs function, how they breathe, digest food, reproduce and grow. This knowledge provides a scientific foundation for fisheries management, aquaculture and fish conservation."
     },
 
+    {
+      id: "aquaculture",
+      title: "Aquaculture",
+      faculty: "Fisheries",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "A comprehensive introduction to fish farming, aquaculture systems, pond preparation, water quality, feeding, fish health and farm management.",
+
+      objectives: [
+        "Understand the meaning and importance of aquaculture.",
+        "Identify different aquaculture systems.",
+        "Understand fish pond design and preparation.",
+        "Explain the importance of water quality.",
+        "Understand fish feeding and nutrition.",
+        "Identify common fish health challenges.",
+        "Understand basic fish farm management.",
+        "Explain the economic and environmental importance of aquaculture."
+      ],
+
+      lessons: [
+        {
+          title: "1. Introduction to Aquaculture",
+          explanation: "Aquaculture is the farming of aquatic organisms such as fish, prawns, oysters and aquatic plants under controlled or managed conditions. Fish farming is one of the most common forms of aquaculture. It helps provide food, employment and income. In Nigeria, species such as catfish and tilapia are commonly farmed. Successful aquaculture requires planning, suitable facilities, good water quality and responsible management.",
+          keyTerms: [
+            "Aquaculture: Farming of aquatic organisms.",
+            "Fish farming: Raising fish for food or commercial purposes.",
+            "Aquatic organism: A living organism associated with water.",
+            "Production: The process of producing goods or food."
+          ],
+          example: "Raising catfish in a managed pond for sale is an example of aquaculture.",
+          activity: "Write five benefits of aquaculture to communities in Nigeria.",
+          questions: [
+            {
+              question: "What is aquaculture?",
+              answer: "The farming of aquatic organisms under managed conditions."
+            },
+            {
+              question: "Name two commonly farmed fish in Nigeria.",
+              answer: "Catfish and tilapia."
+            }
+          ]
+        },
+
+        {
+          title: "2. Types of Aquaculture Systems",
+          explanation: "Aquaculture systems are the different facilities and methods used to raise aquatic organisms. Common systems include earthen ponds, concrete ponds, plastic or tarpaulin tanks, cages and recirculating aquaculture systems. Each system has advantages and limitations. The choice depends on available land, water supply, investment, fish species, management skills and production goals.",
+          keyTerms: [
+            "Earthen pond: A pond constructed mainly from soil.",
+            "Concrete pond: A fish-rearing facility built with concrete.",
+            "Cage culture: Raising fish inside enclosed structures placed in natural water.",
+            "Tank culture: Raising fish in constructed tanks.",
+            "RAS: Recirculating Aquaculture System, which treats and reuses water."
+          ],
+          example: "A farmer may choose a tarpaulin tank where land space is limited.",
+          activity: "Draw and label three aquaculture systems.",
+          questions: [
+            {
+              question: "What is cage culture?",
+              answer: "Raising fish inside enclosed structures placed in natural water."
+            },
+            {
+              question: "What does RAS mean?",
+              answer: "Recirculating Aquaculture System."
+            }
+          ]
+        },
+
+        {
+          title: "3. Fish Pond Design and Preparation",
+          explanation: "Fish pond design involves planning the size, shape, location and facilities of a pond before fish are introduced. Important considerations include access to clean water, drainage, soil suitability, protection from flooding and accessibility. Pond preparation may involve cleaning, repairing damaged structures and checking water conditions. Good preparation reduces management problems and supports fish welfare.",
+          keyTerms: [
+            "Pond: A body of water used for fish production.",
+            "Drainage: The removal of excess water.",
+            "Soil suitability: How appropriate soil is for pond construction.",
+            "Flooding: Overflow of water onto normally dry land.",
+            "Pond preparation: Activities carried out before stocking fish."
+          ],
+          example: "A fish farmer should consider drainage and access to reliable water before selecting a pond location.",
+          activity: "Prepare a simple checklist of five things to consider when choosing a pond location.",
+          questions: [
+            {
+              question: "Why is drainage important in pond design?",
+              answer: "It helps manage excess water and supports pond maintenance."
+            },
+            {
+              question: "Mention two factors to consider when choosing a pond location.",
+              answer: "Reliable water supply and suitable soil."
+            }
+          ]
+        },
+
+        {
+          title: "4. Water Quality Management",
+          explanation: "Water quality is one of the most important factors in aquaculture. Fish depend on water for respiration and many other life processes. Important water quality parameters include temperature, dissolved oxygen, pH, ammonia and water clarity. Poor water conditions can cause stress, reduce feeding and affect growth. Farmers should monitor water conditions regularly and seek qualified technical guidance when problems occur.",
+          keyTerms: [
+            "Water quality: The condition of water for aquatic organisms.",
+            "pH: A measurement of how acidic or alkaline water is.",
+            "Ammonia: A nitrogen-containing compound that can be harmful to fish.",
+            "Dissolved oxygen: Oxygen present in water.",
+            "Temperature: A measure of how hot or cold water is."
+          ],
+          example: "Regular water testing can help a farmer identify changing conditions before they seriously affect fish.",
+          activity: "Write five water quality parameters that should be monitored in fish farming.",
+          questions: [
+            {
+              question: "Why is water quality important?",
+              answer: "It supports fish health, feeding, growth and survival."
+            },
+            {
+              question: "Name three water quality parameters.",
+              answer: "Temperature, pH and dissolved oxygen."
+            }
+          ]
+        },
+
+        {
+          title: "5. Fish Stocking and Feeding Management",
+          explanation: "Stocking means introducing fish into a prepared production facility. Farmers should consider the fish species, size, health, available space and carrying capacity of the system. Feeding management involves providing suitable feed in a responsible way. Feed quality, nutritional value, storage and feeding records influence production costs and fish growth. Poor stocking and feeding decisions can reduce productivity and increase waste.",
+          keyTerms: [
+            "Stocking: Introducing fish into a production facility.",
+            "Fingerling: A young fish at a stage suitable for stocking in many farming systems.",
+            "Stocking density: The number or biomass of fish in a given area or volume.",
+            "Feed: Food provided to farmed fish.",
+            "Feed conversion ratio: A measure comparing feed used with weight gained."
+          ],
+          example: "Keeping records of feed supplied helps a farmer understand feeding costs.",
+          activity: "Create a sample daily record sheet for fish feeding.",
+          questions: [
+            {
+              question: "What is fish stocking?",
+              answer: "Introducing fish into a prepared production facility."
+            },
+            {
+              question: "Why should farmers keep feeding records?",
+              answer: "To monitor feed use, costs and production performance."
+            }
+          ]
+        },
+
+        {
+          title: "6. Fish Health and Biosecurity",
+          explanation: "Fish health management involves preventing and identifying conditions that may affect farmed fish. Changes in swimming behaviour, feeding activity or appearance may indicate a problem. Biosecurity refers to measures that reduce the introduction and spread of harmful organisms. These measures include keeping facilities clean, monitoring new fish, controlling unnecessary movement between ponds and seeking professional advice when disease is suspected. Farmers should not use medicines or chemicals without appropriate guidance.",
+          keyTerms: [
+            "Fish health: The physical condition and wellbeing of fish.",
+            "Biosecurity: Measures used to reduce disease introduction and spread.",
+            "Pathogen: A biological agent that can cause disease.",
+            "Quarantine: Separating new or potentially affected organisms for observation.",
+            "Prevention: Actions taken to reduce the chance of a problem."
+          ],
+          example: "Separating newly acquired fish for observation can help reduce the spread of disease.",
+          activity: "List five general biosecurity practices for a fish farm.",
+          questions: [
+            {
+              question: "What is biosecurity?",
+              answer: "Measures that help prevent the introduction and spread of disease."
+            },
+            {
+              question: "What should a farmer do if fish appear unhealthy?",
+              answer: "Observe and record the signs and seek advice from a qualified fisheries or aquatic animal health professional."
+            }
+          ]
+        },
+
+        {
+          title: "7. Aquaculture Farm Management and Economics",
+          explanation: "Farm management involves organising resources and activities to achieve production goals. These resources include land, water, labour, feed, equipment, money and technical knowledge. Farmers should keep records of purchases, feeding, fish growth, mortality, sales and other expenses. Economic analysis helps determine whether a fish farming business is profitable. Good planning also helps identify risks and improve decision-making.",
+          keyTerms: [
+            "Farm management: Organising farm resources and activities.",
+            "Capital: Money or assets used to establish and operate a business.",
+            "Revenue: Income received from sales.",
+            "Profit: The amount remaining after expenses are deducted from revenue.",
+            "Record keeping: Documenting farm activities and transactions."
+          ],
+          example: "A farmer who records feed expenses and fish sales can estimate the financial performance of the farm.",
+          activity: "Prepare a simple table for recording feed expenses, labour costs and sales.",
+          questions: [
+            {
+              question: "What is revenue?",
+              answer: "Income received from sales or business activities."
+            },
+            {
+              question: "How is profit calculated?",
+              answer: "Profit equals total revenue minus total expenses."
+            }
+          ]
+        },
+
+        {
+          title: "8. Environmental Sustainability in Aquaculture",
+          explanation: "Sustainable aquaculture aims to produce aquatic food while protecting the environment and maintaining resources for the future. Poorly managed fish farms can contribute to water pollution, excessive waste and damage to surrounding ecosystems. Responsible practices include managing waste, avoiding unnecessary chemical use, protecting natural water bodies and using resources efficiently. Sustainable aquaculture can support food security, jobs and local economic development.",
+          keyTerms: [
+            "Sustainability: Using resources responsibly for present and future needs.",
+            "Ecosystem: Living organisms interacting with their environment.",
+            "Pollution: Harmful changes to the environment.",
+            "Waste management: Responsible handling and disposal of waste.",
+            "Food security: Reliable access to sufficient and nutritious food."
+          ],
+          example: "A farm that manages wastewater responsibly helps reduce pollution in nearby water bodies.",
+          activity: "Write a short paragraph explaining how fish farmers can protect the environment.",
+          questions: [
+            {
+              question: "What is sustainable aquaculture?",
+              answer: "Aquaculture that produces aquatic food while protecting environmental resources."
+            },
+            {
+              question: "Mention two environmental risks of poorly managed fish farms.",
+              answer: "Water pollution and excessive waste."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define aquaculture.",
+          answer: "The farming of aquatic organisms under managed conditions."
+        },
+        {
+          question: "Mention three aquaculture systems.",
+          answer: "Earthen ponds, concrete ponds and tank culture."
+        },
+        {
+          question: "Why is pond drainage important?",
+          answer: "It helps control excess water and supports maintenance."
+        },
+        {
+          question: "What does pH measure?",
+          answer: "How acidic or alkaline water is."
+        },
+        {
+          question: "Define fish stocking.",
+          answer: "Introducing fish into a prepared production facility."
+        },
+        {
+          question: "What is stocking density?",
+          answer: "The number or biomass of fish in a given area or volume."
+        },
+        {
+          question: "What is biosecurity?",
+          answer: "Measures that reduce the introduction and spread of disease."
+        },
+        {
+          question: "Define profit.",
+          answer: "Total revenue minus total expenses."
+        },
+        {
+          question: "What is sustainability?",
+          answer: "Using resources responsibly for present and future needs."
+        },
+        {
+          question: "Mention two benefits of aquaculture.",
+          answer: "Food production and employment opportunities."
+        }
+      ],
+
+      summary: "Aquaculture is an important part of modern food production. Understanding production systems, pond preparation, water quality, feeding, fish health, farm economics and environmental sustainability helps learners understand how responsible fish farming works."
+    },
+
