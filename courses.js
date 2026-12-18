@@ -1356,3 +1356,304 @@ This project demonstrates your ability to combine HTML and CSS.
 
       summary: "This course introduces JavaScript programming from the beginning. Students learn how JavaScript works with HTML, variables, constants, data types, operators, conditions, loops, functions, arrays, objects and DOM manipulation. The final project provides an opportunity to create a simple interactive webpage."
     },
+
+    {
+      id: "python-programming",
+      title: "Python Programming",
+      faculty: "Computer Engineering",
+      level: "Beginner",
+      duration: "10 Lessons",
+
+      objectives: [
+        "Understand Python and its applications.",
+        "Install and use a Python development environment.",
+        "Understand Python syntax and indentation.",
+        "Work with variables and data types.",
+        "Use operators and expressions.",
+        "Make decisions using conditional statements.",
+        "Repeat tasks using loops.",
+        "Create reusable functions.",
+        "Work with lists and dictionaries.",
+        "Build a simple Python project."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Python",
+          explanation: "Python is a popular high-level programming language known for its readable syntax. It is used in web development, data analysis, artificial intelligence, automation, scientific computing and education. A programming language allows humans to write instructions that a computer can execute through an interpreter or other software tools. Python is suitable for beginners because many of its instructions are written in a way that is easy to understand.",
+          keyTerms: {
+            "Python": "A general-purpose programming language.",
+            "Programming": "The process of writing instructions for computers.",
+            "Syntax": "The rules that determine how code is written.",
+            "Interpreter": "Software that executes program instructions.",
+            "Application": "A software program designed to perform tasks."
+          },
+          example: "print('Welcome to HG ACADEMY!')",
+          activity: "Research three areas where Python is used. Write a short explanation of why Python is useful to beginners.",
+          questions: [
+            {
+              question: "What is Python?",
+              answer: "Python is a high-level, general-purpose programming language."
+            },
+            {
+              question: "Mention two areas where Python is used.",
+              answer: "Web development and data analysis."
+            }
+          ]
+        },
+        {
+          title: "Lesson 2: Setting Up Python and Writing Your First Program",
+          explanation: "To write Python programs, a learner needs a suitable development environment. This may be a computer with Python installed or an online Python editor. Python files commonly use the .py extension. The print() function displays information on the screen. A programmer can begin with a simple message and gradually develop more complex programs. It is important to save files with meaningful names and practise running code regularly.",
+          keyTerms: {
+            "Development environment": "A tool or collection of tools used to write and run code.",
+            "Editor": "Software used to write and modify program files.",
+            "print()": "A Python function that displays output.",
+            ".py": "The common file extension for Python programs.",
+            "Output": "Information produced by a program."
+          },
+          example: "print('My first Python program')\nprint('I am learning programming.')",
+          activity: "Open a Python editor or online Python environment. Write a program that displays your name, academy and favourite subject.",
+          questions: [
+            {
+              question: "Which function displays output in Python?",
+              answer: "print()"
+            },
+            {
+              question: "What is the common extension of Python files?",
+              answer: ".py"
+            }
+          ]
+        },
+        {
+          title: "Lesson 3: Variables and Data Types",
+          explanation: "A variable is a name used to store a value in a program. Python creates a variable when a value is assigned to a name. Common data types include strings, integers, floating-point numbers and booleans. A string stores text, an integer stores a whole number, a float stores a decimal number and a boolean stores either True or False. Python can identify the type of a value using the type() function.",
+          keyTerms: {
+            "Variable": "A named reference to a value.",
+            "String": "Text data enclosed in quotation marks.",
+            "Integer": "A whole number.",
+            "Float": "A number that can contain a decimal part.",
+            "Boolean": "A value that is either True or False.",
+            "type()": "A function that identifies a value's data type."
+          },
+          example: "student_name = 'Amina'\nage = 20\nfee = 25000.50\nregistered = True\n\nprint(student_name)\nprint(type(age))\nprint(type(fee))\nprint(type(registered))",
+          activity: "Create four variables representing a student's name, age, school fee and registration status. Display each value and its data type.",
+          questions: [
+            {
+              question: "What is a variable?",
+              answer: "A named reference used to store or access a value."
+            },
+            {
+              question: "Which data type stores decimal numbers?",
+              answer: "Float."
+            }
+          ]
+        },
+        {
+          title: "Lesson 4: Operators and Expressions",
+          explanation: "Operators are symbols used to perform operations on values. Arithmetic operators perform calculations such as addition, subtraction, multiplication and division. Comparison operators compare values and produce True or False. Logical operators combine conditions. Assignment operators assign or update values. Expressions combine values and operators to produce a result. These concepts are important in calculators, business applications and data processing.",
+          keyTerms: {
+            "Operator": "A symbol that performs an operation.",
+            "Expression": "A combination of values and operators that produces a result.",
+            "Arithmetic": "Mathematical operations such as addition and division.",
+            "Comparison": "Checking the relationship between two values.",
+            "Logical operator": "An operator used to combine conditions."
+          },
+          example: "price = 500\nquantity = 4\ntotal = price * quantity\n\nprint('Total:', total)\nprint(10 > 5)\nprint(10 == 10)",
+          activity: "Create a simple shopping calculator. Store the price and quantity in variables, calculate the total and display the result.",
+          questions: [
+            {
+              question: "Which operator performs division?",
+              answer: "/"
+            },
+            {
+              question: "What does == check?",
+              answer: "It checks whether two values are equal."
+            }
+          ]
+        },
+        {
+          title: "Lesson 5: Conditional Statements",
+          explanation: "Conditional statements allow Python programs to make decisions. The if statement checks a condition and executes its code when the condition is True. The elif statement checks another condition if an earlier condition was not satisfied. The else statement handles the remaining situation. Python uses indentation to show which instructions belong to a conditional block. Conditions are useful in grading systems, registration applications and business calculations.",
+          keyTerms: {
+            "if": "A statement that checks a condition.",
+            "elif": "A statement used to check an additional condition.",
+            "else": "A block that runs when earlier conditions are not satisfied.",
+            "Indentation": "Spaces at the beginning of a line that define code structure.",
+            "Condition": "An expression that evaluates to True or False."
+          },
+          example: "score = 75\n\nif score >= 70:\n    print('Excellent')\nelif score >= 50:\n    print('Good')\nelse:\n    print('Keep practising')",
+          activity: "Write a program that checks a student's score and displays a message for excellent, good or beginner-level performance.",
+          questions: [
+            {
+              question: "Which keyword checks a condition?",
+              answer: "if"
+            },
+            {
+              question: "Why is indentation important in Python?",
+              answer: "It defines code blocks and helps Python understand the program structure."
+            }
+          ]
+        },
+        {
+          title: "Lesson 6: Loops in Python",
+          explanation: "Loops allow a program to repeat instructions. Python provides for loops and while loops. A for loop is commonly used to process items in a sequence or repeat an operation a known number of times. A while loop repeats as long as its condition remains True. The range() function can generate a sequence of numbers for a for loop. A programmer should ensure that while-loop conditions can eventually become False to avoid unintended endless repetition.",
+          keyTerms: {
+            "Loop": "A structure used to repeat instructions.",
+            "for": "A loop used to process items in a sequence.",
+            "while": "A loop that continues while a condition is True.",
+            "range()": "A function that generates a sequence of numbers.",
+            "Iteration": "One repetition of a loop."
+          },
+          example: "for number in range(1, 6):\n    print(number)\n\ncount = 1\nwhile count <= 3:\n    print('Learning Python')\n    count += 1",
+          activity: "Write a for loop that displays numbers from 1 to 10. Then write a while loop that displays a message three times.",
+          questions: [
+            {
+              question: "What is the purpose of a loop?",
+              answer: "To repeat instructions."
+            },
+            {
+              question: "Which function can generate a number sequence?",
+              answer: "range()"
+            }
+          ]
+        },
+        {
+          title: "Lesson 7: Functions in Python",
+          explanation: "A function is a reusable block of code that performs a particular task. Python functions are created using the def keyword. A function may receive information through parameters and may return a result using return. Functions make programs easier to organise, test and maintain. Instead of writing the same calculation many times, a programmer can create one function and call it whenever the calculation is needed.",
+          keyTerms: {
+            "Function": "A reusable block of code.",
+            "def": "The keyword used to define a function.",
+            "Parameter": "A named input accepted by a function.",
+            "Argument": "A value supplied when a function is called.",
+            "return": "A statement that sends a result back."
+          },
+          example: "def add_numbers(a, b):\n    return a + b\n\nresult = add_numbers(10, 5)\nprint(result)",
+          activity: "Create a function named calculate_total that accepts price and quantity and returns their product.",
+          questions: [
+            {
+              question: "Which keyword defines a Python function?",
+              answer: "def"
+            },
+            {
+              question: "What does return do?",
+              answer: "It sends a result back from a function."
+            }
+          ]
+        },
+        {
+          title: "Lesson 8: Lists and Dictionaries",
+          explanation: "Lists and dictionaries help programmers organise information. A list stores multiple items in an ordered collection. List positions begin at index zero, and list items can be accessed or updated. A dictionary stores information as key-value pairs. For example, a list can store several student names, while a dictionary can store one student's name, course and registration status. These structures are commonly used when developing information systems.",
+          keyTerms: {
+            "List": "An ordered collection of items.",
+            "Index": "The position of an item in a list.",
+            "Dictionary": "A collection of key-value pairs.",
+            "Key": "A name used to identify a dictionary value.",
+            "Value": "The information associated with a key."
+          },
+          example: "students = ['Amina', 'Musa', 'Hassan']\nprint(students[0])\n\nstudent = {\n    'name': 'Amina',\n    'course': 'Computer Engineering',\n    'registered': True\n}\nprint(student['name'])",
+          activity: "Create a list containing five course names. Create a dictionary containing a student's name, course and registration status.",
+          questions: [
+            {
+              question: "What is the first index in a Python list?",
+              answer: "Zero."
+            },
+            {
+              question: "How does a dictionary store information?",
+              answer: "It stores information as key-value pairs."
+            }
+          ]
+        },
+        {
+          title: "Lesson 9: Working with Strings and Files",
+          explanation: "Strings are used to store and process text. Python provides methods such as upper(), lower(), strip() and replace() for working with strings. Programs can also read information from files and write information to files. The open() function is used to access a file. The with statement is recommended because it helps manage the file after the operation is completed. File operations should use appropriate filenames and permissions.",
+          keyTerms: {
+            "String method": "A built-in operation that works with text.",
+            "upper()": "Converts letters to uppercase.",
+            "lower()": "Converts letters to lowercase.",
+            "File": "A named location where information can be stored.",
+            "open()": "A function used to open a file.",
+            "with": "A statement that manages resources such as files."
+          },
+          example: "name = '  HG Academy  '\nprint(name.strip())\nprint(name.upper())\n\nwith open('notes.txt', 'w') as file:\n    file.write('I am learning Python.')\n\nwith open('notes.txt', 'r') as file:\n    content = file.read()\n    print(content)",
+          activity: "Write a program that changes a sentence to uppercase and lowercase. Then create a small text file, write a sentence into it and read the sentence back.",
+          questions: [
+            {
+              question: "Which method converts text to uppercase?",
+              answer: "upper()"
+            },
+            {
+              question: "Which function opens a file?",
+              answer: "open()"
+            }
+          ]
+        },
+        {
+          title: "Lesson 10: Final Python Project",
+          explanation: "A final project combines the skills learned throughout the course. Students will create a simple student information program. The program will store a student's name and course, accept a score, use a conditional statement to display a performance message and use a function to calculate a result. This project demonstrates how variables, data types, input, output, conditions and functions work together in a practical application. It is an educational project and can be improved later by adding lists, dictionaries and file storage.",
+          keyTerms: {
+            "Project": "A practical task that combines several programming skills.",
+            "input()": "A function that receives information from a user.",
+            "Integration": "Combining different parts into one working program.",
+            "Testing": "Checking whether a program behaves as expected.",
+            "Debugging": "Finding and correcting problems in code."
+          },
+          example: "def get_result(score):\n    if score >= 70:\n        return 'Excellent'\n    elif score >= 50:\n        return 'Good'\n    return 'Keep practising'\n\nname = input('Enter student name: ')\ncourse = input('Enter course: ')\nscore = float(input('Enter score: '))\n\nprint('Student:', name)\nprint('Course:', course)\nprint('Performance:', get_result(score))",
+          activity: "Build the student information program. Test it using different names, courses and scores. Check that the correct message appears for each score.",
+          questions: [
+            {
+              question: "What is debugging?",
+              answer: "Finding and correcting problems in a program."
+            },
+            {
+              question: "Why is a final project useful?",
+              answer: "It allows students to combine and practise the skills they have learned."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "What type of programming language is Python?",
+          answer: "A high-level, general-purpose programming language."
+        },
+        {
+          question: "Which function displays output?",
+          answer: "print()"
+        },
+        {
+          question: "What is the common Python file extension?",
+          answer: ".py"
+        },
+        {
+          question: "Which data type stores whole numbers?",
+          answer: "Integer."
+        },
+        {
+          question: "Which keyword is used for conditional decisions?",
+          answer: "if"
+        },
+        {
+          question: "Name two types of loops in Python.",
+          answer: "for and while."
+        },
+        {
+          question: "Which keyword defines a function?",
+          answer: "def"
+        },
+        {
+          question: "What is a list?",
+          answer: "An ordered collection of items."
+        },
+        {
+          question: "How does a dictionary organise data?",
+          answer: "Using key-value pairs."
+        },
+        {
+          question: "What is debugging?",
+          answer: "Finding and correcting errors in a program."
+        }
+      ],
+
+      summary: "This course introduces Python programming for beginners. Students learn Python syntax, development environments, variables, data types, operators, conditional statements, loops, functions, lists, dictionaries, strings and file handling. The final project combines these concepts in a simple student information program."
+    },
