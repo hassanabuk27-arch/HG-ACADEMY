@@ -3496,3 +3496,480 @@ This project demonstrates your ability to combine HTML and CSS.
       summary: "Fish processing helps transform harvested fish into products suitable for consumption, storage and sale. Good handling, hygiene, preservation, packaging, storage and quality control are essential for protecting consumers and creating profitable fisheries businesses."
     }
 
+  "Agriculture": [
+    {
+      id: "introduction-to-agriculture",
+      title: "Introduction to Agriculture",
+      faculty: "Agriculture",
+      level: "Beginner",
+      duration: "6 Lessons",
+
+      description: "An introduction to agriculture, its history, branches, importance, resources, farming systems and contribution to economic development.",
+
+      objectives: [
+        "Understand the meaning and scope of agriculture.",
+        "Explain the importance of agriculture to society.",
+        "Identify the major branches of agriculture.",
+        "Understand agricultural resources and inputs.",
+        "Identify different farming systems.",
+        "Understand the contribution of agriculture to economic development."
+      ],
+
+      lessons: [
+        {
+          title: "1. Meaning and Scope of Agriculture",
+          explanation: "Agriculture is the science, art and business of cultivating crops and raising animals for food, raw materials and other useful products. It includes crop production, livestock farming, fisheries, forestry and other related activities. Agriculture is one of the oldest human activities and remains important in modern society. It involves scientific knowledge, practical skills, technology, planning and the responsible use of natural resources.",
+          keyTerms: [
+            "Agriculture: The cultivation of crops and raising of animals.",
+            "Crop production: Growing plants for useful products.",
+            "Livestock: Domesticated animals raised for food or other purposes.",
+            "Cultivation: Preparing land and growing plants.",
+            "Agribusiness: Business activities connected with agriculture."
+          ],
+          example: "Growing maize, raising goats and producing eggs are agricultural activities.",
+          activity: "Write five agricultural activities carried out in your community.",
+          questions: [
+            {
+              question: "What is agriculture?",
+              answer: "The science, art and business of cultivating crops and raising animals."
+            },
+            {
+              question: "What is livestock?",
+              answer: "Domesticated animals raised for food or other useful purposes."
+            }
+          ]
+        },
+
+        {
+          title: "2. Importance of Agriculture",
+          explanation: "Agriculture provides food, employment, raw materials and income. It supplies industries with materials such as cotton, hides, timber and agricultural oils. It also supports transportation, storage, processing and marketing businesses. In Nigeria, agriculture contributes to rural development, food security and economic activity. A productive agricultural sector can help reduce poverty and improve livelihoods.",
+          keyTerms: [
+            "Food security: Reliable access to sufficient and nutritious food.",
+            "Employment: Work opportunities for people.",
+            "Raw materials: Basic materials used to manufacture products.",
+            "Rural development: Improvement of living and economic conditions in rural communities.",
+            "Livelihood: The means through which people earn a living."
+          ],
+          example: "A rice farmer supplies food to consumers and raw materials to rice processing businesses.",
+          activity: "Explain five ways agriculture contributes to the Nigerian economy.",
+          questions: [
+            {
+              question: "Mention two major benefits of agriculture.",
+              answer: "Food production and employment."
+            },
+            {
+              question: "What is food security?",
+              answer: "Reliable access to sufficient and nutritious food."
+            }
+          ]
+        },
+
+        {
+          title: "3. Major Branches of Agriculture",
+          explanation: "Agriculture has several branches, each focusing on a different area of production and resource management. Crop science studies the cultivation of plants. Animal science focuses on livestock production and management. Soil science studies soil properties and fertility. Agricultural engineering applies engineering principles to farm machinery and infrastructure. Other branches include horticulture, forestry, fisheries, agricultural economics and agricultural extension.",
+          keyTerms: [
+            "Agronomy: The science of crop production and soil management.",
+            "Animal science: The study of livestock production and management.",
+            "Soil science: The study of soil.",
+            "Horticulture: The cultivation of fruits, vegetables and ornamental plants.",
+            "Agricultural engineering: The application of engineering to agriculture.",
+            "Agricultural economics: The study of economic decisions in agriculture."
+          ],
+          example: "A person studying poultry production is working in the field of animal science.",
+          activity: "List six branches of agriculture and explain what each one studies.",
+          questions: [
+            {
+              question: "What is horticulture?",
+              answer: "The cultivation of fruits, vegetables and ornamental plants."
+            },
+            {
+              question: "What does soil science study?",
+              answer: "The properties, formation and management of soil."
+            }
+          ]
+        },
+
+        {
+          title: "4. Agricultural Resources and Inputs",
+          explanation: "Agricultural production depends on several resources and inputs. Land provides space for crops and livestock. Water supports plant growth and animal needs. Labour refers to human effort used in farming. Capital includes money, buildings, tools and machinery. Other inputs include seeds, fertilisers, animal feed, equipment and technical knowledge. Efficient use of these resources can improve productivity and reduce unnecessary costs.",
+          keyTerms: [
+            "Land: The natural resource used for agricultural activities.",
+            "Labour: Human effort used in production.",
+            "Capital: Money and assets used to support production.",
+            "Seeds: Plant materials used to grow crops.",
+            "Fertiliser: A material added to soil or plants to supply nutrients.",
+            "Farm input: A resource used in agricultural production."
+          ],
+          example: "A farmer uses land, labour, seeds and water to produce maize.",
+          activity: "Prepare a table showing five farm resources and their uses.",
+          questions: [
+            {
+              question: "What is labour in agriculture?",
+              answer: "Human effort used in farming activities."
+            },
+            {
+              question: "Give three examples of farm inputs.",
+              answer: "Seeds, fertilisers and animal feed."
+            }
+          ]
+        },
+
+        {
+          title: "5. Types of Farming Systems",
+          explanation: "A farming system describes how agricultural activities are organised. Subsistence farming mainly produces food for the farmer's household. Commercial farming focuses on producing goods for sale and profit. Mixed farming combines crop production and livestock rearing. Mechanised farming uses machinery to carry out agricultural operations. Intensive and extensive farming describe different approaches to the use of land and other production resources.",
+          keyTerms: [
+            "Subsistence farming: Farming mainly for household consumption.",
+            "Commercial farming: Farming mainly for sale and profit.",
+            "Mixed farming: Combining crop production with livestock rearing.",
+            "Mechanisation: Using machines to perform farming activities.",
+            "Intensive farming: Producing more output from a given area through higher use of inputs.",
+            "Extensive farming: Using relatively larger areas with lower input intensity per unit of land."
+          ],
+          example: "A farmer who grows maize for family consumption and keeps a few chickens may be practising subsistence farming.",
+          activity: "Compare subsistence farming and commercial farming using five points.",
+          questions: [
+            {
+              question: "What is commercial farming?",
+              answer: "Farming mainly for selling agricultural products and earning profit."
+            },
+            {
+              question: "What is mixed farming?",
+              answer: "Combining crop production and livestock rearing."
+            }
+          ]
+        },
+
+        {
+          title: "6. Agriculture and Economic Development",
+          explanation: "Agriculture supports economic development by providing food, employment, income, exports and materials for industries. It creates opportunities in farming, processing, transportation, storage, marketing and agricultural technology. Agricultural development can improve rural infrastructure and encourage investment. Sustainable agricultural policies, education, research and access to markets are important for long-term progress.",
+          keyTerms: [
+            "Economic development: Improvement in the economic and living conditions of a society.",
+            "Export: Selling goods to another country.",
+            "Investment: Using resources today to support future benefits.",
+            "Agricultural value chain: The connected activities involved in producing, processing and marketing agricultural products.",
+            "Productivity: The amount of output produced from available resources."
+          ],
+          example: "A maize value chain can involve farmers, transporters, processors, wholesalers and retailers.",
+          activity: "Draw a simple agricultural value chain from production to the final consumer.",
+          questions: [
+            {
+              question: "What is an agricultural value chain?",
+              answer: "The connected activities involved in producing, processing and marketing agricultural products."
+            },
+            {
+              question: "Mention two ways agriculture supports economic development.",
+              answer: "Employment creation and supply of raw materials to industries."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define agriculture.",
+          answer: "The science, art and business of cultivating crops and raising animals."
+        },
+        {
+          question: "Mention three agricultural activities.",
+          answer: "Crop production, livestock farming and fisheries."
+        },
+        {
+          question: "What is food security?",
+          answer: "Reliable access to sufficient and nutritious food."
+        },
+        {
+          question: "What is agronomy?",
+          answer: "The science of crop production and soil management."
+        },
+        {
+          question: "Define horticulture.",
+          answer: "The cultivation of fruits, vegetables and ornamental plants."
+        },
+        {
+          question: "What is labour in agriculture?",
+          answer: "Human effort used in agricultural production."
+        },
+        {
+          question: "Differentiate subsistence and commercial farming.",
+          answer: "Subsistence farming mainly serves household needs, while commercial farming mainly produces for sale."
+        },
+        {
+          question: "What is mixed farming?",
+          answer: "Combining crop production and livestock rearing."
+        },
+        {
+          question: "What is an agricultural value chain?",
+          answer: "The connected activities involved in producing, processing and marketing agricultural products."
+        },
+        {
+          question: "Mention two contributions of agriculture to the economy.",
+          answer: "Employment creation and supply of food and industrial raw materials."
+        }
+      ],
+
+      summary: "Agriculture is a major foundation of human society and economic development. It includes crop production, livestock, fisheries, forestry and related activities. Understanding agricultural resources, farming systems and economic contributions provides a foundation for advanced agricultural studies."
+    },
+
+    {
+      id: "crop-production",
+      title: "Crop Production",
+      faculty: "Agriculture",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "A detailed introduction to crop production, crop classification, land preparation, seed selection, planting, crop management, harvesting and storage.",
+
+      objectives: [
+        "Understand the meaning and importance of crop production.",
+        "Identify major groups of crops.",
+        "Understand land preparation and seed selection.",
+        "Explain planting methods and crop establishment.",
+        "Understand soil fertility and crop nutrition.",
+        "Identify common crop management practices.",
+        "Understand harvesting and post-harvest handling.",
+        "Explain sustainable crop production."
+      ],
+
+      lessons: [
+        {
+          title: "1. Introduction to Crop Production",
+          explanation: "Crop production is the cultivation of plants for food, animal feed, industrial raw materials and other useful purposes. It is an important branch of agriculture because crops provide food, income and employment. Common crops grown in Nigeria include maize, rice, millet, sorghum, cowpea, groundnut, cassava and yam. Successful crop production requires suitable land, good seeds, water, nutrients, labour and proper management.",
+          keyTerms: [
+            "Crop: A plant cultivated for useful purposes.",
+            "Crop production: The process of growing crops.",
+            "Yield: The amount of crop harvested.",
+            "Cultivation: Preparing land and growing plants.",
+            "Agronomy: The science of crop production and soil management."
+          ],
+          example: "Growing maize on a farm for food and commercial sale is crop production.",
+          activity: "List ten crops commonly cultivated in your community.",
+          questions: [
+            {
+              question: "What is crop production?",
+              answer: "The process of cultivating plants for food and other useful purposes."
+            },
+            {
+              question: "Mention three crops grown in Nigeria.",
+              answer: "Maize, rice and millet."
+            }
+          ]
+        },
+
+        {
+          title: "2. Classification of Crops",
+          explanation: "Crops can be classified according to their uses, life cycles and botanical characteristics. Food crops are grown for human consumption. Cash crops are mainly produced for sale. Fibre crops provide materials used in textile production. Oil crops produce useful oils. Cereals such as maize, rice and millet provide grains. Legumes such as cowpea and groundnut are important sources of plant protein. Root and tuber crops include cassava, yam and sweet potato.",
+          keyTerms: [
+            "Food crop: A crop grown mainly for human consumption.",
+            "Cash crop: A crop grown mainly for sale.",
+            "Cereal: A grain-producing crop.",
+            "Legume: A plant group that includes beans and groundnut.",
+            "Root crop: A crop grown mainly for its edible root.",
+            "Tuber: An enlarged underground plant structure used for storage."
+          ],
+          example: "Rice is a cereal, cowpea is a legume, and cassava is a root crop.",
+          activity: "Prepare a table classifying ten crops according to their uses.",
+          questions: [
+            {
+              question: "What is a cereal crop?",
+              answer: "A grain-producing crop such as maize or rice."
+            },
+            {
+              question: "Give two examples of legumes.",
+              answer: "Cowpea and groundnut."
+            }
+          ]
+        },
+
+        {
+          title: "3. Land Preparation and Seed Selection",
+          explanation: "Land preparation involves making a suitable environment for crop establishment. Activities may include clearing vegetation, removing unwanted materials, tillage and preparing planting beds where appropriate. The methods used depend on soil type, crop requirements, climate and available resources. Seed selection is equally important. Farmers should select suitable varieties that are healthy, viable, appropriate for the local environment and obtained from reliable sources.",
+          keyTerms: [
+            "Land preparation: Activities carried out to prepare land for planting.",
+            "Tillage: Mechanical preparation or disturbance of soil.",
+            "Seed viability: The ability of a seed to germinate under suitable conditions.",
+            "Seed variety: A particular type of crop with identifiable characteristics.",
+            "Planting bed: A prepared area where crops are established."
+          ],
+          example: "A maize farmer may select a suitable improved variety recommended for the local growing conditions.",
+          activity: "Write five characteristics of good-quality planting seeds.",
+          questions: [
+            {
+              question: "What is land preparation?",
+              answer: "Preparing land to create suitable conditions for planting."
+            },
+            {
+              question: "What does seed viability mean?",
+              answer: "The ability of a seed to germinate under suitable conditions."
+            }
+          ]
+        },
+
+        {
+          title: "4. Planting Methods and Crop Establishment",
+          explanation: "Planting is the process of placing seeds or planting materials in a suitable growing environment. Common methods include direct seeding, transplanting and vegetative propagation. Direct seeding involves placing seeds directly in the field. Transplanting involves moving young seedlings from a nursery to the field. Vegetative propagation uses plant parts such as stems, roots or tubers. The appropriate method depends on the crop species and production system.",
+          keyTerms: [
+            "Direct seeding: Planting seeds directly in the field.",
+            "Transplanting: Moving young plants from a nursery to a growing site.",
+            "Seedling: A young plant that has developed from a seed.",
+            "Vegetative propagation: Producing new plants from plant parts.",
+            "Germination: The process through which a seed begins to grow."
+          ],
+          example: "Rice may be established through direct seeding or transplanting, depending on the production system.",
+          activity: "Compare direct seeding and transplanting.",
+          questions: [
+            {
+              question: "What is transplanting?",
+              answer: "Moving young plants from a nursery to a growing site."
+            },
+            {
+              question: "What is vegetative propagation?",
+              answer: "Producing new plants from parts of an existing plant."
+            }
+          ]
+        },
+
+        {
+          title: "5. Soil Fertility and Crop Nutrition",
+          explanation: "Soil fertility refers to the ability of soil to supply nutrients required for plant growth. Plants need nutrients such as nitrogen, phosphorus and potassium, together with several secondary and micronutrients. Organic matter improves soil structure and supports soil organisms. Nutrient management may involve organic materials, mineral fertilisers and suitable crop rotations. Soil testing and locally appropriate recommendations help farmers make responsible nutrient management decisions.",
+          keyTerms: [
+            "Soil fertility: The ability of soil to supply plant nutrients.",
+            "Nitrogen: A nutrient important for leaf and stem development.",
+            "Phosphorus: A nutrient involved in energy transfer and root development.",
+            "Potassium: A nutrient involved in plant regulation and general health.",
+            "Organic matter: Material from decomposed plant and animal remains.",
+            "Soil testing: Examining soil to understand its properties and nutrient status."
+          ],
+          example: "A soil test can help a farmer understand whether a field requires particular nutrients.",
+          activity: "Explain the functions of nitrogen, phosphorus and potassium in crop production.",
+          questions: [
+            {
+              question: "What is soil fertility?",
+              answer: "The ability of soil to supply nutrients required by plants."
+            },
+            {
+              question: "Name the three major primary plant nutrients.",
+              answer: "Nitrogen, phosphorus and potassium."
+            }
+          ]
+        },
+
+        {
+          title: "6. Crop Management and Protection",
+          explanation: "Crop management includes activities that support healthy crop development throughout the growing season. These may include weed management, suitable irrigation, mulching, crop rotation, monitoring pests and preventing diseases. Weeds compete with crops for light, water and nutrients. Pests and diseases can reduce crop quality and yield. Integrated pest management combines appropriate cultural, biological and other approved control methods while considering environmental and human safety.",
+          keyTerms: [
+            "Weed: A plant growing where it is unwanted.",
+            "Pest: An organism that can damage crops.",
+            "Plant disease: A harmful condition affecting plant health.",
+            "Irrigation: Supplying water to crops when needed.",
+            "Mulching: Covering soil with suitable material.",
+            "Integrated pest management: Combining suitable methods to manage crop pests."
+          ],
+          example: "Crop rotation can help interrupt the life cycles of some pests and diseases.",
+          activity: "List five crop management practices and explain their importance.",
+          questions: [
+            {
+              question: "What is irrigation?",
+              answer: "Supplying water to crops when needed."
+            },
+            {
+              question: "What is integrated pest management?",
+              answer: "Combining suitable methods to manage pests responsibly."
+            }
+          ]
+        },
+
+        {
+          title: "7. Harvesting and Post-Harvest Management",
+          explanation: "Harvesting is the process of collecting mature crops from the field. The appropriate harvesting stage depends on the crop and its intended use. Post-harvest management includes cleaning, sorting, grading, drying where appropriate, packaging, transportation and storage. Poor handling after harvest can lead to physical damage, contamination and losses. Proper storage conditions help maintain crop quality and reduce waste.",
+          keyTerms: [
+            "Harvesting: Collecting mature crops.",
+            "Post-harvest management: Activities carried out after harvesting.",
+            "Grading: Grouping produce according to quality or size.",
+            "Storage: Keeping harvested products under suitable conditions.",
+            "Post-harvest loss: Reduction in quantity or quality after harvesting."
+          ],
+          example: "Properly dried and stored grains are less likely to suffer losses caused by excess moisture.",
+          activity: "Draw a flowchart showing the stages from harvesting maize to storing it.",
+          questions: [
+            {
+              question: "What is harvesting?",
+              answer: "Collecting mature crops from the field."
+            },
+            {
+              question: "What is post-harvest management?",
+              answer: "Activities carried out after crops have been harvested."
+            }
+          ]
+        },
+
+        {
+          title: "8. Sustainable Crop Production",
+          explanation: "Sustainable crop production aims to produce crops while protecting soil, water, biodiversity and other natural resources. Practices include crop rotation, appropriate soil conservation, responsible water use, integrated pest management and maintaining soil organic matter. Climate-smart agriculture also considers changing weather conditions and methods that improve resilience. Sustainable production helps maintain agricultural productivity for future generations.",
+          keyTerms: [
+            "Sustainable agriculture: Farming that protects resources for present and future needs.",
+            "Crop rotation: Growing different crops in sequence on the same land.",
+            "Soil conservation: Protecting soil from degradation.",
+            "Biodiversity: The variety of living organisms.",
+            "Climate resilience: The ability to cope with climate-related challenges."
+          ],
+          example: "Rotating maize with legumes can help diversify production and support soil management.",
+          activity: "Write a short essay on five ways farmers can protect soil and water.",
+          questions: [
+            {
+              question: "What is crop rotation?",
+              answer: "Growing different crops in sequence on the same land."
+            },
+            {
+              question: "Why is sustainable crop production important?",
+              answer: "It protects natural resources and supports long-term food production."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define crop production.",
+          answer: "The cultivation of plants for food and other useful purposes."
+        },
+        {
+          question: "Mention three cereal crops.",
+          answer: "Maize, rice and millet."
+        },
+        {
+          question: "What is seed viability?",
+          answer: "The ability of a seed to germinate under suitable conditions."
+        },
+        {
+          question: "Define transplanting.",
+          answer: "Moving young plants from a nursery to a growing site."
+        },
+        {
+          question: "Name the three major primary plant nutrients.",
+          answer: "Nitrogen, phosphorus and potassium."
+        },
+        {
+          question: "What is irrigation?",
+          answer: "Supplying water to crops when needed."
+        },
+        {
+          question: "Define integrated pest management.",
+          answer: "Combining suitable methods to manage crop pests responsibly."
+        },
+        {
+          question: "What is harvesting?",
+          answer: "Collecting mature crops from the field."
+        },
+        {
+          question: "What is post-harvest loss?",
+          answer: "Reduction in the quantity or quality of produce after harvesting."
+        },
+        {
+          question: "Explain crop rotation.",
+          answer: "Growing different crops in sequence on the same land."
+        }
+      ],
+
+      summary: "Crop production involves selecting suitable crops and seeds, preparing land, establishing plants, managing nutrients and pests, harvesting and storing produce. Sustainable crop management supports food security, farm income and long-term environmental protection."
+    },
+
