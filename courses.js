@@ -10116,4 +10116,6 @@ This project demonstrates your ability to combine HTML and CSS.
 
       summary: "Financial literacy provides practical knowledge for managing money responsibly. It covers budgeting, saving, banking, borrowing, investment, financial planning, and fraud prevention. These skills help individuals make informed decisions, protect their financial information, manage obligations, and prepare for future goals."
     }
-
+    }
+  ]
+};
