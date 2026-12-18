@@ -1657,3 +1657,304 @@ This project demonstrates your ability to combine HTML and CSS.
 
       summary: "This course introduces Python programming for beginners. Students learn Python syntax, development environments, variables, data types, operators, conditional statements, loops, functions, lists, dictionaries, strings and file handling. The final project combines these concepts in a simple student information program."
     },
+
+    {
+      id: "web-development",
+      title: "Web Development",
+      faculty: "Computer Engineering",
+      level: "Beginner",
+      duration: "10 Lessons",
+
+      objectives: [
+        "Understand web development and how websites work.",
+        "Understand frontend and backend development.",
+        "Learn how browsers and web servers communicate.",
+        "Understand domains, hosting and URLs.",
+        "Organise website project files.",
+        "Create webpages using HTML, CSS and JavaScript.",
+        "Understand responsive website design.",
+        "Learn basic website accessibility.",
+        "Understand website testing and debugging.",
+        "Build and publish a simple educational website."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Web Development",
+          explanation: "Web development is the process of creating and maintaining websites and web applications. Websites can provide information, education, entertainment, communication and business services. A website may contain text, images, videos, forms and interactive features. Web developers use different technologies to create these experiences. HTML provides structure, CSS controls appearance and JavaScript adds interactive behaviour. Web development requires planning, coding, testing and regular maintenance.",
+          keyTerms: {
+            "Web development": "The process of creating and maintaining websites.",
+            "Website": "A collection of related webpages available on the internet.",
+            "Webpage": "A single document displayed in a web browser.",
+            "Web application": "A website that provides interactive services or functions.",
+            "Developer": "A person who creates or maintains software."
+          },
+          example: "<h1>Welcome to HG ACADEMY</h1>\n<p>Learn Today. Build Tomorrow.</p>",
+          activity: "Identify three websites you use. Write down their purpose and describe two features available on each website.",
+          questions: [
+            {
+              question: "What is web development?",
+              answer: "It is the process of creating and maintaining websites and web applications."
+            },
+            {
+              question: "What is a webpage?",
+              answer: "A single document displayed in a web browser."
+            }
+          ]
+        },
+        {
+          title: "Lesson 2: Frontend and Backend Development",
+          explanation: "Web development is commonly divided into frontend and backend development. Frontend development focuses on the parts of a website that users see and interact with. It commonly uses HTML, CSS and JavaScript. Backend development handles server-side operations such as processing requests, managing data and applying application rules. A database may store user accounts, posts, products or other information. Frontend and backend components communicate to provide a complete application. Some developers work across both areas and are called full-stack developers.",
+          keyTerms: {
+            "Frontend": "The user-facing part of a website or application.",
+            "Backend": "The server-side part that processes application operations.",
+            "Full-stack": "Development work involving both frontend and backend.",
+            "Server": "A computer or software system that provides services to clients.",
+            "Database": "An organised collection of information."
+          },
+          example: "Frontend: HTML, CSS and JavaScript.\nBackend: Server logic, authentication and database operations.",
+          activity: "Draw a simple diagram showing a visitor using a website, the frontend communicating with a backend and the backend accessing a database.",
+          questions: [
+            {
+              question: "What does frontend development focus on?",
+              answer: "The parts of a website users see and interact with."
+            },
+            {
+              question: "What does backend development handle?",
+              answer: "Server-side processing, application logic and data operations."
+            }
+          ]
+        },
+        {
+          title: "Lesson 3: How the Web Works",
+          explanation: "When a visitor enters a website address, the browser uses the internet to locate the appropriate server. The browser sends a request, and the server responds with information such as HTML, CSS, JavaScript, images or data. The browser processes these resources and displays the webpage. HTTP and HTTPS are communication protocols used on the web. HTTPS provides encrypted communication between a browser and a website. Understanding this process helps developers identify problems involving websites, servers and network connections.",
+          keyTerms: {
+            "Browser": "Software used to access websites.",
+            "Web server": "A system that responds to website requests.",
+            "Request": "A message sent to ask for a resource or service.",
+            "Response": "The information returned after a request.",
+            "HTTP": "A protocol used for communication on the web.",
+            "HTTPS": "HTTP communication protected using encryption."
+          },
+          example: "Visitor enters a URL\n        ↓\nBrowser sends a request\n        ↓\nWeb server processes it\n        ↓\nServer sends a response\n        ↓\nBrowser displays the webpage",
+          activity: "Explain in your own words what happens after someone enters a website address into a browser.",
+          questions: [
+            {
+              question: "What is a web server?",
+              answer: "A system that receives and responds to website requests."
+            },
+            {
+              question: "Why is HTTPS important?",
+              answer: "It protects communication between the browser and website through encryption."
+            }
+          ]
+        },
+        {
+          title: "Lesson 4: Domains, URLs and Web Hosting",
+          explanation: "A domain name is the human-readable address used to identify a website, such as example.com. A URL identifies a particular resource or location on the web and may include a protocol, domain and path. Web hosting is a service that makes website files available online. Developers can use different hosting providers depending on the needs of their projects. Before publishing a website, they should understand the provider's features, limitations, security and pricing.",
+          keyTerms: {
+            "Domain": "A readable name used to identify a website.",
+            "URL": "The address of a resource on the web.",
+            "Hosting": "A service that stores and serves website files.",
+            "Path": "The part of a URL identifying a particular resource.",
+            "DNS": "The system that helps translate domain names into network addresses."
+          },
+          example: "https://example.com/about\n\nProtocol: https\nDomain: example.com\nPath: /about",
+          activity: "Choose three public websites and identify their protocol, domain and any visible page path.",
+          questions: [
+            {
+              question: "What is a domain name?",
+              answer: "A readable address used to identify a website."
+            },
+            {
+              question: "What does web hosting provide?",
+              answer: "A place and service for making website files available online."
+            }
+          ]
+        },
+        {
+          title: "Lesson 5: Website Project Structure",
+          explanation: "A well-organised project structure makes website development easier. A basic website may contain an index.html file, a styles.css file, a script.js file and folders for images or other resources. HTML files contain page structure, CSS files contain styling rules and JavaScript files contain interactive behaviour. Relative paths help connect files within a project. Meaningful filenames and organised folders make it easier to update and maintain a website as it grows.",
+          keyTerms: {
+            "index.html": "A common main webpage filename.",
+            "styles.css": "A file commonly used for CSS rules.",
+            "script.js": "A file commonly used for JavaScript code.",
+            "Folder": "A location used to organise files.",
+            "Relative path": "A file location described in relation to another file."
+          },
+          example: "my-website/\n  index.html\n  styles.css\n  script.js\n  images/\n    logo.png",
+          activity: "Create a folder named my-website. Inside it, create index.html, styles.css and script.js. Add an images folder for future pictures.",
+          questions: [
+            {
+              question: "What is the common main HTML filename?",
+              answer: "index.html"
+            },
+            {
+              question: "Why should website files be organised?",
+              answer: "To make the project easier to understand, update and maintain."
+            }
+          ]
+        },
+        {
+          title: "Lesson 6: Building a Website with HTML, CSS and JavaScript",
+          explanation: "A simple website combines three important technologies. HTML creates headings, paragraphs, links, images and other elements. CSS controls colours, spacing, fonts and layouts. JavaScript adds behaviour such as responding to clicks and updating information. Keeping these responsibilities separate makes projects easier to maintain. Developers should use semantic HTML elements where possible and give their pages clear headings and useful content.",
+          keyTerms: {
+            "HTML": "The language used to structure webpage content.",
+            "CSS": "The language used to style webpage elements.",
+            "JavaScript": "A programming language used to add interactive behaviour.",
+            "Semantic HTML": "HTML that uses meaningful elements to describe content.",
+            "Style": "A visual rule controlling how an element appears."
+          },
+          example: "<h1>HG ACADEMY</h1>\n<p>Learn Today. Build Tomorrow.</p>\n<button id='welcome'>Click Here</button>\n\n<style>\n  body { font-family: Arial, sans-serif; }\n  h1 { color: navy; }\n</style>\n\n<script>\n  document.querySelector('#welcome')\n    .addEventListener('click', function() {\n      alert('Welcome to HG ACADEMY!');\n    });\n</script>",
+          activity: "Create a webpage with a heading, paragraph and button. Style the page with CSS and make the button display a welcome message.",
+          questions: [
+            {
+              question: "Which technology structures webpage content?",
+              answer: "HTML."
+            },
+            {
+              question: "Which technology adds interactive behaviour?",
+              answer: "JavaScript."
+            }
+          ]
+        },
+        {
+          title: "Lesson 7: Responsive Web Design",
+          explanation: "Responsive web design helps a website adapt to different screen sizes and devices. A responsive page should remain readable and usable on mobile phones, tablets and desktop computers. Developers can use flexible layouts, relative measurements and CSS media queries. Images should fit within their containers, and navigation should remain easy to use on smaller screens. Testing on different screen sizes helps identify layout problems before a website is published.",
+          keyTerms: {
+            "Responsive design": "A design approach that adapts to different screen sizes.",
+            "Viewport": "The visible area of a webpage on a device.",
+            "Media query": "A CSS rule that applies styles under specified conditions.",
+            "Flexible layout": "A layout that adjusts to available space.",
+            "Mobile-friendly": "Designed to work well on mobile devices."
+          },
+          example: "img {\n  max-width: 100%;\n  height: auto;\n}\n\n.container {\n  width: 90%;\n  margin: auto;\n}\n\n@media (max-width: 600px) {\n  h1 {\n    font-size: 24px;\n  }\n}",
+          activity: "Create a webpage and use a CSS media query to change the heading size on smaller screens. Preview it on a phone and a wider screen.",
+          questions: [
+            {
+              question: "What is responsive web design?",
+              answer: "A design approach that adapts a webpage to different screen sizes."
+            },
+            {
+              question: "Which CSS feature can apply styles at different screen widths?",
+              answer: "Media queries."
+            }
+          ]
+        },
+        {
+          title: "Lesson 8: Website Accessibility and User Experience",
+          explanation: "Accessibility means designing websites so that people with different abilities can use them. Developers should provide meaningful alternative text for informative images, use clear headings, label form fields and ensure that interactive elements can be used with a keyboard. Good colour contrast helps make text readable. User experience, often called UX, describes how people experience a product while using it. A clear layout, understandable language and predictable navigation help visitors complete tasks more easily.",
+          keyTerms: {
+            "Accessibility": "Designing digital services so that people with different abilities can use them.",
+            "Alt text": "Text describing the purpose or content of an image.",
+            "UX": "User experience: how a person experiences a product.",
+            "Contrast": "The difference between visual elements, such as text and background.",
+            "Keyboard navigation": "Using a keyboard to move through and operate a website."
+          },
+          example: "<label for='email'>Email address</label>\n<input id='email' type='email'>\n\n<img src='logo.png' alt='HG ACADEMY logo'>",
+          activity: "Review a webpage and identify three improvements that could make it easier for people to read and navigate.",
+          questions: [
+            {
+              question: "What is website accessibility?",
+              answer: "Making websites usable by people with different abilities."
+            },
+            {
+              question: "What is the purpose of alt text?",
+              answer: "It provides a text description of an image."
+            }
+          ]
+        },
+        {
+          title: "Lesson 9: Website Testing, Debugging and Security",
+          explanation: "Testing helps developers check whether a website works as expected. They should inspect links, buttons, forms, page layouts and interactive features. Debugging is the process of finding and correcting problems. Browser developer tools can help identify errors in HTML, CSS and JavaScript. Basic security practices include using HTTPS, validating information on the server, protecting private data and keeping software dependencies updated. Developers should never expose passwords, private API credentials or secret keys in public website code.",
+          keyTerms: {
+            "Testing": "Checking whether software behaves as expected.",
+            "Debugging": "Finding and correcting errors.",
+            "Developer tools": "Browser features used to inspect and troubleshoot websites.",
+            "Validation": "Checking whether information meets required rules.",
+            "Dependency": "An external package or library used by a project.",
+            "Credential": "Information used to access an account or system."
+          },
+          example: "function validateName(name) {\n  return typeof name === 'string' && name.trim().length > 0;\n}\n\nconsole.log(validateName('Amina'));\nconsole.log(validateName(''));",
+          activity: "Test your practice webpage. Check all links and buttons, inspect the browser console and correct any errors you find.",
+          questions: [
+            {
+              question: "What is debugging?",
+              answer: "Finding and correcting errors in software."
+            },
+            {
+              question: "Why should secret credentials not be published in website code?",
+              answer: "Because unauthorised people may access systems or resources using them."
+            }
+          ]
+        },
+        {
+          title: "Lesson 10: Final Project and Website Publishing",
+          explanation: "The final project combines the skills learned throughout this course. Students will create a simple educational website containing a homepage, an introduction section, a list of courses and a contact section. The website should use HTML for structure, CSS for appearance and JavaScript for a simple interactive feature. Before publishing, students should test links, check mobile layouts, review content and remove private information. A static website can be published using a suitable hosting service. Publishing makes the website available to other people through a web address.",
+          keyTerms: {
+            "Deployment": "The process of making an application available to users.",
+            "Static website": "A website served using files that do not require server-side page generation.",
+            "Hosting provider": "A service that makes website files available online.",
+            "Maintenance": "The process of updating and improving a website.",
+            "Version control": "A system for tracking changes to project files."
+          },
+          example: "Project structure:\nHG-Academy-Site/\n  index.html\n  styles.css\n  script.js\n  images/\n\nProject sections:\n1. Home\n2. About\n3. Courses\n4. Contact",
+          activity: "Build an educational website with four sections: Home, About, Courses and Contact. Make it responsive, test it on your phone and prepare it for publishing through a hosting service.",
+          questions: [
+            {
+              question: "What is deployment?",
+              answer: "Making an application available for people to use."
+            },
+            {
+              question: "What should you check before publishing a website?",
+              answer: "Its links, layout, responsiveness, functionality, content and security."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "What is web development?",
+          answer: "The process of creating and maintaining websites and web applications."
+        },
+        {
+          question: "What is frontend development?",
+          answer: "Development of the user-facing part of a website."
+        },
+        {
+          question: "What is backend development?",
+          answer: "Development of server-side application operations."
+        },
+        {
+          question: "What is HTTPS used for?",
+          answer: "Encrypted communication between a browser and a website."
+        },
+        {
+          question: "What is a domain name?",
+          answer: "A readable address used to identify a website."
+        },
+        {
+          question: "Which file commonly contains webpage structure?",
+          answer: "index.html"
+        },
+        {
+          question: "What is responsive design?",
+          answer: "Design that adapts to different screen sizes."
+        },
+        {
+          question: "What does accessibility mean?",
+          answer: "Making websites usable by people with different abilities."
+        },
+        {
+          question: "What is debugging?",
+          answer: "Finding and correcting errors."
+        },
+        {
+          question: "What is deployment?",
+          answer: "Making a website or application available to users."
+        }
+      ],
+
+      summary: "This course introduces the complete web development process. Students learn how websites work, frontend and backend development, web servers, domains, hosting, project structure, HTML, CSS, JavaScript, responsive design, accessibility, testing, debugging and publishing. The final project is a responsive educational website."
+    },
