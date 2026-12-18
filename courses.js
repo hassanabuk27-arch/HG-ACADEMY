@@ -2462,5 +2462,262 @@ This project demonstrates your ability to combine HTML and CSS.
       ],
 
       summary: "This course introduces fisheries and its importance to society. Students learn the meaning and types of fisheries, aquatic environments, fish habitats, nutritional and economic benefits, fisheries resources, conservation and career opportunities. The course establishes a foundation for further study in fish biology, aquaculture, fish nutrition and fish processing."
-    }
-  ],
+    
+    {
+      id: "fish-biology",
+      title: "Fish Biology",
+      faculty: "Fisheries",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "A detailed introduction to fish body structure, organs, biological systems, growth, reproduction and adaptation to aquatic environments.",
+
+      objectives: [
+        "Understand the basic characteristics of fish.",
+        "Identify the external and internal parts of fish.",
+        "Explain how fish breathe and obtain oxygen.",
+        "Understand fish digestion and nutrition.",
+        "Describe fish circulation and nervous systems.",
+        "Understand fish reproduction and life cycles.",
+        "Explain fish growth and adaptation to water."
+      ],
+
+      lessons: [
+        {
+          title: "1. Introduction to Fish Biology",
+          explanation: "Fish biology is the scientific study of fish, including their body structure, organs, behaviour, reproduction, growth and relationship with aquatic environments. Fish are aquatic vertebrates, meaning they generally have a backbone and live in water. They are important to fisheries because understanding their biology helps people manage fish populations, improve aquaculture and protect aquatic ecosystems.",
+          keyTerms: [
+            "Biology: The scientific study of living organisms.",
+            "Fish: Aquatic vertebrate animals.",
+            "Vertebrate: An animal with a backbone.",
+            "Aquatic: Related to water."
+          ],
+          example: "Studying how catfish grow and reproduce is an example of fish biology.",
+          activity: "Identify three different fish species and write down where they live.",
+          questions: [
+            {
+              question: "What is fish biology?",
+              answer: "The scientific study of fish and their life processes."
+            },
+            {
+              question: "What is a vertebrate?",
+              answer: "An animal that has a backbone."
+            }
+          ]
+        },
+
+        {
+          title: "2. External Structure of Fish",
+          explanation: "The external structure refers to the body parts that can be seen from outside a fish. These include the head, trunk, tail, mouth, eyes, gills, scales and fins. The head contains important sensory organs and the mouth. The trunk contains many internal organs, while the tail helps generate movement. Fins help fish maintain balance, change direction and move through water. Scales protect the body of many fish species.",
+          keyTerms: [
+            "Head: The front part of the fish.",
+            "Trunk: The main middle section of the body.",
+            "Tail: The rear section that supports movement.",
+            "Fins: Structures used for movement and balance.",
+            "Scales: Protective coverings found on many fish."
+          ],
+          example: "The caudal fin, commonly called the tail fin, helps a fish move forward.",
+          activity: "Draw a simple fish and label its head, trunk, tail, fins, eyes and mouth.",
+          questions: [
+            {
+              question: "What are fins used for?",
+              answer: "Movement, balance and changing direction."
+            },
+            {
+              question: "What is the function of scales?",
+              answer: "They help protect the body of many fish."
+            }
+          ]
+        },
+
+        {
+          title: "3. Internal Structure and Organs",
+          explanation: "Fish have internal organs that perform different functions. The heart helps circulate blood, the liver supports metabolism, the stomach and intestines help digest food, and the kidneys help regulate water and waste. The swim bladder is present in many bony fish and helps control buoyancy. Different fish species may have different body structures depending on their habitat and way of life.",
+          keyTerms: [
+            "Organ: A body structure that performs a particular function.",
+            "Heart: An organ that pumps blood.",
+            "Liver: An organ involved in metabolism.",
+            "Kidney: An organ involved in waste and water regulation.",
+            "Swim bladder: An air-filled organ that helps many bony fish control buoyancy."
+          ],
+          example: "The heart of a fish supports blood circulation throughout its body.",
+          activity: "Create a table containing five fish organs and their functions.",
+          questions: [
+            {
+              question: "What is the function of the heart?",
+              answer: "It pumps blood around the body."
+            },
+            {
+              question: "What does the swim bladder help many bony fish control?",
+              answer: "Buoyancy."
+            }
+          ]
+        },
+
+        {
+          title: "4. Respiration in Fish",
+          explanation: "Respiration is the process through which living organisms obtain oxygen for cellular activities and release carbon dioxide. Most fish use gills to obtain dissolved oxygen from water. Water passes over the gill surfaces, where oxygen moves into the blood and carbon dioxide moves out. Different fish species have different respiratory adaptations. Water quality and dissolved oxygen levels are important factors affecting fish health.",
+          keyTerms: [
+            "Respiration: The process of obtaining oxygen for cellular activities.",
+            "Gills: Organs used by most fish for gas exchange.",
+            "Oxygen: A gas required for normal cellular activities.",
+            "Dissolved oxygen: Oxygen present in water.",
+            "Gas exchange: Movement of oxygen and carbon dioxide."
+          ],
+          example: "Low dissolved oxygen in a fish pond can negatively affect fish health.",
+          activity: "Explain why monitoring dissolved oxygen is important in fish farming.",
+          questions: [
+            {
+              question: "Which organ do most fish use for respiration?",
+              answer: "Gills."
+            },
+            {
+              question: "Why is dissolved oxygen important?",
+              answer: "Fish need it for normal respiration and survival."
+            }
+          ]
+        },
+
+        {
+          title: "5. Fish Digestive System",
+          explanation: "The digestive system breaks down food into nutrients that the body can absorb and use. In many fish, food enters through the mouth and passes through the oesophagus into the stomach or intestine, depending on the species. Digestive enzymes help break down food. Nutrients are absorbed mainly through the intestine and transported to body tissues. The digestive system differs among herbivorous, carnivorous and omnivorous fish.",
+          keyTerms: [
+            "Digestion: The breakdown of food into absorbable substances.",
+            "Oesophagus: A passage connecting the mouth to the digestive tract.",
+            "Stomach: An organ that helps digest food in many fish.",
+            "Intestine: A part of the digestive tract where nutrients are absorbed.",
+            "Enzyme: A substance that helps speed up biological reactions."
+          ],
+          example: "A fish that eats insects and small aquatic animals is generally classified as carnivorous.",
+          activity: "Compare the feeding habits of herbivorous, carnivorous and omnivorous fish.",
+          questions: [
+            {
+              question: "What is digestion?",
+              answer: "The breakdown of food into substances the body can absorb."
+            },
+            {
+              question: "Where are many nutrients absorbed?",
+              answer: "In the intestine."
+            }
+          ]
+        },
+
+        {
+          title: "6. Fish Circulatory and Nervous Systems",
+          explanation: "The circulatory system transports blood, oxygen, nutrients and waste materials around the fish's body. Most fish have a closed circulatory system, meaning blood moves through blood vessels. The nervous system receives information and coordinates responses. The brain, spinal cord and nerves help fish respond to their environment. Sensory organs allow fish to detect light, movement, chemicals and vibrations in water.",
+          keyTerms: [
+            "Circulatory system: The system responsible for blood transport.",
+            "Blood vessel: A tube through which blood flows.",
+            "Nervous system: The system that coordinates body activities.",
+            "Brain: An organ that processes information.",
+            "Sensory organ: A structure that detects information from the environment."
+          ],
+          example: "A fish may respond to movement in water through its sensory system.",
+          activity: "Write two functions of the circulatory system and two functions of the nervous system.",
+          questions: [
+            {
+              question: "What does the circulatory system transport?",
+              answer: "Blood, oxygen, nutrients and waste materials."
+            },
+            {
+              question: "What is the main role of the nervous system?",
+              answer: "It receives information and coordinates responses."
+            }
+          ]
+        },
+
+        {
+          title: "7. Fish Reproduction and Life Cycle",
+          explanation: "Fish reproduce in different ways depending on their species. Many fish reproduce by laying eggs, a process called oviparity. Fertilisation may take place externally, as in many common fish species, or internally in some species. A fish life cycle may include egg, larval, juvenile and adult stages. Reproductive behaviour and the environment influence successful breeding and the survival of young fish.",
+          keyTerms: [
+            "Reproduction: The process through which organisms produce offspring.",
+            "Oviparity: Reproduction through laying eggs.",
+            "Fertilisation: The joining of male and female reproductive cells.",
+            "Larva: An early developmental stage in some fish.",
+            "Juvenile: A young fish that has not reached adulthood."
+          ],
+          example: "Many tilapia species care for their young in ways that differ from many other fish species.",
+          activity: "Draw a simple fish life-cycle diagram and label its stages.",
+          questions: [
+            {
+              question: "What is oviparity?",
+              answer: "A reproductive process in which animals lay eggs."
+            },
+            {
+              question: "Name two stages in a fish life cycle.",
+              answer: "Egg and juvenile; larval and adult are also examples."
+            }
+          ]
+        },
+
+        {
+          title: "8. Fish Growth and Adaptation",
+          explanation: "Fish growth is influenced by genetics, food availability, water temperature, dissolved oxygen, water quality and other environmental conditions. Adaptation refers to characteristics that help fish survive in their environments. Examples include body shapes suited to swimming, protective coloration and specialised feeding structures. Understanding growth and adaptation helps fish farmers make informed decisions about fish welfare and pond management.",
+          keyTerms: [
+            "Growth: An increase in body size or mass.",
+            "Adaptation: A characteristic that supports survival in an environment.",
+            "Habitat: The natural place where an organism lives.",
+            "Genetics: The study of inherited characteristics.",
+            "Water quality: The condition of water in relation to aquatic life."
+          ],
+          example: "A streamlined body shape helps many fish move efficiently through water.",
+          activity: "List four environmental factors that can influence fish growth.",
+          questions: [
+            {
+              question: "What is adaptation?",
+              answer: "A characteristic that helps an organism survive in its environment."
+            },
+            {
+              question: "Mention two factors that affect fish growth.",
+              answer: "Food availability and water quality."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "What is fish biology?",
+          answer: "The scientific study of fish and their life processes."
+        },
+        {
+          question: "Name three external parts of a fish.",
+          answer: "Head, trunk and tail."
+        },
+        {
+          question: "What is the function of fins?",
+          answer: "Movement, balance and changing direction."
+        },
+        {
+          question: "Which organ pumps blood?",
+          answer: "The heart."
+        },
+        {
+          question: "What is the function of gills?",
+          answer: "They help most fish obtain oxygen from water."
+        },
+        {
+          question: "What is digestion?",
+          answer: "The breakdown of food into absorbable substances."
+        },
+        {
+          question: "What does the nervous system do?",
+          answer: "It receives information and coordinates responses."
+        },
+        {
+          question: "What is oviparity?",
+          answer: "Reproduction by laying eggs."
+        },
+        {
+          question: "What is a habitat?",
+          answer: "The natural place where an organism lives."
+        },
+        {
+          question: "Mention three factors affecting fish growth.",
+          answer: "Food availability, water quality and temperature."
+        }
+      ],
+
+      summary: "Fish biology explains how fish are structured, how their organs function, how they breathe, digest food, reproduce and grow. This knowledge provides a scientific foundation for fisheries management, aquaculture and fish conservation."
+    },
+
