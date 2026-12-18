@@ -1958,3 +1958,304 @@ This project demonstrates your ability to combine HTML and CSS.
 
       summary: "This course introduces the complete web development process. Students learn how websites work, frontend and backend development, web servers, domains, hosting, project structure, HTML, CSS, JavaScript, responsive design, accessibility, testing, debugging and publishing. The final project is a responsive educational website."
     },
+
+    {
+      id: "database-systems",
+      title: "Database Systems",
+      faculty: "Computer Engineering",
+      level: "Beginner",
+      duration: "10 Lessons",
+
+      objectives: [
+        "Understand databases and database management systems.",
+        "Identify different types of databases.",
+        "Understand tables, records and fields.",
+        "Learn the basics of relational databases.",
+        "Understand primary and foreign keys.",
+        "Write basic SQL queries.",
+        "Learn how to insert, update and retrieve data.",
+        "Understand database relationships.",
+        "Learn basic database security and backups.",
+        "Design a simple student registration database."
+      ],
+
+      lessons: [
+        {
+          title: "Lesson 1: Introduction to Databases",
+          explanation: "A database is an organised collection of information that can be stored, accessed, managed and updated. Databases are used by schools, hospitals, banks, businesses and government organisations. For example, an academy may use a database to store student names, courses, registration information and payment records. A database makes it easier to organise information than keeping many unrelated records manually. Database systems are important parts of modern software applications.",
+          keyTerms: {
+            "Database": "An organised collection of information.",
+            "Data": "Facts or information that can be stored and processed.",
+            "Record": "A collection of related information about one item.",
+            "Database system": "A system used to store and manage data.",
+            "Information": "Data organised to provide useful meaning."
+          },
+          example: "Student information:\nName: Amina\nCourse: Computer Engineering\nLevel: Beginner\nStatus: Registered",
+          activity: "Write down five types of information an academy might need to store about its students.",
+          questions: [
+            {
+              question: "What is a database?",
+              answer: "An organised collection of information."
+            },
+            {
+              question: "Mention two organisations that use databases.",
+              answer: "Schools and banks."
+            }
+          ]
+        },
+        {
+          title: "Lesson 2: Types of Databases",
+          explanation: "Databases can be organised in different ways depending on the needs of an application. Relational databases store information in tables with relationships between them. Document databases store information in document-like structures. Key-value databases organise information using keys and associated values. Graph databases focus on connections between entities. Each type has advantages and limitations. Developers select a database based on the application's data structure, performance needs, scale and security requirements.",
+          keyTerms: {
+            "Relational database": "A database that organises data in related tables.",
+            "Document database": "A database that stores information in document-like records.",
+            "Key-value database": "A database that stores values associated with unique keys.",
+            "Graph database": "A database designed to represent relationships and connections.",
+            "Database model": "The structure used to organise information."
+          },
+          example: "Relational database:\nStudents table\nCourses table\nRegistrations table\n\nDocument database:\n{\n  name: 'Amina',\n  course: 'Computer Engineering'\n}",
+          activity: "Research two database types and write down one possible application for each.",
+          questions: [
+            {
+              question: "What is a relational database?",
+              answer: "A database that stores information in related tables."
+            },
+            {
+              question: "Which database type uses document-like records?",
+              answer: "A document database."
+            }
+          ]
+        },
+        {
+          title: "Lesson 3: Database Tables, Rows and Columns",
+          explanation: "Relational databases organise information using tables. A table contains rows and columns. Each row represents a record, while each column represents a field or attribute. For example, a students table may contain student_id, name, email and course columns. Each student is represented by a separate row. Good table design uses clear names and suitable data types. This structure helps the database store information consistently and makes records easier to retrieve.",
+          keyTerms: {
+            "Table": "A structure that stores related records in rows and columns.",
+            "Row": "A single record in a table.",
+            "Column": "A field that describes one type of information.",
+            "Field": "A named attribute in a database record.",
+            "Data type": "A description of the kind of value a field can store."
+          },
+          example: "Students table:\n\nstudent_id | name  | course\n1          | Amina | Nursing\n2          | Musa  | Economics\n3          | Hassan| Computer Engineering",
+          activity: "Design a table with five columns for student records. Add three example rows using fictional information.",
+          questions: [
+            {
+              question: "What does a row represent?",
+              answer: "A single record."
+            },
+            {
+              question: "What does a column represent?",
+              answer: "A field or attribute."
+            }
+          ]
+        },
+        {
+          title: "Lesson 4: Primary Keys and Foreign Keys",
+          explanation: "Keys help databases identify records and connect related tables. A primary key uniquely identifies each record in a table. It should not contain duplicate values, and it should not be missing. A foreign key is a field that refers to a key in another table and helps establish a relationship. For example, a registrations table may contain student_id to identify which student registered for a particular course. These keys help maintain consistency between related records.",
+          keyTerms: {
+            "Primary key": "A field that uniquely identifies a record in a table.",
+            "Foreign key": "A field that refers to a key in another table.",
+            "Unique": "Different from every other value in the relevant set.",
+            "Relationship": "A connection between records or tables.",
+            "Referential integrity": "Rules that help keep relationships between records valid."
+          },
+          example: "Students table:\nstudent_id (PRIMARY KEY)\nname\nemail\n\nRegistrations table:\nregistration_id (PRIMARY KEY)\nstudent_id (FOREIGN KEY)\ncourse_name",
+          activity: "Draw two related tables named Students and Registrations. Identify a suitable primary key and foreign key for each table.",
+          questions: [
+            {
+              question: "What is a primary key?",
+              answer: "A field that uniquely identifies each record in a table."
+            },
+            {
+              question: "What is the purpose of a foreign key?",
+              answer: "It connects a record to a related record in another table."
+            }
+          ]
+        },
+        {
+          title: "Lesson 5: Introduction to SQL",
+          explanation: "SQL means Structured Query Language. It is widely used to communicate with relational database systems. SQL allows users to create tables, retrieve information, insert records, update existing records and delete records. A query is an instruction sent to a database. SQL commands are commonly grouped into categories such as data definition, data manipulation and data querying. Learning basic SQL helps developers understand how applications work with stored information.",
+          keyTerms: {
+            "SQL": "Structured Query Language.",
+            "Query": "An instruction sent to a database.",
+            "SELECT": "A command used to retrieve information.",
+            "CREATE": "A command used to create database objects.",
+            "INSERT": "A command used to add records.",
+            "UPDATE": "A command used to modify existing records."
+          },
+          example: "SELECT * FROM students;\n\nSELECT name, course\nFROM students;",
+          activity: "Write three SELECT queries that retrieve all student records, only student names and only students registered for a chosen course.",
+          questions: [
+            {
+              question: "What does SQL stand for?",
+              answer: "Structured Query Language."
+            },
+            {
+              question: "Which command retrieves information?",
+              answer: "SELECT."
+            }
+          ]
+        },
+        {
+          title: "Lesson 6: Creating Tables and Inserting Data",
+          explanation: "SQL can create tables and insert new records. The CREATE TABLE statement defines the table name, its columns and their data types. The INSERT INTO statement adds information to a table. Developers should choose suitable data types for each field and define constraints where necessary. For example, a student ID may use an integer, while a student's name may use a text type. Proper table design helps prevent inconsistent or invalid data.",
+          keyTerms: {
+            "CREATE TABLE": "An SQL statement used to create a table.",
+            "INSERT INTO": "An SQL statement used to add records.",
+            "Constraint": "A rule that controls which data is accepted.",
+            "VARCHAR": "A SQL data type used for variable-length text in many databases.",
+            "INTEGER": "A data type used for whole numbers."
+          },
+          example: "CREATE TABLE students (\n  student_id INTEGER PRIMARY KEY,\n  name VARCHAR(100),\n  course VARCHAR(100)\n);\n\nINSERT INTO students (student_id, name, course)\nVALUES (1, 'Amina', 'Nursing');",
+          activity: "Create a table named courses with an ID, course title and faculty column. Write an INSERT statement to add two fictional courses.",
+          questions: [
+            {
+              question: "Which SQL statement creates a table?",
+              answer: "CREATE TABLE."
+            },
+            {
+              question: "Which SQL statement adds a new record?",
+              answer: "INSERT INTO."
+            }
+          ]
+        },
+        {
+          title: "Lesson 7: Retrieving, Updating and Deleting Data",
+          explanation: "Database users need to retrieve and maintain stored information. SELECT retrieves records. The WHERE clause filters results based on a condition. UPDATE changes existing information, while DELETE removes records. These commands should be used carefully, especially UPDATE and DELETE. A condition should be checked before modifying records, and important databases should have suitable backups. In application development, access permissions should also limit who can change information.",
+          keyTerms: {
+            "WHERE": "A clause used to filter database records.",
+            "UPDATE": "A command used to change existing information.",
+            "DELETE": "A command used to remove records.",
+            "Filter": "A condition used to select particular records.",
+            "Backup": "A separate copy of information kept for recovery."
+          },
+          example: "SELECT * FROM students\nWHERE course = 'Nursing';\n\nUPDATE students\nSET course = 'Medicine'\nWHERE student_id = 1;\n\nDELETE FROM students\nWHERE student_id = 3;",
+          activity: "Write SQL examples that retrieve students from one course and update a fictional student's course. Explain why WHERE is important when updating or deleting records.",
+          questions: [
+            {
+              question: "What does WHERE do?",
+              answer: "It filters records according to a condition."
+            },
+            {
+              question: "Why should DELETE be used carefully?",
+              answer: "Because it can permanently remove important records."
+            }
+          ]
+        },
+        {
+          title: "Lesson 8: Database Relationships and Normalisation",
+          explanation: "Database relationships describe how records in different tables are connected. A one-to-one relationship connects one record to one other record. A one-to-many relationship connects one record to several records. A many-to-many relationship allows multiple records on both sides to be connected, often through a junction table. Normalisation is the process of organising relational data to reduce unnecessary duplication and improve consistency. Good database design makes information easier to maintain.",
+          keyTerms: {
+            "One-to-one": "A relationship where one record is associated with one other record.",
+            "One-to-many": "A relationship where one record can be associated with many records.",
+            "Many-to-many": "A relationship where multiple records can be associated with multiple records.",
+            "Junction table": "A table used to represent a many-to-many relationship.",
+            "Normalisation": "Organising database tables to reduce duplication and improve consistency."
+          },
+          example: "One-to-many example:\n\nOne student can have many payment records.\n\nStudents table:\nstudent_id | name\n\nPayments table:\npayment_id | student_id | amount",
+          activity: "Design a simple relationship diagram for Students, Courses and Registrations. Show how a student can register for multiple courses.",
+          questions: [
+            {
+              question: "What is a one-to-many relationship?",
+              answer: "One record can be associated with multiple records in another table."
+            },
+            {
+              question: "What is normalisation?",
+              answer: "Organising database tables to reduce unnecessary duplication and improve consistency."
+            }
+          ]
+        },
+        {
+          title: "Lesson 9: Database Security and Backup",
+          explanation: "Database security protects stored information against unauthorised access, accidental changes and loss. Important practices include using strong authentication, assigning appropriate permissions, encrypting sensitive information, updating software and monitoring access. A backup is a separate copy of data that can help restore information after accidental deletion or system failure. Organisations should create regular backups and test their recovery process. Developers should avoid placing database passwords or private credentials in publicly accessible source code.",
+          keyTerms: {
+            "Authentication": "The process of verifying a user's identity.",
+            "Authorisation": "The process of deciding what an authenticated user is allowed to do.",
+            "Encryption": "Transforming information into a protected form.",
+            "Backup": "A separate copy of information kept for recovery.",
+            "Recovery": "Restoring information or services after a problem."
+          },
+          example: "Basic database protection:\n1. Give users only the permissions they need.\n2. Use secure authentication.\n3. Keep software updated.\n4. Protect sensitive information.\n5. Create and test regular backups.",
+          activity: "Prepare a short database security checklist for a school. Include access permissions, backups, software updates and protection of student information.",
+          questions: [
+            {
+              question: "What is a database backup?",
+              answer: "A separate copy of database information kept for recovery."
+            },
+            {
+              question: "What is authorisation?",
+              answer: "Deciding what an authenticated user is permitted to do."
+            }
+          ]
+        },
+        {
+          title: "Lesson 10: Final Project - Student Registration Database",
+          explanation: "The final project brings together the main concepts of database design. Students will plan a simple registration database containing Students, Courses and Registrations tables. Each table should have an appropriate primary key. The Registrations table should connect students to courses through foreign keys. Students will write SQL statements to create tables, insert fictional records and retrieve information. The project should also include a short explanation of how the information will be protected and backed up. The aim is to demonstrate basic database planning and SQL skills.",
+          keyTerms: {
+            "Database design": "Planning the structure of a database before implementation.",
+            "Schema": "The organised definition of database structures.",
+            "SQL query": "An instruction written in SQL to work with a database.",
+            "Data integrity": "Maintaining accurate and consistent information.",
+            "Recovery plan": "A plan for restoring data after loss or failure."
+          },
+          example: "CREATE TABLE courses (\n  course_id INTEGER PRIMARY KEY,\n  course_name VARCHAR(100)\n);\n\nCREATE TABLE students (\n  student_id INTEGER PRIMARY KEY,\n  student_name VARCHAR(100)\n);\n\nCREATE TABLE registrations (\n  registration_id INTEGER PRIMARY KEY,\n  student_id INTEGER,\n  course_id INTEGER,\n  FOREIGN KEY (student_id) REFERENCES students(student_id),\n  FOREIGN KEY (course_id) REFERENCES courses(course_id)\n);",
+          activity: "Design and create a student registration database with three tables. Add fictional student and course records, connect them through registrations and write a query to display registration information.",
+          questions: [
+            {
+              question: "Which table connects students and courses in this project?",
+              answer: "The Registrations table."
+            },
+            {
+              question: "Why should a database have a backup plan?",
+              answer: "To help restore information if it is lost or damaged."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "What is a database?",
+          answer: "An organised collection of information."
+        },
+        {
+          question: "What does SQL stand for?",
+          answer: "Structured Query Language."
+        },
+        {
+          question: "What is a database table?",
+          answer: "A structure that stores records in rows and columns."
+        },
+        {
+          question: "What is a primary key?",
+          answer: "A field that uniquely identifies a record."
+        },
+        {
+          question: "What is a foreign key?",
+          answer: "A field that refers to a key in another table."
+        },
+        {
+          question: "Which command retrieves data?",
+          answer: "SELECT."
+        },
+        {
+          question: "Which command adds records?",
+          answer: "INSERT INTO."
+        },
+        {
+          question: "What is the purpose of WHERE?",
+          answer: "To filter records using a condition."
+        },
+        {
+          question: "What is database normalisation?",
+          answer: "Organising data to reduce unnecessary duplication and improve consistency."
+        },
+        {
+          question: "Why are database backups important?",
+          answer: "They help restore information after accidental loss or system failure."
+        }
+      ],
+
+      summary: "This course introduces database systems and their role in modern applications. Students learn database types, tables, rows, columns, primary keys, foreign keys, SQL, data manipulation, relationships, normalisation, security and backups. The final project involves designing a student registration database using three related tables."
+    }
+  ],
