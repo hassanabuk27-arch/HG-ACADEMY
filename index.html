@@ -3,413 +3,230 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#071b35">
-<title>HG ACADEMY | Learn Today. Build Tomorrow.</title>
-
+<title>HG ACADEMY</title>
 <style>
-:root{
-  --navy:#071b35;
-  --blue:#123c69;
-  --gold:#e9b949;
-  --light:#f3f6fa;
-  --white:#ffffff;
-  --text:#172337;
-  --muted:#68778b;
-  --green:#168653;
-  --border:#e1e7ef;
-}
 *{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:var(--light);
-  color:var(--text);
-}
-header{
-  background:var(--navy);
-  color:white;
-  padding:17px 5%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:12px;
-}
-.logo{font-size:22px;font-weight:bold}
-.logo span{color:var(--gold)}
-nav{display:flex;gap:7px;flex-wrap:wrap}
-nav button{
-  background:transparent;
-  color:white;
-  border:0;
-  padding:10px;
-  cursor:pointer;
-  border-radius:7px;
-}
-nav button:hover{background:#ffffff20}
-button,.btn{
-  cursor:pointer;
-  border:0;
-  border-radius:8px;
-  padding:12px 17px;
-  background:var(--blue);
-  color:white;
-  font-weight:bold;
-}
-button:hover,.btn:hover{opacity:.9}
-button:disabled{opacity:.5;cursor:not-allowed}
-.gold{background:var(--gold);color:#172337}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6fa;color:#172337}
+header{background:#071b35;color:white;padding:17px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-size:22px;font-weight:bold}.logo span{color:#e9b949}
+nav{display:flex;flex-wrap:wrap;gap:5px}
+button{background:#123c69;color:white;border:0;border-radius:7px;padding:11px 15px;cursor:pointer;margin:3px}
+button:hover{opacity:.85}
+.gold{background:#e9b949;color:#172337}
 .danger{background:#b73535}
-main{max-width:1150px;margin:auto;padding:22px 16px}
-.hero{
-  background:linear-gradient(120deg,#071b35,#164c7e);
-  color:white;
-  padding:48px 25px;
-  border-radius:15px;
-  margin-bottom:25px;
-}
-.hero h1{font-size:35px;margin:0 0 14px}
-.hero p{line-height:1.7;max-width:650px}
-.section{margin:25px 0}
-.section h2{color:var(--navy)}
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:15px;
-}
-.card{
-  background:white;
-  padding:20px;
-  border-radius:12px;
-  border:1px solid var(--border);
-  box-shadow:0 3px 12px #00000008;
-}
-.card h3{margin-top:0;color:var(--navy)}
-.card p{color:var(--muted);line-height:1.6}
-.tag{
-  display:inline-block;
-  padding:5px 9px;
-  background:#e8eff8;
-  border-radius:20px;
-  font-size:12px;
-  margin:3px;
-}
+main{max-width:1100px;margin:auto;padding:20px 14px}
+.hero{background:linear-gradient(120deg,#071b35,#164c7e);color:white;padding:40px 23px;border-radius:13px}
+.hero h1{font-size:34px}
+.page.hidden{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card,.content{background:white;padding:20px;border-radius:11px;margin:12px 0;border:1px solid #e1e7ef}
+.card h3{color:#071b35}
+.tag{display:inline-block;background:#e8eff8;padding:5px 9px;border-radius:20px;font-size:12px;margin:3px}
 .free{background:#e1f5e9;color:#147341}
 .paid{background:#fff1d4;color:#805500}
-input,select,textarea{
-  width:100%;
-  padding:13px;
-  margin:7px 0 13px;
-  border:1px solid var(--border);
-  border-radius:8px;
-  font-size:15px;
-}
-label{font-weight:bold;font-size:14px}
-.formbox{
-  max-width:480px;
-  margin:20px auto;
-  background:white;
-  padding:25px;
-  border-radius:12px;
-}
-.hidden{display:none!important}
-.muted{color:var(--muted)}
-.stat{
-  background:white;
-  padding:20px;
-  border-radius:10px;
-  border-left:4px solid var(--gold);
-}
-.stat strong{font-size:25px;color:var(--navy)}
-.lesson{
-  background:white;
-  border:1px solid var(--border);
-  border-radius:10px;
-  padding:16px;
-  margin:12px 0;
-}
-.lesson.active{border:2px solid var(--gold)}
-.lesson button{margin-top:8px}
-.progress{
-  height:10px;
-  background:#e4eaf1;
-  border-radius:20px;
-  overflow:hidden;
-}
-.progress div{
-  height:100%;
-  background:var(--green);
-  width:0;
-}
-.contentbox{
-  background:white;
-  padding:23px;
-  border-radius:12px;
-  line-height:1.8;
-  margin:15px 0;
-}
-footer{
-  text-align:center;
-  background:var(--navy);
-  color:white;
-  padding:25px;
-  margin-top:40px;
-}
-.small{font-size:13px;color:var(--muted)}
+input,select{width:100%;padding:12px;margin:7px 0 13px;border:1px solid #dce3ec;border-radius:7px}
+label{font-size:14px;font-weight:bold}
+.formbox{max-width:480px;margin:20px auto;background:white;padding:22px;border-radius:12px}
+.muted,.small{color:#68778b}.small{font-size:12px}
+.progress{height:10px;background:#e4eaf1;border-radius:20px;overflow:hidden}
+.progress div{height:100%;background:#168653}
+.lesson{background:white;padding:15px;border:1px solid #e1e7ef;border-radius:9px;margin:10px 0}
+footer{text-align:center;background:#071b35;color:white;padding:25px;margin-top:35px}
 a{color:#155c9b}
-@media(max-width:600px){
-  .hero h1{font-size:27px}
-  header{justify-content:center}
-  nav{justify-content:center}
-}
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">HG <span>ACADEMY</span></div>
-  <nav>
-    <button onclick="showPage('home')">Home</button>
-    <button onclick="showPage('courses')">Courses</button>
-    <button onclick="showPage('mycourses')">My Courses</button>
-    <button onclick="showPage('dashboard')">Dashboard</button>
-    <button onclick="showPage('account')">Account</button>
-  </nav>
+ <div class="logo">HG <span>ACADEMY</span></div>
+ <nav>
+  <button onclick="showPage('home')">Home</button>
+  <button onclick="showPage('courses')">Courses</button>
+  <button onclick="showPage('mycourses')">My Courses</button>
+  <button onclick="showPage('dashboard')">Dashboard</button>
+  <button onclick="showPage('account')">Account</button>
+ </nav>
 </header>
 
 <main>
-
 <section id="home" class="page">
-  <div class="hero">
-    <h1>Learn Today. Build Tomorrow.</h1>
-    <p>
-      Welcome to HG ACADEMY — an online learning institution
-      designed to help students gain knowledge, develop practical
-      skills and prepare for future opportunities.
-    </p>
-    <button class="gold" onclick="showPage('courses')">Explore Courses</button>
-    <button onclick="showPage('account')">Join HG Academy</button>
-  </div>
-
-  <div class="section">
-    <h2>Our Faculties</h2>
-    <div id="facultyHome" class="grid"></div>
-  </div>
-
-  <div class="section">
-    <h2>Our Learning Philosophy</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Academic Learning</h3>
-        <p>Build knowledge through organized lessons and learning materials.</p>
-      </div>
-      <div class="card">
-        <h3>Practical Skills</h3>
-        <p>Develop useful skills through supervised activities and projects.</p>
-      </div>
-      <div class="card">
-        <h3>Innovation Hub</h3>
-        <p>Explore ideas, creativity and entrepreneurship.</p>
-      </div>
-      <div class="card">
-        <h3>Marketplace</h3>
-        <p>A future space for students to showcase their products and services.</p>
-      </div>
-    </div>
-  </div>
+ <div class="hero">
+  <h1>Learn Today. Build Tomorrow.</h1>
+  <p>Welcome to HG ACADEMY. Learn, develop practical skills, create and grow.</p>
+  <button class="gold" onclick="showPage('courses')">Explore Courses</button>
+  <button onclick="showPage('account')">Join HG Academy</button>
+ </div>
+ <h2>Our Faculties</h2>
+ <div id="facultyHome" class="grid"></div>
+ <h2>Our Philosophy</h2>
+ <div class="grid">
+  <div class="card"><h3>Academic Learning</h3><p>Organized educational lessons.</p></div>
+  <div class="card"><h3>Practical Skills</h3><p>Develop useful skills through supervised learning.</p></div>
+  <div class="card"><h3>Innovation Hub</h3><p>Creativity and entrepreneurship.</p></div>
+  <div class="card"><h3>Marketplace</h3><p>Showcase student projects and services.</p></div>
+ </div>
 </section>
 
 <section id="courses" class="page hidden">
-  <h2>Course Catalogue</h2>
-  <p class="muted">Choose a faculty and explore available courses.</p>
-  <select id="facultyFilter" onchange="renderCourses()">
-    <option value="all">All Faculties</option>
-  </select>
-  <select id="priceFilter" onchange="renderCourses()">
-    <option value="all">All Courses</option>
-    <option value="free">Free Courses</option>
-    <option value="paid">Paid Courses</option>
-  </select>
-  <div id="courseList" class="grid"></div>
+ <h2>Course Catalogue</h2>
+ <select id="facultyFilter" onchange="renderCourses()"></select>
+ <select id="priceFilter" onchange="renderCourses()">
+  <option value="all">All Courses</option>
+  <option value="free">Free Courses</option>
+  <option value="paid">Paid Courses</option>
+ </select>
+ <div id="courseList" class="grid"></div>
 </section>
 
 <section id="details" class="page hidden">
-  <button onclick="showPage('courses')">← Back to Courses</button>
-  <div id="courseDetails" class="contentbox"></div>
+ <button onclick="showPage('courses')">← Back</button>
+ <div id="courseDetails" class="content"></div>
 </section>
 
 <section id="mycourses" class="page hidden">
-  <h2>My Courses</h2>
-  <p class="muted">Courses you have successfully enrolled in.</p>
-  <div id="myCourseList" class="grid"></div>
+ <h2>My Courses</h2>
+ <div id="myCourseList" class="grid"></div>
 </section>
 
 <section id="learning" class="page hidden">
-  <button onclick="showPage('mycourses')">← My Courses</button>
-  <div id="learningArea"></div>
-</section>
-
-<section id="dashboard" class="page hidden">
-  <h2>Student Dashboard</h2>
-  <div id="dashboardArea"></div>
-</section>
-
-<section id="account" class="page hidden">
-  <div id="accountArea"></div>
+ <button onclick="showPage('mycourses')">← My Courses</button>
+ <div id="learningArea"></div>
 </section>
 
 <section id="quiz" class="page hidden">
-  <button onclick="showPage('learning')">← Back to Learning</button>
-  <div id="quizArea"></div>
+ <button onclick="showPage('learning')">← Back to Lessons</button>
+ <div id="quizArea"></div>
+</section>
+
+<section id="dashboard" class="page hidden">
+ <h2>Student Dashboard</h2>
+ <div id="dashboardArea"></div>
+</section>
+
+<section id="account" class="page hidden">
+ <div id="accountArea"></div>
 </section>
 
 <section id="certificate" class="page hidden">
-  <h2>My Certificates</h2>
-  <div id="certificateArea"></div>
+ <h2>My Certificates</h2>
+ <div id="certificateArea"></div>
 </section>
 
 <section id="innovation" class="page hidden">
-  <h2>Innovation & Entrepreneurship Hub</h2>
-  <div class="contentbox">
-    <p>Welcome to the HG ACADEMY Innovation Hub.</p>
-    <p>Students will be able to develop ideas, share projects and learn about entrepreneurship.</p>
-    <p class="muted">Project submission and mentor features will be connected in a later update.</p>
-  </div>
+ <h2>Innovation & Entrepreneurship Hub</h2>
+ <div class="content">
+  <p>A space for students to develop ideas and projects.</p>
+  <p class="muted">Project submission and mentor tools will be added in a later update.</p>
+ </div>
 </section>
 
 <section id="marketplace" class="page hidden">
-  <h2>HG ACADEMY Marketplace</h2>
-  <div class="contentbox">
-    <p>A future marketplace where students can showcase their products and services.</p>
-    <p class="muted">Seller accounts, product listings and transactions are not yet enabled.</p>
-  </div>
+ <h2>HG ACADEMY Marketplace</h2>
+ <div class="content">
+  <p>A future space for students to showcase products and services.</p>
+  <p class="muted">Seller accounts and transactions are not yet enabled.</p>
+ </div>
 </section>
-
 </main>
 
 <footer>
-  <h3>HG ACADEMY</h3>
-  <p>Learn Today. Build Tomorrow.</p>
-  <p>Learn • Create • Grow</p>
-  <small>© 2026 HG ACADEMY. All rights reserved.</small>
+ <h3>HG ACADEMY</h3>
+ <p>Learn Today. Build Tomorrow.</p>
+ <p>Learn • Create • Grow</p>
+ <small>© 2026 HG ACADEMY</small>
 </footer>
 
 <script type="module">
-
 import {initializeApp}
 from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
 
 import {
-  getAuth,
-  createUserWithEmailAndPassword,
-  signInWithEmailAndPassword,
-  signOut,
-  onAuthStateChanged
+ getAuth,createUserWithEmailAndPassword,
+ signInWithEmailAndPassword,signOut,onAuthStateChanged
 } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
 
 import {
-  getFirestore,
-  doc,
-  setDoc,
-  getDoc,
-  getDocs,
-  collection,
-  query,
-  where,
-  serverTimestamp
+ getFirestore,doc,setDoc,getDoc,getDocs,
+ collection,query,where,serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
 
-const firebaseConfig = {
-  apiKey: "AIzaSyBm0ROr9cdTdlfpIeB459fZVVGNbwkGBd4",
-  authDomain: "hg-academy-49add.firebaseapp.com",
-  projectId: "hg-academy-49add",
-  storageBucket: "hg-academy-49add.firebasestorage.app",
-  messagingSenderId: "831617686785",
-  appId: "1:831617686785:web:c252d11b14f59dd9a44f00",
-  measurementId: "G-GY6V6PHGNM"
+const firebaseConfig={
+ apiKey:"AIzaSyBm0RO9cdTdlfpIeB459fZVVGNbwkGBd4",
+ authDomain:"hg-academy-49add.firebaseapp.com",
+ projectId:"hg-academy-49add",
+ storageBucket:"hg-academy-49add.firebasestorage.app",
+ messagingSenderId:"831617686785",
+ appId:"1:831617686785:web:c252d11b14f59dd9a44f00",
+ measurementId:"G-GY6V6PHGNM"
 };
 
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const db = getFirestore(app);
+const app=initializeApp(firebaseConfig);
+const auth=getAuth(app);
+const db=getFirestore(app);
 
-const faculties = [
- "Computer Engineering",
- "Fisheries",
- "Agriculture",
- "Nursing",
- "Medicine",
- "Pharmacy",
- "Economics"
+const faculties=[
+ "Computer Engineering","Fisheries","Agriculture",
+ "Nursing","Medicine","Pharmacy","Economics"
 ];
 
-const courses = [
+const rawCourses=[
 ["Computer Fundamentals","Computer Engineering","free"],
 ["Computer Hardware","Computer Engineering","paid"],
 ["HTML and CSS","Computer Engineering","free"],
 ["JavaScript Programming","Computer Engineering","paid"],
 ["Networking Fundamentals","Computer Engineering","paid"],
 ["Software Engineering","Computer Engineering","paid"],
-
 ["Introduction to Fisheries","Fisheries","free"],
 ["Fish Farming","Fisheries","paid"],
 ["Aquaculture","Fisheries","paid"],
 ["Fish Processing","Fisheries","paid"],
 ["Fisheries Management","Fisheries","free"],
-
 ["Introduction to Agriculture","Agriculture","free"],
 ["Crop Production","Agriculture","paid"],
 ["Animal Husbandry","Agriculture","paid"],
 ["Soil Science","Agriculture","paid"],
 ["Irrigation Management","Agriculture","paid"],
 ["Agribusiness","Agriculture","free"],
-
 ["Introduction to Nursing","Nursing","free"],
 ["Human Anatomy Fundamentals","Nursing","free"],
 ["Human Physiology","Nursing","paid"],
 ["Patient Care Principles","Nursing","paid"],
 ["Community Health Education","Nursing","free"],
-
 ["Introduction to Medical Sciences","Medicine","free"],
 ["Human Anatomy","Medicine","paid"],
 ["Human Physiology","Medicine","paid"],
 ["Public Health","Medicine","free"],
 ["Medical Research Fundamentals","Medicine","paid"],
-
 ["Introduction to Pharmacy","Pharmacy","free"],
 ["Pharmaceutical Sciences","Pharmacy","paid"],
 ["Pharmacology Fundamentals","Pharmacy","paid"],
 ["Drug Safety Education","Pharmacy","free"],
 ["Pharmacy Management","Pharmacy","paid"],
-
 ["Introduction to Economics","Economics","free"],
 ["Microeconomics","Economics","paid"],
 ["Macroeconomics","Economics","paid"],
 ["Business Economics","Economics","free"],
 ["Development Economics","Economics","paid"]
-].map((c,i)=>({
- id:"course-"+i,
- name:c[0],
- faculty:c[1],
- type:c[2],
+];
+
+const courses=rawCourses.map((c,i)=>({
+ id:"course-"+i,name:c[0],faculty:c[1],type:c[2],
  duration:"4 Weeks"
 }));
 
 let currentUser=null;
-let currentProfile=null;
+let profile=null;
 let enrolled=[];
 let activeCourse=null;
 let activeLesson=0;
-let activeQuizCourse=null;
 
 const $=id=>document.getElementById(id);
 
-function escapeHTML(value=""){
- return String(value).replace(/[&<>"']/g,c=>({
-  "&":"&amp;","<":"&lt;",">":"&gt;",
-  '"':"&quot;","'":"&#39;"
+function safe(v){
+ return String(v??"").replace(/[&<>"']/g,c=>({
+ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
  }[c]));
 }
 
@@ -417,25 +234,21 @@ window.showPage=function(id){
  document.querySelectorAll(".page").forEach(p=>p.classList.add("hidden"));
  $(id).classList.remove("hidden");
  window.scrollTo(0,0);
-
- if(id==="mycourses") loadMyCourses();
- if(id==="dashboard") loadDashboard();
- if(id==="account") renderAccount();
- if(id==="certificate") loadCertificates();
+ if(id==="mycourses")loadMyCourses();
+ if(id==="dashboard")loadDashboard();
+ if(id==="account")renderAccount();
+ if(id==="certificate")loadCertificates();
 };
 
-function renderFaculties(){
+function initFaculties(){
  $("facultyHome").innerHTML=faculties.map(f=>`
-  <div class="card">
-   <h3>${escapeHTML(f)}</h3>
-   <p>Explore courses and learning opportunities.</p>
-   <button onclick="filterFaculty('${f}')">Explore Faculty</button>
-  </div>
- `).join("");
+ <div class="card"><h3>${safe(f)}</h3>
+ <p>Explore learning opportunities.</p>
+ <button onclick="filterFaculty('${f}')">Explore</button></div>`).join("");
 
  $("facultyFilter").innerHTML=
  '<option value="all">All Faculties</option>'+
- faculties.map(f=>`<option value="${f}">${escapeHTML(f)}</option>`).join("");
+ faculties.map(f=>`<option value="${safe(f)}">${safe(f)}</option>`).join("");
 }
 
 window.filterFaculty=function(f){
@@ -445,53 +258,46 @@ window.filterFaculty=function(f){
 };
 
 window.renderCourses=function(){
- const faculty=$("facultyFilter").value;
- const price=$("priceFilter").value;
-
- const filtered=courses.filter(c=>
-  (faculty==="all"||c.faculty===faculty)&&
-  (price==="all"||c.type===price)
+ const f=$("facultyFilter").value;
+ const p=$("priceFilter").value;
+ const list=courses.filter(c=>
+  (f==="all"||c.faculty===f)&&
+  (p==="all"||c.type===p)
  );
-
- $("courseList").innerHTML=filtered.map(c=>`
-  <div class="card">
-   <span class="tag">${escapeHTML(c.faculty)}</span>
-   <span class="tag ${c.type}">${c.type==="free"?"FREE":"PAID"}</span>
-   <h3>${escapeHTML(c.name)}</h3>
-   <p>Duration: ${c.duration}</p>
-   <button onclick="viewCourse('${c.id}')">View Course</button>
-  </div>
- `).join("");
+ $("courseList").innerHTML=list.map(c=>`
+ <div class="card">
+ <span class="tag">${safe(c.faculty)}</span>
+ <span class="tag ${c.type}">${c.type==="free"?"FREE":"PAID"}</span>
+ <h3>${safe(c.name)}</h3>
+ <p>Duration: ${c.duration}</p>
+ <button onclick="viewCourse('${c.id}')">View Course</button>
+ </div>`).join("");
 };
 
 window.viewCourse=function(id){
  const c=courses.find(x=>x.id===id);
  if(!c)return;
-
- const already=enrolled.some(x=>x.courseId===id);
-
+ const exists=enrolled.some(x=>x.courseId===id);
  $("courseDetails").innerHTML=`
-  <span class="tag">${escapeHTML(c.faculty)}</span>
-  <h2>${escapeHTML(c.name)}</h2>
-  <p>Course duration: ${c.duration}</p>
-  <p>Course type: ${c.type==="free"?"Free Course":"Paid Course"}</p>
-  <hr>
-  <h3>About this Course</h3>
-  <p>This course is part of the ${escapeHTML(c.faculty)} faculty at HG ACADEMY.</p>
-  <p>Lessons, learning activities and assessments will be provided as course content is developed.</p>
-  <p class="small">Educational course outline. Actual teaching materials must be added and reviewed before delivery.</p>
-  ${
-   already?
-   `<button onclick="openLearning('${c.id}')">Continue Learning</button>`:
-   c.type==="free"?
-   `<button onclick="enroll('${c.id}')">Enroll Now — Free</button>`:
-   `<button disabled>Paid Enrollment — Coming Soon</button>
-    <p class="small">Payment is not yet enabled. Do not send money through this page.</p>`
-  }
- `;
+ <h2>${safe(c.name)}</h2>
+ <p>Faculty: ${safe(c.faculty)}</p>
+ <p>Duration: ${c.duration}</p>
+ <p>Type: ${c.type==="free"?"Free":"Paid"}</p>
+ <hr>
+ <h3>About this course</h3>
+ <p>This course introduces students to ${safe(c.name)}.</p>
+ <p class="small">Full instructor-reviewed materials will be added to this course.</p>
+ ${exists?
+ `<button onclick="openLearning('${id}')">Continue Learning</button>`:
+ c.type==="free"?
+ `<button onclick="enroll('${id}')">Enroll Now — Free</button>`:
+ `<button disabled>Paid Enrollment Coming Soon</button>
+ <p class="small">Payment is not enabled yet. Do not send money through this page.</p>`
+ }`;
  showPage("details");
 };
 
+/* SAFE ENROLLMENT: CHECK FIRST, THEN CREATE */
 window.enroll=async function(id){
  if(!currentUser){
   alert("Please login before enrolling.");
@@ -499,71 +305,79 @@ window.enroll=async function(id){
   return;
  }
 
- const c=courses.find(x=>x.id===id);
- if(!c)return;
+ const course=courses.find(c=>c.id===id);
+ if(!course)return;
 
- if(c.type==="paid"){
-  alert("Paid enrollment is not yet available.");
+ if(course.type!=="free"){
+  alert("Paid enrollment is not enabled yet.");
   return;
  }
 
+ const enrollmentId=currentUser.uid+"_"+course.id;
+ const enrollmentRef=doc(db,"enrollments",enrollmentId);
+
  try{
-  const enrollmentId=currentUser.uid+"_"+id;
-  await setDoc(doc(db,"enrollments",enrollmentId),{
+  const existing=await getDoc(enrollmentRef);
+
+  if(existing.exists()){
+   alert("You are already enrolled in this course.");
+   await loadMyCourses();
+   showPage("mycourses");
+   return;
+  }
+
+  await setDoc(enrollmentRef,{
    studentId:currentUser.uid,
-   courseId:c.id,
-   courseName:c.name,
+   courseId:course.id,
+   courseName:course.name,
    createdAt:serverTimestamp()
   });
 
   alert("Enrollment successful!");
   await loadMyCourses();
   showPage("mycourses");
- }catch(e){
-  console.error(e);
-  alert("Enrollment error: "+e.message);
+
+ }catch(error){
+  console.error("Enrollment error:",error);
+  if(error.code==="permission-denied"){
+   alert("Firebase permission denied. Please check Firestore Rules.");
+  }else{
+   alert("Enrollment error: "+error.message);
+  }
  }
 };
 
 async function loadMyCourses(){
  if(!currentUser){
-  $("myCourseList").innerHTML="<p>Please login to see your courses.</p>";
+  enrolled=[];
+  $("myCourseList").innerHTML="<p>Please login to view your courses.</p>";
   return;
  }
 
  try{
-  const q=query(
-   collection(db,"enrollments"),
-   where("studentId","==",currentUser.uid)
-  );
-
+  const q=query(collection(db,"enrollments"),
+   where("studentId","==",currentUser.uid));
   const snap=await getDocs(q);
   enrolled=snap.docs.map(d=>d.data());
 
   if(!enrolled.length){
-   $("myCourseList").innerHTML="<div class='card'>You have not enrolled in a course yet.</div>";
+   $("myCourseList").innerHTML="<p>No enrolled courses yet.</p>";
    return;
   }
 
   $("myCourseList").innerHTML=enrolled.map(e=>{
-   const c=courses.find(x=>x.id===e.courseId);
    const progress=getProgress(e.courseId);
-
-   return `
-    <div class="card">
-     <span class="tag free">ENROLLED</span>
-     <h3>${escapeHTML(e.courseName)}</h3>
-     <p>Learning progress: ${progress}%</p>
-     <div class="progress"><div style="width:${progress}%"></div></div>
-     <br>
-     <button onclick="openLearning('${escapeHTML(e.courseId)}')">Start Learning</button>
-    </div>
-   `;
+   return `<div class="card">
+   <span class="tag free">ENROLLED</span>
+   <h3>${safe(e.courseName)}</h3>
+   <p>Progress: ${progress}%</p>
+   <div class="progress"><div style="width:${progress}%"></div></div>
+   <br><button onclick="openLearning('${safe(e.courseId)}')">Start Learning</button>
+   </div>`;
   }).join("");
-
- }catch(e){
-  console.error(e);
-  $("myCourseList").innerHTML="<p>Unable to load courses: "+escapeHTML(e.message)+"</p>";
+ }catch(error){
+  console.error(error);
+  $("myCourseList").innerHTML="<p>Error loading courses: "+safe(error.message)+"</p>";
  }
 }
 
@@ -575,38 +389,30 @@ function getLessons(c){
     body:`<h3>What is a Computer?</h3>
     <p>A computer is an electronic device that accepts data, processes it, stores information and produces output.</p>
     <h3>Four Basic Functions</h3>
-    <ol>
-     <li>Input: receiving data.</li>
-     <li>Processing: working on the data.</li>
-     <li>Output: presenting the result.</li>
-     <li>Storage: keeping information for future use.</li>
-    </ol>
+    <ol><li>Input: receiving data.</li>
+    <li>Processing: working on data.</li>
+    <li>Output: presenting results.</li>
+    <li>Storage: keeping information.</li></ol>
     <h3>Examples</h3>
-    <p>Desktop computers, laptops, tablets and smartphones are examples of computing devices.</p>
-    <h3>Learning Activity</h3>
-    <p>Identify three computing devices you use in everyday life and explain what each one does.</p>`
+    <p>Desktop computers, laptops, tablets and smartphones.</p>
+    <p><b>Activity:</b> Identify three computing devices and explain their uses.</p>`
    },
    {
     title:"Lesson 2: Hardware and Software",
     body:`<h3>Computer Hardware</h3>
-    <p>Hardware refers to the physical parts of a computer that can be seen and touched.</p>
-    <p>Examples include the keyboard, monitor, mouse and system unit.</p>
+    <p>Hardware means the physical parts of a computer, such as the keyboard, monitor and mouse.</p>
     <h3>Computer Software</h3>
-    <p>Software consists of instructions and programs that tell a computer what to do.</p>
-    <p>Examples include operating systems, browsers and word processors.</p>
-    <h3>Remember</h3>
-    <p>Hardware is the physical equipment. Software provides the instructions.</p>`
+    <p>Software consists of programs and instructions that tell a computer what to do.</p>
+    <p>Examples include operating systems, browsers and word processors.</p>`
    },
    {
     title:"Lesson 3: Input, Processing and Output",
     body:`<h3>Input Devices</h3>
-    <p>Input devices help users send information to a computer. Examples include a keyboard, mouse and microphone.</p>
+    <p>Keyboard, mouse and microphone are examples of input devices.</p>
     <h3>Processing</h3>
-    <p>The computer processes the information using its processor and other components.</p>
+    <p>The computer works on data using its processor.</p>
     <h3>Output Devices</h3>
-    <p>Output devices present results. Examples include monitors, speakers and printers.</p>
-    <h3>Activity</h3>
-    <p>Describe how a computer processes a document typed using a keyboard.</p>`
+    <p>Monitors, speakers and printers present results.</p>`
    }
   ];
  }
@@ -614,45 +420,34 @@ function getLessons(c){
  return [
   {
    title:"Lesson 1: Introduction",
-   body:`<h3>Introduction to ${escapeHTML(c.name)}</h3>
-   <p>This is the introductory unit for ${escapeHTML(c.name)} in the ${escapeHTML(c.faculty)} faculty.</p>
-   <p>In this unit, students should become familiar with the subject, its basic vocabulary and its importance.</p>
+   body:`<h3>Introduction to ${safe(c.name)}</h3>
+   <p>This introductory unit explains the subject and its importance.</p>
    <h3>Learning Objectives</h3>
-   <ul>
-    <li>Understand the meaning and scope of the subject.</li>
-    <li>Identify important concepts.</li>
-    <li>Explain why the subject is useful.</li>
-   </ul>
-   <p class="small">This is a starter lesson. The full teaching material must be prepared and reviewed by an instructor.</p>`
+   <ul><li>Understand basic terminology.</li>
+   <li>Identify important concepts.</li>
+   <li>Explain why the subject is useful.</li></ul>
+   <p class="small">This is starter content. An instructor must provide and review the full lesson.</p>`
   },
   {
    title:"Lesson 2: Core Concepts",
-   body:`<h3>Core Concepts of ${escapeHTML(c.name)}</h3>
-   <p>This unit introduces the main ideas and terminology students need to understand before studying advanced topics.</p>
-   <ul>
-    <li>Key definitions.</li>
-    <li>Important principles.</li>
-    <li>Examples and applications.</li>
-   </ul>
-   <p class="small">Instructor-reviewed course content is still required for this lesson.</p>`
+   body:`<h3>Core Concepts</h3>
+   <p>Learn the key definitions, principles and examples connected to ${safe(c.name)}.</p>
+   <p class="small">Instructor-reviewed material is required for the complete lesson.</p>`
   },
   {
-   title:"Lesson 3: Review and Application",
+   title:"Lesson 3: Review",
    body:`<h3>Review and Application</h3>
-   <p>This unit helps students review the ideas introduced in the course.</p>
-   <p>Students should summarize important concepts and complete learning activities provided by their instructor.</p>
-   <p class="small">This is a starter outline, not a substitute for complete course teaching materials.</p>`
+   <p>Review the ideas introduced in this course and complete the activities provided by your instructor.</p>`
   }
  ];
 }
 
 function progressKey(id){
- return "hg_progress_"+(currentUser?.uid||"guest")+"_"+id;
+ return "hg_progress_"+currentUser.uid+"_"+id;
 }
-
 function getProgress(id){
- const data=JSON.parse(localStorage.getItem(progressKey(id))||"[]");
- return Math.round((data.length/3)*100);
+ const done=JSON.parse(localStorage.getItem(progressKey(id))||"[]");
+ return Math.round(done.length/3*100);
 }
 
 window.openLearning=function(id){
@@ -661,12 +456,10 @@ window.openLearning=function(id){
   showPage("account");
   return;
  }
-
  if(!enrolled.some(e=>e.courseId===id)){
-  alert("You must enroll in this course first.");
+  alert("You must enroll first.");
   return;
  }
-
  activeCourse=courses.find(c=>c.id===id);
  activeLesson=0;
  renderLearning();
@@ -675,42 +468,27 @@ window.openLearning=function(id){
 
 function renderLearning(){
  const lessons=getLessons(activeCourse);
- const completed=JSON.parse(localStorage.getItem(progressKey(activeCourse.id))||"[]");
+ const done=JSON.parse(localStorage.getItem(progressKey(activeCourse.id))||"[]");
 
  $("learningArea").innerHTML=`
-  <h2>${escapeHTML(activeCourse.name)}</h2>
-  <p class="muted">${escapeHTML(activeCourse.faculty)}</p>
-
-  <div class="card">
-   <h3>Your Progress</h3>
-   <p>${completed.length} of ${lessons.length} lessons completed</p>
-   <div class="progress"><div style="width:${completed.length/lessons.length*100}%"></div></div>
-  </div>
-
-  <div class="section">
-   <h3>Course Lessons</h3>
-   ${lessons.map((l,i)=>`
-    <div class="lesson ${i===activeLesson?"active":""}">
-     <strong>${i+1}. ${escapeHTML(l.title)}</strong>
-     <p class="small">${completed.includes(i)?"✓ Completed":"Not completed"}</p>
-     <button onclick="selectLesson(${i})">Open Lesson</button>
-    </div>
-   `).join("")}
-  </div>
-
-  <div id="lessonContent" class="contentbox"></div>
-
-  <div class="card">
-   <h3>Learning Resources</h3>
-   <p>Video and PDF materials will appear here when an instructor adds verified course resources.</p>
-   <p class="small">No video or PDF is attached to this starter version yet.</p>
-  </div>
-
-  <br>
-  <button onclick="openQuiz('${activeCourse.id}')">Take Course Quiz</button>
-  <button onclick="showPage('mycourses')">Back to My Courses</button>
+ <h2>${safe(activeCourse.name)}</h2>
+ <p>Progress: ${done.length} of ${lessons.length} lessons</p>
+ <div class="progress"><div style="width:${done.length/lessons.length*100}%"></div></div>
+ <h3>Course Lessons</h3>
+ ${lessons.map((l,i)=>`
+  <div class="lesson">
+   <b>${i+1}. ${safe(l.title)}</b>
+   <p class="small">${done.includes(i)?"✓ Completed":"Not completed"}</p>
+   <button onclick="selectLesson(${i})">Open Lesson</button>
+  </div>`).join("")}
+ <div id="lessonContent" class="content"></div>
+ <div class="content">
+  <h3>Video and PDF Resources</h3>
+  <p>Instructor video and PDF materials will appear here when added.</p>
+  <p class="small">No external video or PDF has been uploaded yet.</p>
+ </div>
+ <button onclick="openQuiz('${activeCourse.id}')">Take Practice Quiz</button>
  `;
-
  displayLesson();
 }
 
@@ -720,114 +498,79 @@ window.selectLesson=function(i){
 };
 
 function displayLesson(){
- const lessons=getLessons(activeCourse);
- const l=lessons[activeLesson];
-
+ const lesson=getLessons(activeCourse)[activeLesson];
  $("lessonContent").innerHTML=`
-  <h2>${escapeHTML(l.title)}</h2>
-  ${l.body}
-  <hr>
-  <button onclick="completeLesson()">Mark Lesson as Complete</button>
- `;
+ <h2>${safe(lesson.title)}</h2>
+ ${lesson.body}
+ <button onclick="completeLesson()">Mark as Complete</button>`;
 }
 
 window.completeLesson=function(){
  const key=progressKey(activeCourse.id);
- const completed=JSON.parse(localStorage.getItem(key)||"[]");
-
- if(!completed.includes(activeLesson)){
-  completed.push(activeLesson);
-  localStorage.setItem(key,JSON.stringify(completed));
- }
-
- if(completed.length===getLessons(activeCourse).length){
-  alert("Congratulations! You have completed all starter lessons. Take the quiz to check your understanding.");
- }else{
-  alert("Lesson marked as complete!");
- }
-
+ const done=JSON.parse(localStorage.getItem(key)||"[]");
+ if(!done.includes(activeLesson))done.push(activeLesson);
+ localStorage.setItem(key,JSON.stringify(done));
+ alert("Lesson progress saved on this device.");
  renderLearning();
 };
 
 window.openQuiz=function(id){
- activeQuizCourse=courses.find(c=>c.id===id);
-
+ activeCourse=courses.find(c=>c.id===id);
  $("quizArea").innerHTML=`
-  <h2>${escapeHTML(activeQuizCourse.name)} — Quiz</h2>
-  <p>Answer these questions to review your learning.</p>
-
-  <form id="quizForm">
-   <div class="card">
-    <p><strong>1. What is the main purpose of a learning activity?</strong></p>
-    <label><input type="radio" name="q1" value="a" required> To practice and apply knowledge</label><br>
-    <label><input type="radio" name="q1" value="b"> To avoid learning</label><br>
-    <label><input type="radio" name="q1" value="c"> To replace every lesson</label>
-   </div>
-
-   <div class="card">
-    <p><strong>2. What should a student do when a topic is unclear?</strong></p>
-    <label><input type="radio" name="q2" value="a" required> Ignore it</label><br>
-    <label><input type="radio" name="q2" value="b"> Review the material and ask an instructor</label><br>
-    <label><input type="radio" name="q2" value="c"> Skip the whole course</label>
-   </div>
-
-   <div class="card">
-    <p><strong>3. What is the purpose of assessment?</strong></p>
-    <label><input type="radio" name="q3" value="a" required> To measure understanding</label><br>
-    <label><input type="radio" name="q3" value="b"> To decorate a profile</label><br>
-    <label><input type="radio" name="q3" value="c"> To replace teaching</label>
-   </div>
-
-   <br>
-   <button type="submit">Submit Quiz</button>
-  </form>
-  <div id="quizResult"></div>
- `;
+ <h2>${safe(activeCourse.name)} — Practice Quiz</h2>
+ <form id="quizForm">
+  <div class="card">
+   <p>1. What is the purpose of a learning activity?</p>
+   <label><input type="radio" name="q1" value="a" required> Practise and apply knowledge</label><br>
+   <label><input type="radio" name="q1" value="b"> Avoid learning</label>
+  </div>
+  <div class="card">
+   <p>2. What should you do when a topic is unclear?</p>
+   <label><input type="radio" name="q2" value="a" required> Ignore it</label><br>
+   <label><input type="radio" name="q2" value="b"> Review and ask an instructor</label>
+  </div>
+  <div class="card">
+   <p>3. What is assessment used for?</p>
+   <label><input type="radio" name="q3" value="a" required> Measure understanding</label><br>
+   <label><input type="radio" name="q3" value="b"> Replace teaching</label>
+  </div>
+  <button type="submit">Submit Quiz</button>
+ </form>
+ <div id="quizResult"></div>`;
 
  $("quizForm").addEventListener("submit",e=>{
   e.preventDefault();
-  const fd=new FormData(e.target);
+  const f=new FormData(e.target);
   let score=0;
-  if(fd.get("q1")==="a")score++;
-  if(fd.get("q2")==="b")score++;
-  if(fd.get("q3")==="a")score++;
-
+  if(f.get("q1")==="a")score++;
+  if(f.get("q2")==="b")score++;
+  if(f.get("q3")==="a")score++;
   $("quizResult").innerHTML=`
-   <div class="contentbox">
-    <h3>Your Result: ${score}/3</h3>
-    <p>${score===3?"Excellent work!":"Keep studying and try again."}</p>
-    <p class="small">This is a sample practice quiz, not an official academic examination.</p>
-   </div>
-  `;
+   <div class="content"><h3>Score: ${score}/3</h3>
+   <p>${score===3?"Excellent!":"Review your lessons and try again."}</p>
+   <p class="small">Practice quiz only; not an official examination.</p></div>`;
  });
-
  showPage("quiz");
 };
 
 async function loadDashboard(){
  if(!currentUser){
-  $("dashboardArea").innerHTML="<p>Please login to view your dashboard.</p>";
+  $("dashboardArea").innerHTML="<p>Please login first.</p>";
   return;
  }
-
  await loadMyCourses();
-
- const total=enrolled.length;
- const complete=enrolled.filter(e=>getProgress(e.courseId)===100).length;
-
+ const completed=enrolled.filter(e=>getProgress(e.courseId)===100).length;
  $("dashboardArea").innerHTML=`
-  <h3>Welcome, ${escapeHTML(currentProfile?.fullName||currentUser.email)}</h3>
-  <div class="grid">
-   <div class="stat"><p>Enrolled Courses</p><strong>${total}</strong></div>
-   <div class="stat"><p>Completed Courses</p><strong>${complete}</strong></div>
-   <div class="stat"><p>Student Account</p><strong>Active</strong></div>
-  </div>
-  <br>
-  <button onclick="showPage('mycourses')">Continue Learning</button>
-  <button onclick="showPage('certificate')">My Certificates</button>
-  <button onclick="showPage('innovation')">Innovation Hub</button>
-  <button onclick="showPage('marketplace')">Marketplace</button>
- `;
+ <h3>Welcome, ${safe(profile?.fullName||currentUser.email)}</h3>
+ <div class="grid">
+  <div class="card"><p>Enrolled Courses</p><h2>${enrolled.length}</h2></div>
+  <div class="card"><p>Completed Courses</p><h2>${completed}</h2></div>
+  <div class="card"><p>Account</p><h2>Student</h2></div>
+ </div>
+ <button onclick="showPage('mycourses')">My Courses</button>
+ <button onclick="showPage('certificate')">Certificates</button>
+ <button onclick="showPage('innovation')">Innovation Hub</button>
+ <button onclick="showPage('marketplace')">Marketplace</button>`;
 }
 
 async function loadCertificates(){
@@ -835,129 +578,104 @@ async function loadCertificates(){
   $("certificateArea").innerHTML="<p>Please login.</p>";
   return;
  }
-
- await loadMyCourses();
-
  $("certificateArea").innerHTML=`
-  <div class="contentbox">
-   <h3>Course Completion Certificates</h3>
-   <p>Certificates will only be available after the full course content, assessment and completion requirements have been properly configured and verified.</p>
-   <p class="small">This starter version does not issue official or accredited qualifications.</p>
-  </div>
- `;
+ <div class="content">
+ <h3>Course Completion Certificates</h3>
+ <p>Certificates will be available after course content, assessments and completion requirements have been properly configured and verified.</p>
+ <p class="small">This version does not issue accredited degrees or professional licences.</p>
+ </div>`;
 }
 
 function renderAccount(){
  if(currentUser){
   $("accountArea").innerHTML=`
-   <div class="formbox">
-    <h2>My Account</h2>
-    <p>Welcome, ${escapeHTML(currentProfile?.fullName||"Student")}</p>
-    <p>${escapeHTML(currentUser.email)}</p>
-    <p>Role: Student</p>
-    <button onclick="logout()" class="danger">Logout</button>
-   </div>
-  `;
- }else{
-  $("accountArea").innerHTML=`
-   <div class="formbox">
-    <h2>Student Login</h2>
-    <form id="loginForm">
-     <label>Email Address</label>
-     <input type="email" id="loginEmail" required>
-     <label>Password</label>
-     <input type="password" id="loginPassword" required>
-     <button type="submit">Login</button>
-    </form>
-
-    <hr>
-    <h2>Create Student Account</h2>
-    <form id="registerForm">
-     <label>Full Name</label>
-     <input id="regName" required>
-     <label>Email Address</label>
-     <input type="email" id="regEmail" required>
-     <label>Password</label>
-     <input type="password" id="regPassword" minlength="6" required>
-     <button type="submit" class="gold">Register</button>
-    </form>
-    <p id="accountMessage" class="small"></p>
-   </div>
-  `;
-
-  $("loginForm").addEventListener("submit",async e=>{
-   e.preventDefault();
-   try{
-    await signInWithEmailAndPassword(
-     auth,
-     $("loginEmail").value.trim(),
-     $("loginPassword").value
-    );
-    alert("Login successful!");
-    showPage("dashboard");
-   }catch(err){
-    $("accountMessage").textContent=err.message;
-   }
-  });
-
-  $("registerForm").addEventListener("submit",async e=>{
-   e.preventDefault();
-   try{
-    const name=$("regName").value.trim();
-    const email=$("regEmail").value.trim();
-
-    const result=await createUserWithEmailAndPassword(
-     auth,email,$("regPassword").value
-    );
-
-    await setDoc(doc(db,"users",result.user.uid),{
-     fullName:name,
-     email:email,
-     role:"student",
-     createdAt:serverTimestamp()
-    });
-
-    alert("Registration successful!");
-    showPage("dashboard");
-   }catch(err){
-    $("accountMessage").textContent=err.message;
-   }
-  });
+  <div class="formbox">
+   <h2>My Account</h2>
+   <p>${safe(profile?.fullName||"Student")}</p>
+   <p>${safe(currentUser.email)}</p>
+   <button class="danger" onclick="logout()">Logout</button>
+  </div>`;
+  return;
  }
+
+ $("accountArea").innerHTML=`
+ <div class="formbox">
+  <h2>Student Login</h2>
+  <form id="loginForm">
+   <label>Email</label><input type="email" id="loginEmail" required>
+   <label>Password</label><input type="password" id="loginPassword" required>
+   <button type="submit">Login</button>
+  </form>
+  <hr>
+  <h2>Create Account</h2>
+  <form id="registerForm">
+   <label>Full Name</label><input id="regName" required>
+   <label>Email</label><input type="email" id="regEmail" required>
+   <label>Password</label><input type="password" id="regPassword" minlength="6" required>
+   <button type="submit" class="gold">Register</button>
+  </form>
+  <p id="accountMessage" class="small"></p>
+ </div>`;
+
+ $("loginForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  try{
+   await signInWithEmailAndPassword(auth,
+    $("loginEmail").value.trim(),
+    $("loginPassword").value);
+   alert("Login successful!");
+   showPage("dashboard");
+  }catch(err){
+   $("accountMessage").textContent=err.message;
+  }
+ });
+
+ $("registerForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  try{
+   const name=$("regName").value.trim();
+   const email=$("regEmail").value.trim();
+   const result=await createUserWithEmailAndPassword(
+    auth,email,$("regPassword").value);
+   await setDoc(doc(db,"users",result.user.uid),{
+    fullName:name,email:email,role:"student",
+    createdAt:serverTimestamp()
+   });
+   alert("Registration successful!");
+   showPage("dashboard");
+  }catch(err){
+   $("accountMessage").textContent=err.message;
+  }
+ });
 }
 
 window.logout=async function(){
- try{
-  await signOut(auth);
-  alert("You have logged out.");
-  showPage("home");
- }catch(e){
-  alert(e.message);
- }
+ await signOut(auth);
+ alert("Logged out successfully.");
+ showPage("home");
 };
 
 onAuthStateChanged(auth,async user=>{
  currentUser=user;
- currentProfile=null;
+ profile=null;
  enrolled=[];
 
  if(user){
   try{
    const snap=await getDoc(doc(db,"users",user.uid));
-   if(snap.exists())currentProfile=snap.data();
+   if(snap.exists())profile=snap.data();
+   await loadMyCourses();
   }catch(e){
-   console.error(e);
+   console.error("Profile loading error:",e);
   }
  }
-
  renderAccount();
 });
 
-renderFaculties();
+initFaculties();
 renderCourses();
 renderAccount();
 showPage("home");
-
 </script>
 </body>
 </html>
