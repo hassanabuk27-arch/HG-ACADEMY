@@ -1,775 +1,916 @@
 
-// HG ACADEMY - COURSE CONTENT
-// Faculty: Computer Engineering
-
 window.HG_COURSES = {
   "Computer Engineering": [
     {
+      id: "computer-fundamentals",
       name: "Computer Fundamentals",
-      introduction: `Computer Fundamentals introduces students to computers, their history, components, operations and everyday applications. A computer is an electronic device that accepts data, processes it according to instructions, stores information and produces useful results.
-
-      This course gives beginners the basic knowledge needed before studying programming, web development, networking and other areas of computing.`,
+      duration: "8 Lessons",
+      level: "Beginner",
+      introduction: `
+        Wannan course yana koyar da yadda kwamfuta take aiki,
+        nau'ikanta, sassan jikinta, manhajoji, memory da tsaro.
+        Za ka koyi yadda ake amfani da kwamfuta wajen karatu,
+        kasuwanci, sadarwa da warware matsaloli.
+      `,
       objectives: [
-        "Understand what a computer is.",
-        "Explain the history and development of computers.",
-        "Identify the major components of a computer.",
-        "Understand hardware and software.",
-        "Explain input, processing, output and storage.",
-        "Understand computer memory and storage devices.",
-        "Learn basic computer security and responsible use.",
-        "Recognise the uses of computers in society."
+        "Fahimtar ma'anar kwamfuta.",
+        "Sanin tarihin ci gaban kwamfuta.",
+        "Bambance hardware da software.",
+        "Fahimtar input, processing, output da storage.",
+        "Sanin memory da hanyoyin adana bayanai.",
+        "Fahimtar tsaron kwamfuta."
       ],
       lessons: [
         {
-          title: "Lesson 1: Introduction to Computers",
-          explanation: `A computer is an electronic machine that receives data, processes it and produces information.
+          title: "1. Introduction to Computers",
+          explanation: `
+            Computer na'ura ce ta lantarki wadda take karɓar bayanai,
+            sarrafa su bisa umarnin da aka ba ta, sannan ta fitar da
+            sakamako.
 
-Data means raw facts, such as numbers, names and dates. Information is data that has been organised into a useful form.
+            Misali, idan ka shigar da 5 + 3 cikin calculator,
+            kwamfutar tana sarrafa lambobin ne ta nuna maka 8.
 
-For example, when a teacher enters students' examination scores into a computer and calculates their average, the scores are data while the calculated results are information.
+            Ana amfani da kwamfuta a makarantu, asibitoci,
+            bankuna, kamfanoni, gidaje da wuraren kasuwanci.
 
-The basic activities of a computer are input, processing, output and storage.`,
+            Muhimman ayyukan kwamfuta su ne:
+            1. Karɓar bayanai (Input).
+            2. Sarrafa bayanai (Processing).
+            3. Fitar da sakamako (Output).
+            4. Adana bayanai (Storage).
+          `,
           keyTerms: [
-            "Computer: An electronic device that processes data.",
-            "Data: Raw facts that have not yet been organised.",
-            "Information: Processed data that has meaning.",
-            "Processing: Changing data into useful information."
+            "Computer: Na'urar sarrafa bayanai.",
+            "Data: Bayanai kafin a sarrafa su.",
+            "Information: Bayanai da aka sarrafa suka zama masu amfani.",
+            "Program: Umarnin da kwamfuta ke bi."
           ],
-          example: "A student enters 60, 70 and 80 into a spreadsheet. The computer calculates the average as 70.",
-          activity: "Write down five ways people use computers in their daily lives.",
+          example: `
+            A shagon sayar da kaya, mai sayarwa zai iya shigar da
+            farashin kaya da adadinsu. Computer za ta lissafa
+            jimillar kuɗin da abokin ciniki zai biya.
+          `,
+          activity: "Rubuta hanyoyi biyar da ake amfani da kwamfuta a rayuwar yau da kullum.",
           questions: [
             {
-              question: "What is a computer?",
-              answer: "An electronic device that receives and processes data to produce information."
+              question: "Menene computer?",
+              answer: "Na'urar lantarki da ke karɓar bayanai, sarrafa su, sannan ta fitar da sakamako."
             },
             {
-              question: "What is the difference between data and information?",
-              answer: "Data is raw facts, while information is processed data that has meaning."
-            
-    },
-    {
-      name: "HTML and CSS",
-      introduction: `HTML and CSS are two essential technologies used to create websites. HTML provides the structure and content of a webpage, while CSS controls its appearance, layout and design.
-
-This course introduces students to website development from the beginning. Students will learn how to create webpages, add headings, paragraphs, images, links, lists, forms and tables, and style them using CSS.
-
-At the end of this course, students should understand how HTML and CSS work together to create a basic responsive website.`,
-      objectives: [
-        "Understand the meaning and purpose of HTML.",
-        "Understand the meaning and purpose of CSS.",
-        "Create a basic HTML document.",
-        "Use headings, paragraphs and text formatting.",
-        "Add images and hyperlinks.",
-        "Create lists and tables.",
-        "Build simple HTML forms.",
-        "Apply CSS colours, fonts, spacing and borders.",
-        "Understand CSS selectors and the box model.",
-        "Create a simple responsive webpage."
-      ],
-      lessons: [
-        {
-          title: "Lesson 1: Introduction to HTML",
-          explanation: `HTML means HyperText Markup Language. It is the standard markup language used to organise content on webpages.
-
-HTML uses elements to describe different parts of a webpage. For example, a heading is written using a heading element, while a paragraph is written using a paragraph element.
-
-HTML is not a programming language because it mainly describes the structure of content rather than providing programming logic.
-
-Most HTML elements have an opening tag and a closing tag. Some elements, such as image elements, do not require a closing tag.
-
-A browser reads HTML and displays the webpage to the user.`,
-          keyTerms: [
-            "HTML: HyperText Markup Language.",
-            "Element: A part of an HTML document.",
-            "Tag: Markup used to identify an HTML element.",
-            "Browser: Software used to open websites."
-          ],
-          example: `<!DOCTYPE html>
-<html>
-<head>
-  <title>My First Website</title>
-</head>
-<body>
-  <h1>Welcome to My Website</h1>
-  <p>I am learning HTML.</p>
-</body>
-</html>`,
-          activity: "Create a webpage with a title, one heading and one paragraph.",
-          questions: [
-            {
-              question: "What does HTML stand for?",
-              answer: "HyperText Markup Language."
-            },
-            {
-              question: "Is HTML a programming language?",
-              answer: "No. It is a markup language."
+              question: "Ka ambaci ayyukan kwamfuta guda biyu.",
+              answer: "Karɓar bayanai da sarrafa bayanai."
             }
           ]
         },
         {
-          title: "Lesson 2: HTML Document Structure",
-          explanation: `Every normal HTML document has a basic structure.
+          title: "2. History and Generations of Computers",
+          explanation: `
+            Kwamfuta ta samu ci gaba a hankali daga tsoffin kayan
+            lissafi zuwa kwamfutocin zamani.
 
-The DOCTYPE declaration tells the browser to use modern HTML standards.
+            A tarihi, mutane sun yi amfani da Abacus wajen lissafi.
+            Daga baya aka samar da injinan lissafi na zamani,
+            sannan aka ƙirƙiri kwamfutocin lantarki.
 
-The html element contains the entire document.
+            Ana rarraba ci gaban kwamfuta zuwa generations biyar:
 
-The head element contains information about the webpage, such as its title, character encoding and links to CSS files.
+            Generation 1: Vacuum tubes ne ake amfani da su.
+            Generation 2: Transistors suka maye gurbin vacuum tubes.
+            Generation 3: Integrated Circuits (IC) suka zama ruwan dare.
+            Generation 4: Microprocessors suka ba da damar ƙananan computers.
+            Generation 5: An fi mayar da hankali kan Artificial Intelligence
+            da sarrafa bayanai cikin basira.
 
-The title element gives the webpage a title displayed in the browser tab.
-
-The body element contains the visible content of the webpage.
-
-The meta viewport setting helps webpages display properly on mobile devices.`,
+            Wannan ci gaba ya sa kwamfuta ta zama ƙarama,
+            sauri, araha kuma mai ƙarfin aiki.
+          `,
           keyTerms: [
-            "DOCTYPE: Declares the HTML document type.",
-            "Head: Contains document information.",
-            "Body: Contains visible webpage content.",
-            "Title: The name shown in the browser tab.",
-            "Viewport: The visible area of a webpage."
+            "Generation: Matakin ci gaban fasaha.",
+            "Transistor: Ƙaramin ɓangaren lantarki.",
+            "Microprocessor: Babban sashin sarrafa umarnin kwamfuta.",
+            "Artificial Intelligence: Fasahar da ke bai wa na'ura damar yin ayyukan basira."
           ],
-          example: `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HG Academy</title>
-</head>
-<body>
-  <h1>Welcome to HG Academy</h1>
-</body>
-</html>`,
-          activity: "Write a complete HTML document and change its title to your own website name.",
+          example: "Wayar Android tana amfani da fasahar microprocessor ta zamani.",
+          activity: "Jera generations biyar na kwamfuta daga na farko zuwa na biyar.",
           questions: [
             {
-              question: "Which element contains visible webpage content?",
-              answer: "The body element."
+              question: "Generation na biyu ya fi amfani da me?",
+              answer: "Transistors."
             },
             {
-              question: "What is the purpose of the title element?",
-              answer: "It sets the webpage title shown in the browser tab."
+              question: "Wace fasaha ce ta taimaka wajen samar da ƙananan computers?",
+              answer: "Microprocessors."
             }
           ]
         },
         {
-          title: "Lesson 3: Headings, Paragraphs and Text",
-          explanation: `HTML provides six heading levels, from h1 to h6. H1 is the highest-level heading, while h6 is the lowest.
+          title: "3. Types of Computers",
+          explanation: `
+            Akwai nau'ikan kwamfuta daban-daban bisa girma,
+            ƙarfi da aikin da aka ƙera su domin yi.
 
-The p element creates paragraphs.
+            Supercomputer: Kwamfuta mai matuƙar ƙarfin sarrafa bayanai.
+            Mainframe: Ana amfani da ita wajen sarrafa bayanai masu yawa
+            a manyan hukumomi da bankuna.
+            Minicomputer: Nau'in kwamfuta mai matsakaicin ƙarfi.
+            Microcomputer: Kwamfutar da mutum zai iya amfani da ita
+            shi kaɗai, kamar desktop da laptop.
 
-The strong element indicates important text, and the em element gives emphasis.
-
-The br element creates a line break. The hr element represents a thematic break, often displayed as a horizontal line.
-
-Use headings in a logical order so that visitors and assistive technologies can understand the organisation of your page.`,
+            Haka kuma akwai kwamfutoci kamar tablet,
+            smartphone da wasu na'urorin da aka haɗa da intanet.
+          `,
           keyTerms: [
-            "Heading: A title or section label.",
-            "Paragraph: A block of written text.",
-            "Strong: Marks important content.",
-            "Emphasis: Gives text additional emphasis.",
-            "Line break: Moves text to a new line."
+            "Supercomputer: Kwamfuta mai matuƙar sauri da ƙarfi.",
+            "Mainframe: Kwamfuta don manyan ayyukan bayanai.",
+            "Desktop: Kwamfutar da ake amfani da ita a kan teburi.",
+            "Laptop: Kwamfutar da ake iya ɗauka."
           ],
-          example: `<h1>About HG Academy</h1>
-<h2>Our Mission</h2>
-<p>We help students develop useful skills.</p>
-<p><strong>Learn today.</strong> Build tomorrow.</p>
-<p><em>Education creates opportunities.</em></p>
-<hr>`,
-          activity: "Create a page about yourself using at least three headings and four paragraphs.",
+          example: "Laptop na ɗalibi misali ne na microcomputer.",
+          activity: "Rubuta bambance-bambance uku tsakanin desktop da laptop.",
           questions: [
             {
-              question: "How many standard HTML heading levels are available?",
-              answer: "Six, from h1 to h6."
+              question: "Wace kwamfuta ce ake amfani da ita wajen manyan lissafe-lissafe?",
+              answer: "Supercomputer."
             },
             {
-              question: "Which element creates a paragraph?",
-              answer: "The p element."
+              question: "Ka ba da misali guda biyu na microcomputer.",
+              answer: "Desktop da laptop."
             }
           ]
         },
         {
-          title: "Lesson 4: Links and Images",
-          explanation: `A hyperlink allows a visitor to move from one webpage or resource to another.
+          title: "4. Computer Hardware",
+          explanation: `
+            Hardware su ne sassan kwamfuta da za ka iya gani
+            ko taɓawa.
 
-The a element creates a link. Its href attribute specifies the destination.
+            Misalai:
+            Monitor: Yana nuna rubutu da hotuna.
+            Keyboard: Ana amfani da shi wajen rubutu.
+            Mouse: Yana taimakawa wajen zaɓar abubuwa a screen.
+            CPU: Yana aiwatar da umarnin kwamfuta.
+            Printer: Yana fitar da rubutu ko hoto a takarda.
+            Speaker: Yana fitar da sauti.
 
-Images are added using the img element. The src attribute specifies the image location, while alt provides alternative text describing the image.
-
-Alternative text helps users who cannot see the image and improves accessibility.
-
-You should use meaningful link text and appropriate image descriptions.`,
+            Hardware yana buƙatar software domin kwamfuta
+            ta iya yin ayyuka masu amfani.
+          `,
           keyTerms: [
-            "Hyperlink: A clickable connection to another resource.",
-            "Anchor: The HTML a element used to create links.",
-            "href: An attribute specifying a link destination.",
-            "Image: A visual element displayed on a webpage.",
-            "alt: Alternative text describing an image."
+            "Hardware: Sassan kwamfuta na zahiri.",
+            "Monitor: Allon nuna bayanai.",
+            "Keyboard: Na'urar shigar da rubutu.",
+            "Printer: Na'urar buga takardu."
           ],
-          example: `<a href="https://example.com">Visit Example</a>
-
-<img src="school.jpg"
-     alt="Students learning in a classroom"
-     width="300">`,
-          activity: "Add one image and two working links to your webpage.",
+          example: "Idan ka rubuta sunanka da keyboard, keyboard ɗin hardware ne.",
+          activity: "Jero hardware guda goma da ka sani.",
           questions: [
             {
-              question: "Which attribute specifies the destination of a link?",
-              answer: "The href attribute."
+              question: "Menene hardware?",
+              answer: "Sassan kwamfuta da ake iya gani ko taɓawa."
             },
             {
-              question: "Why is alt text important?",
-              answer: "It describes an image for accessibility and when an image cannot be displayed."
+              question: "Wace na'ura ake amfani da ita wajen shigar da rubutu?",
+              answer: "Keyboard."
             }
           ]
         },
         {
-          title: "Lesson 5: HTML Lists and Tables",
-          explanation: `HTML lists organise related items.
+          title: "5. Computer Software",
+          explanation: `
+            Software shi ne tsarin umarni ko manhajoji da ke gaya wa
+            kwamfuta abin da za ta yi.
 
-An unordered list uses ul and displays items with bullet points. An ordered list uses ol and displays items in a sequence. Each list item is written using li.
+            Ba kamar hardware ba, software ba abu ne da ake iya
+            taɓawa kai tsaye ba.
 
-Tables organise information into rows and columns.
+            Operating System software ne da ke kula da aikin
+            kwamfuta. Misalai sun haɗa da Windows, Linux da Android.
 
-The table element creates a table, tr creates a row, th creates a heading cell and td creates a normal data cell.
+            Application Software kuma manhaja ce da ake amfani da ita
+            wajen yin wani aiki na musamman, kamar rubutu,
+            lissafi ko gyaran hoto.
 
-Tables should be used for tabular information rather than for arranging the entire webpage.`,
+            Misalai sun haɗa da Microsoft Word, calculator
+            da web browsers.
+          `,
           keyTerms: [
-            "ul: Unordered list.",
-            "ol: Ordered list.",
-            "li: List item.",
-            "table: Table container.",
-            "tr: Table row.",
-            "th: Table heading cell.",
-            "td: Table data cell."
+            "Software: Manhajoji da umarnin kwamfuta.",
+            "Operating System: Tsarin kula da aikin kwamfuta.",
+            "Application: Manhajar yin wani aiki.",
+            "Browser: Manhajar buɗe shafukan intanet."
           ],
-          example: `<h2>My Subjects</h2>
-<ul>
-  <li>Computer Science</li>
-  <li>Mathematics</li>
-</ul>
-
-<table border="1">
-  <tr>
-    <th>Name</th>
-    <th>Score</th>
-  </tr>
-  <tr>
-    <td>Amina</td>
-    <td>85</td>
-  </tr>
-</table>`,
-          activity: "Create a list of five subjects and a table showing three students and their scores.",
+          example: "Microsoft Word software ne; keyboard hardware ne.",
+          activity: "Rubuta sunayen software guda biyar da ka taɓa amfani da su.",
           questions: [
             {
-              question: "Which element creates an ordered list?",
-              answer: "The ol element."
+              question: "Menene software?",
+              answer: "Manhaja ko umarni da ke taimaka wa kwamfuta yin aiki."
             },
             {
-              question: "Which element creates a table row?",
-              answer: "The tr element."
+              question: "Ka ambaci Operating System guda biyu.",
+              answer: "Windows da Android."
             }
           ]
         },
         {
-          title: "Lesson 6: HTML Forms",
-          explanation: `HTML forms collect information from website visitors.
+          title: "6. Input, Processing, Output and Storage",
+          explanation: `
+            Aikin kwamfuta yana da matakai huɗu masu muhimmanci.
 
-The form element contains form controls. Input elements allow users to enter different kinds of information.
+            Input: Shigar da bayanai cikin kwamfuta.
+            Processing: Sarrafa bayanan da aka shigar.
+            Output: Nuna sakamakon da aka samu.
+            Storage: Adana bayanai domin amfani da su daga baya.
 
-Common input types include text, email, password, number, date and checkbox.
-
-The label element describes an input field. The required attribute tells the browser that a field must be completed before normal form submission.
-
-The button element can submit a form.
-
-HTML forms provide the interface for collecting information. A real registration system also needs suitable server-side or backend processing to securely handle the submitted information.`,
+            Misali, idan aka shigar da 10 da 5 cikin calculator,
+            waɗannan su ne input. Lissafin da calculator ta yi
+            shi ne processing. Amsar 15 ita ce output.
+            Idan aka adana sakamakon, wannan storage ne.
+          `,
           keyTerms: [
-            "Form: A webpage section used to collect information.",
-            "Input: A field where a user enters data.",
-            "Label: Text describing a form field.",
-            "Required: An attribute indicating a necessary field.",
-            "Submit: Sending form information for processing."
+            "Input: Shigar da bayanai.",
+            "Processing: Sarrafa bayanai.",
+            "Output: Sakamakon aiki.",
+            "Storage: Adana bayanai."
           ],
-          example: `<form>
-  <label for="student">Full Name</label>
-  <input id="student" type="text" required>
-
-  <label for="email">Email</label>
-  <input id="email" type="email" required>
-
-  <button type="submit">Register</button>
-</form>`,
-          activity: "Create a student registration form with name, email and phone fields. Do not collect real passwords in this practice exercise.",
+          example: "Keyboard na iya zama input device, monitor kuma output device.",
+          activity: "Bayyana matakai huɗu ta amfani da misalin shigar da sakamakon jarabawa.",
           questions: [
             {
-              question: "What is the purpose of an HTML form?",
-              answer: "To collect information from users."
+              question: "Menene input?",
+              answer: "Shigar da bayanai cikin kwamfuta."
             },
             {
-              question: "What does the required attribute do?",
-              answer: "It makes a field necessary before normal form submission."
+              question: "Menene output?",
+              answer: "Sakamakon da kwamfuta ta fitar bayan sarrafa bayanai."
             }
           ]
         },
         {
-          title: "Lesson 7: Introduction to CSS",
-          explanation: `CSS means Cascading Style Sheets. It controls the appearance and layout of HTML webpages.
+          title: "7. Computer Memory and Storage",
+          explanation: `
+            Computer memory tana taimaka wa kwamfuta riƙe bayanai
+            da umarnin da take buƙata yayin aiki.
 
-CSS can change colours, fonts, backgrounds, spacing, borders and the position of elements.
+            RAM tana riƙe bayanan da kwamfuta ke amfani da su a lokacin
+            da take aiki. Bayan an kashe kwamfuta, bayanan RAM
+            ba sa kasancewa a ciki.
 
-There are three common ways to add CSS.
+            ROM tana riƙe wasu muhimman umarnin kwamfuta.
 
-Inline CSS is written inside an HTML element using the style attribute.
+            Storage kuwa yana adana bayanai na dogon lokaci.
+            Misalai sun haɗa da Hard Disk Drive (HDD),
+            Solid State Drive (SSD), memory card da flash drive.
 
-Internal CSS is written inside a style element in the HTML head.
-
-External CSS is written in a separate .css file and connected using a link element.
-
-External CSS is useful for larger websites because one stylesheet can control the appearance of many pages.`,
+            Ana auna girman bayanai da units kamar Byte,
+            Kilobyte, Megabyte, Gigabyte da Terabyte.
+          `,
           keyTerms: [
-            "CSS: Cascading Style Sheets.",
-            "Style: The visual appearance of an element.",
-            "Inline CSS: CSS written inside an HTML element.",
-            "Internal CSS: CSS written in a style element.",
-            "External CSS: CSS stored in a separate file."
+            "RAM: Memory da ke riƙe bayanai yayin aiki.",
+            "ROM: Memory mai riƙe wasu umarni.",
+            "HDD: Na'urar adana bayanai.",
+            "SSD: Storage mai amfani da flash memory.",
+            "Byte: Unit na auna bayanai."
           ],
-          example: `<head>
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-  <h1>My Website</h1>
-</body>
-
-/* In style.css */
-h1 {
-  color: green;
-  text-align: center;
-}`,
-          activity: "Create a file named style.css and connect it to your HTML page.",
+          example: "Hotunan da ka ajiye a memory card suna cikin storage.",
+          activity: "Bayyana bambanci tsakanin RAM da storage da misalai.",
           questions: [
             {
-              question: "What does CSS stand for?",
-              answer: "Cascading Style Sheets."
+              question: "Wane memory ne ke rasa bayanansa idan aka kashe kwamfuta?",
+              answer: "RAM."
             },
             {
-              question: "Which CSS method uses a separate file?",
-              answer: "External CSS."
+              question: "Ka ambaci na'urorin storage guda biyu.",
+              answer: "HDD da SSD."
             }
           ]
         },
         {
-          title: "Lesson 8: CSS Selectors, Colours and Fonts",
-          explanation: `CSS selectors identify the HTML elements that should receive a style.
+          title: "8. Computer Security and Responsible Use",
+          explanation: `
+            Computer security yana nufin kare kwamfuta da bayananta
+            daga asara, lalacewa ko amfani ba tare da izini ba.
 
-An element selector targets an HTML element such as p or h1.
+            Ya kamata mai amfani ya:
+            - Yi amfani da kalmomin sirri masu ƙarfi.
+            - Kada ya raba password da wasu.
+            - Yi sabunta software idan ya dace.
+            - Guji buɗe hanyoyin intanet da ba a yarda da su ba.
+            - Yi backup na muhimman bayanai.
+            - Yi amfani da intanet cikin mutunci da bin doka.
 
-A class selector begins with a dot and targets elements with a matching class attribute.
-
-An ID selector begins with a hash symbol and targets an element with a matching ID.
-
-CSS colours can be written using colour names, hexadecimal values, RGB and other supported colour formats.
-
-Font properties control text appearance, including font-family, font-size and font-weight.`,
+            Malware suna ne na software masu cutarwa.
+            Phishing kuma hanya ce ta yaudarar mutum domin ya
+            bayar da bayanansa na sirri.
+          `,
           keyTerms: [
-            "Selector: Identifies elements to style.",
-            "Class: A reusable HTML identifier for styling.",
-            "ID: An identifier intended to be unique on a page.",
-            "Hex colour: A colour represented using hexadecimal notation.",
-            "Font family: The typeface used for text."
+            "Cybersecurity: Kare kwamfuta da bayananta.",
+            "Password: Kalmar sirri.",
+            "Malware: Software mai cutarwa.",
+            "Phishing: Yaudarar mutum domin satar bayanansa.",
+            "Backup: Kwafin bayanai domin kariya."
           ],
-          example: `h1 {
-  color: blue;
-}
-
-.note {
-  background-color: lightyellow;
-}
-
-#main-title {
-  font-size: 30px;
-}
-
-p {
-  font-family: Arial, sans-serif;
-}`,
-          activity: "Style a heading using an element selector, a paragraph using a class and another element using an ID.",
+          example: "Kada ka ba wani OTP ko password ɗinka ko da ya ce ma'aikacin banki ne.",
+          activity: "Rubuta dokoki biyar da za su taimaka wajen kare asusunka na intanet.",
           questions: [
             {
-              question: "What symbol begins a CSS class selector?",
-              answer: "A dot (.)."
+              question: "Menene phishing?",
+              answer: "Hanyar yaudarar mutum domin samun bayanansa na sirri."
             },
             {
-              question: "What symbol begins an ID selector?",
-              answer: "A hash (#)."
-            }
-          ]
-        },
-        {
-          title: "Lesson 9: CSS Box Model and Layout",
-          explanation: `Every HTML element can be understood as a rectangular box.
-
-The CSS box model contains content, padding, border and margin.
-
-Content is the actual text or image inside an element.
-
-Padding is the space between the content and its border.
-
-Border surrounds the content and padding.
-
-Margin is the space outside the border.
-
-CSS layout tools such as Flexbox and Grid help developers arrange elements into organised page layouts.
-
-The box-sizing property can make width calculations easier. With border-box, an element's declared width includes its padding and border.`,
-          keyTerms: [
-            "Content: The actual material inside an element.",
-            "Padding: Space inside the border.",
-            "Border: The boundary surrounding an element.",
-            "Margin: Space outside the border.",
-            "Flexbox: A CSS layout system for arranging items.",
-            "Grid: A CSS layout system using rows and columns."
-          ],
-          example: `.card {
-  width: 300px;
-  padding: 20px;
-  border: 2px solid gray;
-  margin: 15px;
-  box-sizing: border-box;
-}`,
-          activity: "Create three cards and arrange them using CSS Flexbox.",
-          questions: [
-            {
-              question: "Which box model property creates space inside the border?",
-              answer: "Padding."
-            },
-            {
-              question: "Which property creates space outside the border?",
-              answer: "Margin."
-            }
-          ]
-        },
-        {
-          title: "Lesson 10: Responsive Web Design and Final Project",
-          explanation: `Responsive web design allows a webpage to adapt to different screen sizes, including phones, tablets and computers.
-
-A responsive page should remain readable and usable on small and large screens.
-
-The viewport meta tag helps browsers display pages according to the device width.
-
-CSS media queries apply styles when certain conditions are met, such as a maximum screen width.
-
-Flexible layouts, percentage widths, Flexbox and Grid can also help create responsive designs.
-
-The final project brings together the HTML and CSS skills learned in this course.`,
-          keyTerms: [
-            "Responsive design: A layout that adapts to different screens.",
-            "Media query: A CSS rule that applies styles under specified conditions.",
-            "Viewport: The visible area of a webpage.",
-            "Mobile-first: A design approach that starts with smaller screens."
-          ],
-          example: `/* Default layout */
-.container {
-  display: flex;
-  gap: 15px;
-}
-
-/* Smaller screens */
-@media (max-width: 600px) {
-  .container {
-    flex-direction: column;
-  }
-}`,
-          activity: "Build a responsive student profile webpage containing a heading, profile image, biography, list of skills and contact section. Test it on a phone and a computer.",
-          questions: [
-            {
-              question: "What is responsive web design?",
-              answer: "A method of designing websites so they adapt to different screen sizes."
-            },
-            {
-              question: "What is the purpose of a CSS media query?",
-              answer: "It applies CSS styles when specified conditions, such as screen width, are met."
+              question: "Me ya kamata ka yi domin kare bayananka?",
+              answer: "Amfani da password mai ƙarfi da yin backup."
             }
           ]
         }
       ],
       finalAssessment: [
         {
-          question: "Explain the difference between HTML and CSS.",
-          answer: "HTML structures webpage content, while CSS controls its appearance and layout."
+          question: "Menene computer?",
+          answer: "Na'urar lantarki da ke karɓar bayanai, sarrafa su da fitar da sakamako."
         },
         {
-          question: "Write the basic structure of an HTML document.",
-          answer: "A document includes DOCTYPE, html, head, title and body elements."
+          question: "Menene bambanci tsakanin hardware da software?",
+          answer: "Hardware ana iya gani ko taɓawa; software kuma manhaja ce ko umarni."
         },
         {
-          question: "What is the purpose of the href attribute?",
-          answer: "It specifies the destination of a hyperlink."
+          question: "Ka ambaci matakai huɗu na aikin kwamfuta.",
+          answer: "Input, Processing, Output da Storage."
         },
         {
-          question: "Explain the difference between class and ID selectors.",
-          answer: "A class can be reused on many elements, while an ID should identify one unique element on a page."
+          question: "Menene bambanci tsakanin RAM da ROM?",
+          answer: "RAM tana riƙe bayanai yayin aiki; ROM tana riƙe wasu umarni."
         },
         {
-          question: "Name the four parts of the CSS box model.",
-          answer: "Content, padding, border and margin."
-        },
-        {
-          question: "What is a media query?",
-          answer: "A CSS feature used to apply styles under specified conditions, such as screen width."
+          question: "Ka ambaci hanyoyi biyu na kare kwamfuta.",
+          answer: "Amfani da password mai ƙarfi da yin backup."
         }
       ],
-      summary: `Students have learned the foundations of HTML and CSS, including document structure, text, links, images, lists, tables, forms, styling, selectors, the box model and responsive design. They should now be able to create and style a basic webpage and understand how to continue into JavaScript and full web development.`
-    }
+      summary: `
+        A wannan course mun koyi ma'anar kwamfuta, tarihinta,
+        nau'ikanta, hardware, software, yadda take sarrafa bayanai,
+        memory da storage, da kuma hanyoyin kare bayanai.
 
-        {
-          title: "Lesson 2: History and Generations of Computers",
-          explanation: `Computers developed over many years. Early calculating tools helped people perform mathematical operations. Later, mechanical and electronic machines made calculations faster.
-
-Computer development is commonly described in five generations:
-
-First generation: Used vacuum tubes and were very large.
-
-Second generation: Used transistors, which made computers smaller and more reliable.
-
-Third generation: Used integrated circuits containing many electronic components.
-
-Fourth generation: Used microprocessors, allowing personal computers to become widely available.
-
-Fifth generation: Focuses on advanced computing, artificial intelligence and systems that can perform increasingly complex tasks.
-
-These generations describe major changes in computer technology.`,
-          keyTerms: [
-            "Vacuum tube: An early electronic component.",
-            "Transistor: A component used to control electronic signals.",
-            "Integrated circuit: A small chip containing electronic components.",
-            "Microprocessor: A chip that performs central processing tasks."
-          ],
-          example: "Modern laptops use microprocessors and are much smaller than many early computers.",
-          activity: "Create a table showing the five generations and one major feature of each.",
-          questions: [
-            {
-              question: "Which generation introduced microprocessors?",
-              answer: "The fourth generation."
-            },
-            {
-              question: "What major component was used in first-generation computers?",
-              answer: "Vacuum tubes."
-            }
-          ]
-        },
-        {
-          title: "Lesson 3: Types of Computers",
-          explanation: `Computers can be classified according to their size, purpose and processing ability.
-
-Supercomputers are extremely powerful systems used for complex scientific calculations.
-
-Mainframe computers handle large amounts of information and support many users, often in large organisations.
-
-Minicomputers are a historical category of mid-sized multi-user computers.
-
-Microcomputers are smaller computers designed for individual use. Examples include desktop computers, laptops and some tablets.
-
-Computers can also be classified as general-purpose or special-purpose. General-purpose computers perform many different tasks, while special-purpose systems are designed for particular tasks.`,
-          keyTerms: [
-            "Supercomputer: A highly powerful computer for complex calculations.",
-            "Mainframe: A large system designed to process substantial amounts of data.",
-            "Microcomputer: A relatively small computer for individual use.",
-            "General-purpose: Designed to perform many types of tasks."
-          ],
-          example: "A laptop is a microcomputer used for studying, writing, browsing and programming.",
-          activity: "Identify three types of computers and explain where each may be used.",
-          questions: [
-            {
-              question: "Which computer type is designed for very complex calculations?",
-              answer: "A supercomputer."
-            },
-            {
-              question: "Is a laptop a microcomputer?",
-              answer: "Yes."
-            }
-          ]
-        },
-        {
-          title: "Lesson 4: Computer Hardware",
-          explanation: `Hardware refers to the physical parts of a computer that can be seen and touched.
-
-Examples include the monitor, keyboard, mouse, motherboard, processor, memory, hard drive and printer.
-
-The CPU, or Central Processing Unit, performs instructions and controls many computer operations. It is often described as the brain of the computer.
-
-The motherboard connects important components and allows them to communicate.
-
-Hardware needs software instructions to perform useful tasks.`,
-          keyTerms: [
-            "Hardware: The physical components of a computer.",
-            "CPU: Central Processing Unit.",
-            "Monitor: A screen that displays information.",
-            "Keyboard: An input device used to enter text.",
-            "Motherboard: The main board connecting computer components."
-          ],
-          example: "When you type a sentence, the keyboard sends input to the computer and the monitor displays the result.",
-          activity: "Identify five hardware components and describe what each one does.",
-          questions: [
-            {
-              question: "What is computer hardware?",
-              answer: "The physical parts of a computer that can be seen and touched."
-            },
-            {
-              question: "What does CPU stand for?",
-              answer: "Central Processing Unit."
-            }
-          ]
-        },
-        {
-          title: "Lesson 5: Computer Software",
-          explanation: `Software is a collection of programs and instructions that tell a computer what to do. Unlike hardware, software cannot be physically touched.
-
-System software helps operate and manage the computer. An operating system is an example.
-
-Application software helps users perform particular tasks. Examples include word processors, spreadsheets, browsers and presentation programs.
-
-Programming software helps developers create and test computer programs.
-
-Hardware and software depend on each other: hardware provides the physical equipment, while software provides instructions.`,
-          keyTerms: [
-            "Software: Programs and instructions used by a computer.",
-            "Operating system: Software that manages computer resources.",
-            "Application: Software designed for a particular user task.",
-            "Program: A set of instructions for a computer."
-          ],
-          example: "A web browser is application software. It allows users to visit websites.",
-          activity: "List three applications and one operating system you know.",
-          questions: [
-            {
-              question: "What is software?",
-              answer: "Programs and instructions that tell a computer what to do."
-            },
-            {
-              question: "Give one example of system software.",
-              answer: "An operating system such as Windows or Linux."
-            }
-          ]
-        },
-        {
-          title: "Lesson 6: Input, Processing, Output and Storage",
-          explanation: `A computer system performs four basic activities.
-
-Input: Data is entered through devices such as a keyboard, mouse, microphone or scanner.
-
-Processing: The CPU works on the data according to instructions.
-
-Output: The computer presents results through devices such as monitors, printers and speakers.
-
-Storage: Data and information are saved so they can be used later.
-
-These activities are often called the IPO cycle, with storage included as another important function.`,
-          keyTerms: [
-            "Input: Data entered into a computer.",
-            "Processing: Work performed on data.",
-            "Output: Results produced by a computer.",
-            "Storage: Saving data for future use."
-          ],
-          example: "When you calculate 5 + 7, entering the numbers is input, calculating is processing, displaying 12 is output, and saving the result is storage.",
-          activity: "Describe the input, processing and output in a student examination result system.",
-          questions: [
-            {
-              question: "Which device can be used to enter text?",
-              answer: "A keyboard."
-            },
-            {
-              question: "What is output?",
-              answer: "The result produced by a computer after processing."
-            }
-          ]
-        },
-        {
-          title: "Lesson 7: Computer Memory and Storage",
-          explanation: `Computer memory and storage help a computer keep data and instructions.
-
-RAM means Random Access Memory. It temporarily holds data and programs currently being used. Its contents are normally lost when the computer is switched off.
-
-ROM means Read Only Memory. It stores important instructions used by the computer and retains its contents without normal power.
-
-Secondary storage keeps information for longer periods. Examples include hard disk drives, solid-state drives, memory cards and USB flash drives.
-
-Storage capacity is commonly measured in bytes, kilobytes, megabytes, gigabytes and terabytes.`,
-          keyTerms: [
-            "RAM: Temporary working memory.",
-            "ROM: Memory that retains stored instructions.",
-            "HDD: Hard Disk Drive.",
-            "SSD: Solid-State Drive.",
-            "Byte: A basic unit of digital information."
-          ],
-          example: "A computer may use RAM while editing a document and save the document on an SSD.",
-          activity: "Explain the difference between RAM and secondary storage.",
-          questions: [
-            {
-              question: "What does RAM stand for?",
-              answer: "Random Access Memory."
-            },
-            {
-              question: "Name two secondary storage devices.",
-              answer: "A hard disk drive and a USB flash drive."
-            }
-          ]
-        },
-        {
-          title: "Lesson 8: Computer Security and Responsible Use",
-          explanation: `Computer security means protecting computers, accounts and information from damage, unauthorised access and misuse.
-
-Good security habits include using strong and unique passwords, updating software, backing up important files and avoiding suspicious links or attachments.
-
-Privacy is also important. Personal information should not be shared carelessly.
-
-Responsible computer use includes respecting other people's work, avoiding harmful activities, following applicable laws and treating other users respectfully.
-
-No single security measure protects everything. Good security depends on several safe habits working together.`,
-          keyTerms: [
-            "Cybersecurity: Protecting digital systems and information.",
-            "Password: A secret used to access an account.",
-            "Backup: An extra copy of important information.",
-            "Privacy: Protecting personal information.",
-            "Malware: Software designed to cause harm or perform unwanted actions."
-          ],
-          example: "A student protects an email account by using a unique password and enabling two-step verification.",
-          activity: "Write five safe habits every computer user should practise.",
-          questions: [
-            {
-              question: "Why should you avoid suspicious links?",
-              answer: "They may lead to scams, stolen information or harmful software."
-            },
-            {
-              question: "What is a backup?",
-              answer: "An extra copy of information kept in case the original is lost or damaged."
-            }
-          ]
-        }
-      ],
-      finalAssessment: [
-        {
-          question: "Explain the difference between hardware and software.",
-          answer: "Hardware is the physical equipment, while software is the programs and instructions used by the computer."
-        },
-        {
-          question: "Describe the four basic activities of a computer.",
-          answer: "Input, processing, output and storage."
-        },
-        {
-          question: "Explain one difference between RAM and ROM.",
-          answer: "RAM is temporary working memory, while ROM retains stored instructions."
-        },
-        {
-          question: "Give four examples of computer hardware.",
-          answer: "Monitor, keyboard, mouse and motherboard."
-        },
-        {
-          question: "Mention three ways to protect a computer account.",
-          answer: "Use a strong unique password, enable two-step verification and avoid suspicious links."
-        }
-      ],
-      summary: `In this course, students learned the meaning of computers, their history, types, hardware, software, input and output, memory, storage and basic security. These concepts form the foundation for further study in computing and technology.`
+        Wannan ilimi shi ne ginshiƙin fara koyon Computer Engineering.
+      `
     }
   ]
 };
 
+{
+  id: "html-css",
+  name: "HTML and CSS",
+  duration: "10 Lessons",
+  level: "Beginner",
+  introduction: `
+    HTML da CSS su ne ginshiƙan gina shafukan yanar gizo.
+    HTML yana tsara abubuwan da za su bayyana a shafi,
+    kamar rubutu, hotuna, links da forms.
+    CSS kuma yana tsara kamanni, launuka, girma da tsarin
+    yadda abubuwan za su bayyana a shafin.
+
+    A wannan course za ka koyi gina website daga farko,
+    ka tsara shi yadda zai iya aiki a waya da kwamfuta.
+  `,
+  objectives: [
+    "Fahimtar HTML da CSS.",
+    "Gina cikakken HTML document.",
+    "Amfani da headings, paragraphs, links da images.",
+    "Gina lists, tables da forms.",
+    "Amfani da CSS wajen tsara website.",
+    "Fahimtar CSS selectors da box model.",
+    "Gina responsive website.",
+    "Kammala ƙaramin aikin website."
+  ],
+  lessons: [
+    {
+      title: "1. Introduction to HTML",
+      explanation: `
+        HTML na nufin HyperText Markup Language.
+        Shi ne harshen da ake amfani da shi wajen tsara
+        abubuwan da ke cikin website.
+
+        HTML ba programming language ba ne kamar Python,
+        domin babban aikinsa shi ne tsara tsarin shafi.
+
+        Ana amfani da tags wajen nuna wa browser irin
+        abin da za a nuna.
+
+        Misali:
+        <h1>Welcome</h1>
+
+        Wannan yana nuna babban heading a shafi.
+
+        Yawancin HTML tags suna da opening tag da closing tag.
+        Misali: <p> da </p>.
+
+        Wasu tags kamar img ba sa buƙatar closing tag.
+      `,
+      keyTerms: [
+        "HTML: Harshen tsara abubuwan website.",
+        "Tag: Alamar HTML da ke bayyana wani abu.",
+        "Element: Cikakken HTML component.",
+        "Browser: Manhajar buɗe website."
+      ],
+      example: `
+        <h1>HG ACADEMY</h1>
+        <p>Learn Today. Build Tomorrow.</p>
+      `,
+      activity: "Rubuta heading mai sunanka sannan ka ƙara paragraph da ke bayyana kanka.",
+      questions: [
+        {
+          question: "Menene cikakken ma'anar HTML?",
+          answer: "HyperText Markup Language."
+        },
+        {
+          question: "Menene aikin HTML?",
+          answer: "Tsara abubuwan da za su bayyana a shafin website."
+        }
+      ]
+    },
+    {
+      title: "2. HTML Document Structure",
+      explanation: `
+        Kowanne HTML document yana da tsarin da browser
+        ke bi domin ya fahimci shafin.
+
+        <!DOCTYPE html> yana sanar da browser cewa
+        wannan HTML document ne na zamani.
+
+        <html> shi ne babban element na shafin.
+
+        <head> yana ɗauke da bayanan shafi, kamar title
+        da wasu settings.
+
+        <title> yana bayyana sunan shafin a browser tab.
+
+        <body> yana ɗauke da abubuwan da mai ziyara
+        zai gani a shafin.
+
+        Ka fahimci cewa HTML document yana buƙatar
+        tsari mai kyau domin ya zama mai sauƙin gyarawa.
+      `,
+      keyTerms: [
+        "DOCTYPE: Sanarwar nau'in HTML document.",
+        "Head: Wurin bayanan shafi.",
+        "Title: Sunan shafi.",
+        "Body: Abubuwan da ake gani a shafi."
+      ],
+      example: `
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+          <meta charset="UTF-8">
+          <title>My First Website</title>
+        </head>
+        <body>
+          <h1>Hello World</h1>
+          <p>My first web page.</p>
+        </body>
+        </html>
+      `,
+      activity: "Ƙirƙiri HTML file mai suna index.html sannan ka buɗe shi a browser.",
+      questions: [
+        {
+          question: "Wanne tag ne yake ɗauke da abubuwan da ake gani?",
+          answer: "body."
+        },
+        {
+          question: "Menene aikin title?",
+          answer: "Yana bayyana sunan shafin a browser tab."
+        }
+      ]
+    },
+    {
+      title: "3. Headings, Paragraphs and Text",
+      explanation: `
+        Ana amfani da headings wajen tsara taken shafi.
+        HTML yana da headings guda shida daga h1 zuwa h6.
+
+        h1 shi ne mafi girma a tsarin headings,
+        h6 kuma shi ne mafi ƙanƙanta.
+
+        <p> yana ƙirƙirar paragraph.
+
+        <strong> yana nuna rubutu mai muhimmanci,
+        <em> kuma yana nuna emphasis.
+
+        <hr> yana saka layi mai raba sassa.
+        <br> yana fara sabon layi.
+
+        Ka yi amfani da headings bisa tsarin ma'ana,
+        ba wai girman rubutu kawai ba.
+      `,
+      keyTerms: [
+        "Heading: Taken sashe.",
+        "Paragraph: Ƙungiyar rubutu.",
+        "Strong: Rubutu mai muhimmanci.",
+        "Emphasis: Jaddada wani rubutu."
+      ],
+      example: `
+        <h1>About HG ACADEMY</h1>
+        <h2>Our Mission</h2>
+        <p>We make learning easier.</p>
+        <strong>Learn every day.</strong>
+      `,
+      activity: "Ƙirƙiri shafi mai h1, h2 da paragraphs uku.",
+      questions: [
+        {
+          question: "Headings nawa HTML yake da su?",
+          answer: "Shida, daga h1 zuwa h6."
+        },
+        {
+          question: "Wanne tag ake amfani da shi wajen paragraph?",
+          answer: "p."
+        }
+      ]
+    },
+    {
+      title: "4. Links and Images",
+      explanation: `
+        Links suna taimaka wa mai amfani ya tashi daga
+        wani shafi zuwa wani.
+
+        Ana amfani da <a> wajen ƙirƙirar link.
+        href yana nuna adireshin da link zai buɗe.
+
+        Images suna ba website damar nuna hotuna.
+        Ana amfani da <img> wajen saka hoto.
+        src yana nuna adireshin hoton.
+        alt yana ba da bayanin hoton idan bai bayyana ba,
+        kuma yana taimaka wa masu amfani da screen readers.
+
+        Ka yi amfani da hotunan da kake da izinin amfani da su.
+      `,
+      keyTerms: [
+        "Anchor: Tag na ƙirƙirar link.",
+        "href: Adireshin link.",
+        "Image: Hoto.",
+        "src: Wurin da browser zai samo hoto.",
+        "alt: Bayanin hoto."
+      ],
+      example: `
+        <a href="https://example.com">Visit Website</a>
+
+        <img src="photo.jpg" alt="A student learning">
+      `,
+      activity: "Saka link zuwa wani website da hoto mai alt text a shafinka.",
+      questions: [
+        {
+          question: "Wanne attribute ake amfani da shi wajen link address?",
+          answer: "href."
+        },
+        {
+          question: "Menene amfanin alt?",
+          answer: "Bayyana abin da hoton yake nunawa."
+        }
+      ]
+    },
+    {
+      title: "5. HTML Lists and Tables",
+      explanation: `
+        Lists suna tsara abubuwa cikin jerin rubutu.
+
+        <ul> yana ƙirƙirar unordered list,
+        wato jerin da ba ya amfani da lambobi.
+
+        <ol> yana ƙirƙirar ordered list,
+        wato jerin da ke amfani da lambobi.
+
+        <li> yana wakiltar kowane abu a cikin list.
+
+        Tables kuma suna tsara bayanai cikin layuka da ginshiƙai.
+
+        <table> yana fara table.
+        <tr> yana ƙirƙirar row.
+        <th> yana nuna heading cell.
+        <td> yana nuna data cell.
+
+        Ya kamata a yi amfani da table wajen bayanan
+        da suka dace da tsarin layuka da ginshiƙai.
+      `,
+      keyTerms: [
+        "List: Jerin abubuwa.",
+        "Ordered List: Jerin abubuwa masu lambobi.",
+        "Unordered List: Jerin abubuwa marasa lambobi.",
+        "Table: Teburin bayanai.",
+        "Row: Layin table."
+      ],
+      example: `
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+
+        <table>
+          <tr>
+            <th>Name</th>
+            <th>Course</th>
+          </tr>
+          <tr>
+            <td>Ali</td>
+            <td>HTML</td>
+          </tr>
+        </table>
+      `,
+      activity: "Gina list na courses uku da table mai ɗauke da sunayen ɗalibai biyu.",
+      questions: [
+        {
+          question: "Menene bambanci tsakanin ul da ol?",
+          answer: "ul jerin abubuwa ne marasa lambobi; ol jerin abubuwa ne masu lambobi."
+        },
+        {
+          question: "Wanne tag ake amfani da shi wajen table row?",
+          answer: "tr."
+        }
+      ]
+    },
+    {
+      title: "6. HTML Forms",
+      explanation: `
+        Forms suna taimaka wa website tattara bayanai
+        daga masu amfani.
+
+        Ana amfani da su wajen registration, login,
+        neman bayanai da aika saƙonni.
+
+        <form> shi ne babban element na form.
+        <label> yana bayyana sunan input.
+        <input> yana karɓar bayanai.
+        <textarea> yana karɓar dogon rubutu.
+        <button> yana ƙirƙirar maballi.
+
+        type="email" yana taimaka wa browser duba
+        tsarin email. required yana nuna cewa dole ne
+        a cika wannan filin kafin submission.
+
+        HTML form shi kaɗai ba ya adana bayanai a database.
+        Ana buƙatar backend ko wani sabis domin sarrafa su.
+      `,
+      keyTerms: [
+        "Form: Tsarin tattara bayanai.",
+        "Input: Wurin shigar da bayanai.",
+        "Label: Sunan filin form.",
+        "Textarea: Wurin rubuta dogon saƙo.",
+        "Submit: Aika bayanan form."
+      ],
+      example: `
+        <form>
+          <label for="name">Full Name</label>
+          <input id="name" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" type="email" required>
+
+          <button type="submit">Register</button>
+        </form>
+      `,
+      activity: "Ƙirƙiri registration form mai name, email da password. Kada ka aika password zuwa wani wuri mara tsaro.",
+      questions: [
+        {
+          question: "Menene aikin form?",
+          answer: "Tattara bayanai daga mai amfani."
+        },
+        {
+          question: "Shin HTML form shi kaɗai yana adana bayanai a database?",
+          answer: "A'a, yana buƙatar backend ko wani sabis."
+        }
+      ]
+    },
+    {
+      title: "7. Introduction to CSS",
+      explanation: `
+        CSS na nufin Cascading Style Sheets.
+        Ana amfani da shi wajen tsara kamannin website.
+
+        HTML yana gina tsarin abubuwa, CSS kuma yana
+        ba su launi, girma, tazara da tsarin gani.
+
+        Akwai hanyoyi uku na saka CSS:
+
+        Inline CSS: Ana saka style a cikin HTML element.
+        Internal CSS: Ana saka style a cikin style tag.
+        External CSS: Ana saka CSS a wani file daban.
+
+        External CSS yana taimaka wa developer
+        ya raba tsarin website da kamanninsa.
+      `,
+      keyTerms: [
+        "CSS: Harshen tsara kamannin website.",
+        "Style: Dokar kamanni.",
+        "Inline CSS: CSS a cikin element.",
+        "Internal CSS: CSS a cikin style tag.",
+        "External CSS: CSS a cikin file daban."
+      ],
+      example: `
+        <style>
+          h1 {
+            color: green;
+            font-size: 30px;
+          }
+        </style>
+      `,
+      activity: "Canza launin heading da girman rubutu ta amfani da CSS.",
+      questions: [
+        {
+          question: "Menene cikakken ma'anar CSS?",
+          answer: "Cascading Style Sheets."
+        },
+        {
+          question: "Menene amfanin CSS?",
+          answer: "Tsara kamanni da layout na website."
+        }
+      ]
+    },
+    {
+      title: "8. CSS Selectors, Colours and Fonts",
+      explanation: `
+        CSS selectors suna zaɓar HTML elements da za a tsara.
+
+        Element selector yana zaɓar tag, kamar p.
+        Class selector yana amfani da dot, kamar .card.
+        ID selector yana amfani da #, kamar #header.
+
+        Ana iya tsara launi ta sunan launi,
+        HEX value ko RGB value.
+
+        font-family yana zaɓar nau'in rubutu.
+        font-size yana tsara girman rubutu.
+        font-weight yana tsara kaurin rubutu.
+
+        Ka zaɓi launuka masu sauƙin karantawa,
+        musamman idan rubutu da background suna da bambanci.
+      `,
+      keyTerms: [
+        "Selector: Abin da CSS ke amfani da shi wajen zaɓar element.",
+        "Class: Suna da elements da yawa za su iya rabawa.",
+        "ID: Suna na musamman ga element.",
+        "HEX: Tsarin rubuta launi.",
+        "Font Family: Nau'in rubutu."
+      ],
+      example: `
+        .card {
+          background-color: #f2f5f2;
+          color: #12352b;
+          font-family: Arial, sans-serif;
+          font-size: 18px;
+        }
+
+        #main-title {
+          color: blue;
+        }
+      `,
+      activity: "Ƙirƙiri class mai suna .student-card ka tsara background da font.",
+      questions: [
+        {
+          question: "Wace alama ake amfani da ita wajen class selector?",
+          answer: "Dot (.)."
+        },
+        {
+          question: "Wace alama ake amfani da ita wajen ID selector?",
+          answer: "Hash (#)."
+        }
+      ]
+    },
+    {
+      title: "9. CSS Box Model and Layout",
+      explanation: `
+        CSS Box Model yana bayyana yadda browser yake
+        lissafa girma da tazara na HTML elements.
+
+        Yana da sassa huɗu:
+
+        Content: Abin da ke cikin element.
+        Padding: Tazara tsakanin content da border.
+        Border: Iyakokin element.
+        Margin: Tazara tsakanin element da sauran abubuwa.
+
+        Ana amfani da display, flexbox da grid wajen
+        tsara abubuwa a shafi.
+
+        Flexbox yana taimakawa wajen tsara abubuwa
+        a layi ko ginshiƙi. CSS Grid kuma yana taimakawa
+        wajen tsara layout mai layuka da ginshiƙai.
+      `,
+      keyTerms: [
+        "Content: Abin da element ya ƙunsa.",
+        "Padding: Tazarar cikin element.",
+        "Border: Iyakokin element.",
+        "Margin: Tazarar wajen element.",
+        "Flexbox: Tsarin layout.",
+        "Grid: Tsarin layuka da ginshiƙai."
+      ],
+      example: `
+        .card {
+          padding: 20px;
+          border: 1px solid #cccccc;
+          margin: 15px;
+          display: flex;
+          gap: 10px;
+        }
+      `,
+      activity: "Gina card mai padding, border da margin.",
+      questions: [
+        {
+          question: "Menene bambanci tsakanin padding da margin?",
+          answer: "Padding tazara ce a cikin element; margin tazara ce a wajensa."
+        },
+        {
+          question: "Menene Flexbox?",
+          answer: "Tsarin CSS na tsara abubuwa a layi ko ginshiƙi."
+        }
+      ]
+    },
+    {
+      title: "10. Responsive Web Design and Final Project",
+      explanation: `
+        Responsive Web Design yana nufin gina website
+        wanda zai iya daidaita kamanninsa da girman screen.
+
+        Website ya kamata ya yi kyau a waya, tablet
+        da kwamfuta.
+
+        Ana amfani da viewport meta tag domin browser
+        ya tsara shafi bisa girman na'urar.
+
+        Media queries suna ba CSS damar amfani da
+        wasu dokoki bisa girman screen.
+
+        Ana kuma amfani da flexible widths, percentages,
+        Flexbox da Grid wajen gina responsive layout.
+
+        Aikin ƙarshe shi ne gina website na makaranta
+        mai home page, about section, courses section
+        da contact form.
+      `,
+      keyTerms: [
+        "Responsive Design: Website mai daidaita kansa da screen.",
+        "Viewport: Yankin shafin da ake gani.",
+        "Media Query: Dokar CSS bisa yanayin screen.",
+        "Mobile Friendly: Website mai sauƙin amfani a waya."
+      ],
+      example: `
+        <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+        <style>
+          .container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+          }
+
+          @media (max-width: 600px) {
+            .container {
+              grid-template-columns: 1fr;
+            }
+          }
+        </style>
+      `,
+      activity: "Gina shafin makaranta mai sassa huɗu, sannan ka gwada shi a waya da kwamfuta.",
+      questions: [
+        {
+          question: "Menene responsive design?",
+          answer: "Gina website da ke daidaita kamanninsa da girman screen."
+        },
+        {
+          question: "Menene amfanin media query?",
+          answer: "Canza CSS bisa girman screen ko wasu yanayin na'ura."
+        }
+      ]
+    }
+  ],
+  finalAssessment: [
+    {
+      question: "Menene HTML?",
+      answer: "HyperText Markup Language."
+    },
+    {
+      question: "Menene aikin CSS?",
+      answer: "Tsara kamanni da layout na website."
+    },
+    {
+      question: "Menene bambanci tsakanin class da ID?",
+      answer: "Class na iya kasancewa a elements da yawa; ID ana amfani da shi domin element na musamman."
+    },
+    {
+      question: "Menene CSS Box Model?",
+      answer: "Tsarin content, padding, border da margin."
+    },
+    {
+      question: "Menene responsive website?",
+      answer: "Website da ke daidaita kansa da girman na'urar."
+    }
+  ],
+  summary: `
+    A wannan course mun koyi HTML, tsarin HTML document,
+    rubutu, links, images, lists, tables da forms.
+    Mun kuma koyi CSS, selectors, launuka, fonts,
+    box model, layout da responsive design.
+
+    Bayan wannan course, ɗalibi ya kamata ya iya
+    gina ƙaramin website mai kyau da amfani.
+  `
+}
