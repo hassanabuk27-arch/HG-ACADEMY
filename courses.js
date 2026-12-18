@@ -1,916 +1,433 @@
 
+/* HG ACADEMY - COURSES
+   Faculties: 7
+   Total Courses: 37
+*/
+
 window.HG_COURSES = {
   "Computer Engineering": [
     {
       id: "computer-fundamentals",
-      name: "Computer Fundamentals",
-      duration: "8 Lessons",
+      title: "Computer Fundamentals",
+      faculty: "Computer Engineering",
       level: "Beginner",
-      introduction: `
-        Wannan course yana koyar da yadda kwamfuta take aiki,
-        nau'ikanta, sassan jikinta, manhajoji, memory da tsaro.
-        Za ka koyi yadda ake amfani da kwamfuta wajen karatu,
-        kasuwanci, sadarwa da warware matsaloli.
-      `,
+      duration: "8 Lessons",
+      description: "A complete introduction to computers, their history, types, hardware, software, memory, processing and responsible use.",
       objectives: [
-        "Fahimtar ma'anar kwamfuta.",
-        "Sanin tarihin ci gaban kwamfuta.",
-        "Bambance hardware da software.",
-        "Fahimtar input, processing, output da storage.",
-        "Sanin memory da hanyoyin adana bayanai.",
-        "Fahimtar tsaron kwamfuta."
+        "Explain what a computer is and how it works.",
+        "Understand the history and development of computers.",
+        "Identify different types of computers.",
+        "Understand computer hardware and software.",
+        "Explain input, processing, output and storage.",
+        "Understand computer memory and storage devices.",
+        "Recognise basic computer security principles."
       ],
       lessons: [
         {
-          title: "1. Introduction to Computers",
+          id: "lesson-1",
+          title: "Introduction to Computers",
           explanation: `
-            Computer na'ura ce ta lantarki wadda take karɓar bayanai,
-            sarrafa su bisa umarnin da aka ba ta, sannan ta fitar da
-            sakamako.
+A computer is an electronic device that receives data, processes it according to instructions, stores information and produces useful results.
 
-            Misali, idan ka shigar da 5 + 3 cikin calculator,
-            kwamfutar tana sarrafa lambobin ne ta nuna maka 8.
+A computer does not think like a human being. It follows instructions created by people through programs.
 
-            Ana amfani da kwamfuta a makarantu, asibitoci,
-            bankuna, kamfanoni, gidaje da wuraren kasuwanci.
+MAIN FUNCTIONS OF A COMPUTER
 
-            Muhimman ayyukan kwamfuta su ne:
-            1. Karɓar bayanai (Input).
-            2. Sarrafa bayanai (Processing).
-            3. Fitar da sakamako (Output).
-            4. Adana bayanai (Storage).
+1. Input: Receiving data through devices such as keyboards, microphones and scanners.
+2. Processing: Working on the received data according to instructions.
+3. Output: Presenting the result through a monitor, printer or speaker.
+4. Storage: Keeping data and information for future use.
+
+DATA AND INFORMATION
+
+Data refers to raw facts that have not yet been organised into meaningful form.
+
+Information is data that has been processed and arranged to make it useful.
+
+Example:
+The numbers 20, 30 and 40 are data. Their average, 30, is information produced through processing.
+
+CHARACTERISTICS OF COMPUTERS
+
+- Speed: Computers can perform many operations quickly.
+- Accuracy: They can produce accurate results when given correct instructions and data.
+- Storage: They can store large amounts of information.
+- Automation: They can perform programmed tasks automatically.
+- Consistency: They can repeat tasks without becoming tired.
+
+LIMITATIONS
+
+Computers depend on instructions, electricity or power sources, functioning components and reliable information. Incorrect input or instructions can produce incorrect results.
           `,
           keyTerms: [
-            "Computer: Na'urar sarrafa bayanai.",
-            "Data: Bayanai kafin a sarrafa su.",
-            "Information: Bayanai da aka sarrafa suka zama masu amfani.",
-            "Program: Umarnin da kwamfuta ke bi."
+            {term: "Computer", definition: "An electronic device that processes data according to instructions."},
+            {term: "Data", definition: "Raw facts that have not yet been processed."},
+            {term: "Information", definition: "Processed data that has meaning."},
+            {term: "Input", definition: "Data entered into a computer."},
+            {term: "Processing", definition: "The operations performed on data."}
           ],
-          example: `
-            A shagon sayar da kaya, mai sayarwa zai iya shigar da
-            farashin kaya da adadinsu. Computer za ta lissafa
-            jimillar kuɗin da abokin ciniki zai biya.
-          `,
-          activity: "Rubuta hanyoyi biyar da ake amfani da kwamfuta a rayuwar yau da kullum.",
+          example: "When a student enters examination scores into a computer, the scores are input data. The computer calculates the total and average, then displays the results as information.",
+          activity: "Write five examples of computers used in everyday life. Explain one task each computer performs.",
           questions: [
-            {
-              question: "Menene computer?",
-              answer: "Na'urar lantarki da ke karɓar bayanai, sarrafa su, sannan ta fitar da sakamako."
-            },
-            {
-              question: "Ka ambaci ayyukan kwamfuta guda biyu.",
-              answer: "Karɓar bayanai da sarrafa bayanai."
-            }
+            {question: "What is a computer?", answer: "An electronic device that receives and processes data according to instructions."},
+            {question: "What is the difference between data and information?", answer: "Data is raw facts, while information is processed data with meaning."},
+            {question: "Mention the four basic functions of a computer.", answer: "Input, processing, output and storage."}
           ]
         },
         {
-          title: "2. History and Generations of Computers",
+          id: "lesson-2",
+          title: "History and Generations of Computers",
           explanation: `
-            Kwamfuta ta samu ci gaba a hankali daga tsoffin kayan
-            lissafi zuwa kwamfutocin zamani.
+The development of computers happened over many years. Early calculating tools helped people perform mathematical tasks before electronic computers were developed.
 
-            A tarihi, mutane sun yi amfani da Abacus wajen lissafi.
-            Daga baya aka samar da injinan lissafi na zamani,
-            sannan aka ƙirƙiri kwamfutocin lantarki.
+IMPORTANT DEVELOPMENTS
 
-            Ana rarraba ci gaban kwamfuta zuwa generations biyar:
+1. Abacus: An early counting tool used for arithmetic.
+2. Mechanical calculators: Machines designed to assist with calculations.
+3. Early programmable ideas: Inventors developed concepts for machines that could follow instructions.
+4. Electronic computers: These introduced electronic components for processing information.
+5. Modern computers: Today's computers are smaller, faster and more powerful than many early machines.
 
-            Generation 1: Vacuum tubes ne ake amfani da su.
-            Generation 2: Transistors suka maye gurbin vacuum tubes.
-            Generation 3: Integrated Circuits (IC) suka zama ruwan dare.
-            Generation 4: Microprocessors suka ba da damar ƙananan computers.
-            Generation 5: An fi mayar da hankali kan Artificial Intelligence
-            da sarrafa bayanai cikin basira.
+GENERATIONS OF COMPUTERS
 
-            Wannan ci gaba ya sa kwamfuta ta zama ƙarama,
-            sauri, araha kuma mai ƙarfin aiki.
+First Generation:
+Used vacuum tubes. These machines were large, consumed much electricity and produced considerable heat.
+
+Second Generation:
+Used transistors, which were smaller and more reliable than vacuum tubes.
+
+Third Generation:
+Used integrated circuits, allowing many electronic components to be placed together.
+
+Fourth Generation:
+Used microprocessors, making personal computers more practical and widely available.
+
+Fifth Generation:
+Often associated with advanced computing developments such as artificial intelligence, natural language processing and parallel computing.
+
+WHY COMPUTER HISTORY MATTERS
+
+Studying computer history helps learners understand how technology changes and how earlier inventions contributed to modern digital systems.
           `,
           keyTerms: [
-            "Generation: Matakin ci gaban fasaha.",
-            "Transistor: Ƙaramin ɓangaren lantarki.",
-            "Microprocessor: Babban sashin sarrafa umarnin kwamfuta.",
-            "Artificial Intelligence: Fasahar da ke bai wa na'ura damar yin ayyukan basira."
+            {term: "Vacuum Tube", definition: "An electronic component used in early computers."},
+            {term: "Transistor", definition: "A semiconductor device used to control electronic signals."},
+            {term: "Integrated Circuit", definition: "A set of electronic components built onto a small chip."},
+            {term: "Microprocessor", definition: "A processor implemented on an integrated circuit."}
           ],
-          example: "Wayar Android tana amfani da fasahar microprocessor ta zamani.",
-          activity: "Jera generations biyar na kwamfuta daga na farko zuwa na biyar.",
+          example: "A modern smartphone uses highly integrated electronic components and is far smaller than many early electronic computers.",
+          activity: "Create a table showing the five computer generations, their major technology and one important feature of each.",
           questions: [
-            {
-              question: "Generation na biyu ya fi amfani da me?",
-              answer: "Transistors."
-            },
-            {
-              question: "Wace fasaha ce ta taimaka wajen samar da ƙananan computers?",
-              answer: "Microprocessors."
-            }
+            {question: "Which technology was used in first-generation computers?", answer: "Vacuum tubes."},
+            {question: "What replaced vacuum tubes in second-generation computers?", answer: "Transistors."},
+            {question: "What made personal computers more practical in the fourth generation?", answer: "The development of microprocessors."}
           ]
         },
         {
-          title: "3. Types of Computers",
+          id: "lesson-3",
+          title: "Types of Computers",
           explanation: `
-            Akwai nau'ikan kwamfuta daban-daban bisa girma,
-            ƙarfi da aikin da aka ƙera su domin yi.
+Computers can be classified according to size, processing power, purpose and the type of work they perform.
 
-            Supercomputer: Kwamfuta mai matuƙar ƙarfin sarrafa bayanai.
-            Mainframe: Ana amfani da ita wajen sarrafa bayanai masu yawa
-            a manyan hukumomi da bankuna.
-            Minicomputer: Nau'in kwamfuta mai matsakaicin ƙarfi.
-            Microcomputer: Kwamfutar da mutum zai iya amfani da ita
-            shi kaɗai, kamar desktop da laptop.
+1. SUPERCOMPUTERS
 
-            Haka kuma akwai kwamfutoci kamar tablet,
-            smartphone da wasu na'urorin da aka haɗa da intanet.
+These are extremely powerful computers designed to perform complex calculations. They are used in scientific research, weather modelling and other demanding tasks.
+
+2. MAINFRAME COMPUTERS
+
+Mainframes are designed to process large volumes of data and support many users. Large organisations may use them for important business operations.
+
+3. SERVERS
+
+Servers provide services or information to other computers over a network. A web server, for example, can deliver website pages to visitors.
+
+4. PERSONAL COMPUTERS
+
+These are computers designed for individual use. Desktop computers and laptops are common examples.
+
+5. MOBILE COMPUTERS
+
+Smartphones and tablets are portable computers that support communication, learning, entertainment and productivity.
+
+6. EMBEDDED COMPUTERS
+
+These are built into other devices to control particular functions, such as systems in vehicles or household equipment.
+
+Computers can also be classified as general-purpose or special-purpose systems.
           `,
           keyTerms: [
-            "Supercomputer: Kwamfuta mai matuƙar sauri da ƙarfi.",
-            "Mainframe: Kwamfuta don manyan ayyukan bayanai.",
-            "Desktop: Kwamfutar da ake amfani da ita a kan teburi.",
-            "Laptop: Kwamfutar da ake iya ɗauka."
+            {term: "Supercomputer", definition: "A very powerful computer for demanding calculations."},
+            {term: "Mainframe", definition: "A large system designed to handle substantial workloads and many users."},
+            {term: "Server", definition: "A computer or service that provides resources to other systems."},
+            {term: "Embedded Computer", definition: "A computer built into another device."}
           ],
-          example: "Laptop na ɗalibi misali ne na microcomputer.",
-          activity: "Rubuta bambance-bambance uku tsakanin desktop da laptop.",
+          example: "A laptop is a personal computer, while a computer built into a vehicle to manage a particular function is an embedded computer.",
+          activity: "List six types of computers and explain where each type may be used.",
           questions: [
-            {
-              question: "Wace kwamfuta ce ake amfani da ita wajen manyan lissafe-lissafe?",
-              answer: "Supercomputer."
-            },
-            {
-              question: "Ka ba da misali guda biyu na microcomputer.",
-              answer: "Desktop da laptop."
-            }
+            {question: "Which computers are used for highly demanding scientific calculations?", answer: "Supercomputers."},
+            {question: "What is a server?", answer: "A computer or service that provides resources to other computers."},
+            {question: "Give one example of an embedded computer.", answer: "A computer system built into a vehicle or household appliance."}
           ]
         },
         {
-          title: "4. Computer Hardware",
+          id: "lesson-4",
+          title: "Computer Hardware",
           explanation: `
-            Hardware su ne sassan kwamfuta da za ka iya gani
-            ko taɓawa.
+Hardware refers to the physical parts of a computer that can be seen and touched.
 
-            Misalai:
-            Monitor: Yana nuna rubutu da hotuna.
-            Keyboard: Ana amfani da shi wajen rubutu.
-            Mouse: Yana taimakawa wajen zaɓar abubuwa a screen.
-            CPU: Yana aiwatar da umarnin kwamfuta.
-            Printer: Yana fitar da rubutu ko hoto a takarda.
-            Speaker: Yana fitar da sauti.
+MAIN HARDWARE COMPONENTS
 
-            Hardware yana buƙatar software domin kwamfuta
-            ta iya yin ayyuka masu amfani.
+1. Central Processing Unit (CPU):
+The CPU executes instructions and performs calculations. It is often described as the brain of the computer.
+
+2. Motherboard:
+The main circuit board that connects important computer components.
+
+3. Random Access Memory (RAM):
+Temporary working memory used by programs while they are running. Its contents are generally lost when power is removed.
+
+4. Storage Drive:
+A device used to keep files and programs for longer periods. Examples include hard disk drives and solid-state drives.
+
+5. Input Devices:
+Devices used to enter data, such as keyboards, mice and scanners.
+
+6. Output Devices:
+Devices that present results, such as monitors, printers and speakers.
+
+7. Power Supply:
+Provides electrical power to the components of a computer.
+
+Hardware components work together. A computer needs compatible components and appropriate software to perform useful tasks.
           `,
           keyTerms: [
-            "Hardware: Sassan kwamfuta na zahiri.",
-            "Monitor: Allon nuna bayanai.",
-            "Keyboard: Na'urar shigar da rubutu.",
-            "Printer: Na'urar buga takardu."
+            {term: "Hardware", definition: "The physical components of a computer."},
+            {term: "CPU", definition: "The central processing unit that executes instructions."},
+            {term: "Motherboard", definition: "The main circuit board connecting computer components."},
+            {term: "RAM", definition: "Temporary working memory used by active programs."},
+            {term: "Storage Drive", definition: "A device used to store files and programs."}
           ],
-          example: "Idan ka rubuta sunanka da keyboard, keyboard ɗin hardware ne.",
-          activity: "Jero hardware guda goma da ka sani.",
+          example: "When typing a document, the keyboard sends input, the CPU processes instructions, RAM supports active work and the monitor displays the document.",
+          activity: "Draw a computer and label at least six hardware components. State the function of each.",
           questions: [
-            {
-              question: "Menene hardware?",
-              answer: "Sassan kwamfuta da ake iya gani ko taɓawa."
-            },
-            {
-              question: "Wace na'ura ake amfani da ita wajen shigar da rubutu?",
-              answer: "Keyboard."
-            }
+            {question: "What is computer hardware?", answer: "The physical parts of a computer."},
+            {question: "What is the function of the CPU?", answer: "It executes instructions and performs calculations."},
+            {question: "What is the difference between RAM and storage?", answer: "RAM provides temporary working memory, while storage keeps files for longer periods."}
           ]
         },
         {
-          title: "5. Computer Software",
+          id: "lesson-5",
+          title: "Computer Software",
           explanation: `
-            Software shi ne tsarin umarni ko manhajoji da ke gaya wa
-            kwamfuta abin da za ta yi.
+Software refers to the programs and instructions that tell computer hardware what to do.
 
-            Ba kamar hardware ba, software ba abu ne da ake iya
-            taɓawa kai tsaye ba.
+TYPES OF SOFTWARE
 
-            Operating System software ne da ke kula da aikin
-            kwamfuta. Misalai sun haɗa da Windows, Linux da Android.
+1. SYSTEM SOFTWARE
 
-            Application Software kuma manhaja ce da ake amfani da ita
-            wajen yin wani aiki na musamman, kamar rubutu,
-            lissafi ko gyaran hoto.
+System software manages computer hardware and provides a platform for applications.
 
-            Misalai sun haɗa da Microsoft Word, calculator
-            da web browsers.
+Examples include operating systems and device drivers.
+
+2. APPLICATION SOFTWARE
+
+Application software helps users perform particular tasks.
+
+Examples:
+- Word processors.
+- Spreadsheet programs.
+- Web browsers.
+- Presentation software.
+- Educational applications.
+
+3. UTILITY SOFTWARE
+
+Utility programs help maintain, protect or manage computer systems. Examples include backup and security tools.
+
+OPERATING SYSTEM
+
+An operating system manages resources such as memory, files, devices and running programs.
+
+Examples include Windows, Linux, macOS, Android and iOS.
+
+SOFTWARE INSTALLATION AND UPDATES
+
+Software should be obtained from trusted sources. Updates can correct errors, improve features and address security weaknesses.
+
+Users should respect software licences and avoid installing suspicious programs.
           `,
           keyTerms: [
-            "Software: Manhajoji da umarnin kwamfuta.",
-            "Operating System: Tsarin kula da aikin kwamfuta.",
-            "Application: Manhajar yin wani aiki.",
-            "Browser: Manhajar buɗe shafukan intanet."
+            {term: "Software", definition: "Programs and instructions used by a computer."},
+            {term: "Operating System", definition: "System software that manages computer resources."},
+            {term: "Application", definition: "Software designed to help users perform tasks."},
+            {term: "Driver", definition: "Software that helps an operating system communicate with hardware."}
           ],
-          example: "Microsoft Word software ne; keyboard hardware ne.",
-          activity: "Rubuta sunayen software guda biyar da ka taɓa amfani da su.",
+          example: "Android is an operating system. A browser installed on an Android phone is application software.",
+          activity: "Write down five software applications you know and explain the task each one performs.",
           questions: [
-            {
-              question: "Menene software?",
-              answer: "Manhaja ko umarni da ke taimaka wa kwamfuta yin aiki."
-            },
-            {
-              question: "Ka ambaci Operating System guda biyu.",
-              answer: "Windows da Android."
-            }
+            {question: "What is software?", answer: "Programs and instructions that tell a computer what to do."},
+            {question: "Give two examples of operating systems.", answer: "Android and Windows."},
+            {question: "What is application software?", answer: "Software designed to help users perform particular tasks."}
           ]
         },
         {
-          title: "6. Input, Processing, Output and Storage",
+          id: "lesson-6",
+          title: "Input, Processing, Output and Storage",
           explanation: `
-            Aikin kwamfuta yana da matakai huɗu masu muhimmanci.
+The Input-Processing-Output-Storage model explains how a computer handles information.
 
-            Input: Shigar da bayanai cikin kwamfuta.
-            Processing: Sarrafa bayanan da aka shigar.
-            Output: Nuna sakamakon da aka samu.
-            Storage: Adana bayanai domin amfani da su daga baya.
+INPUT
 
-            Misali, idan aka shigar da 10 da 5 cikin calculator,
-            waɗannan su ne input. Lissafin da calculator ta yi
-            shi ne processing. Amsar 15 ita ce output.
-            Idan aka adana sakamakon, wannan storage ne.
+Input is the data entered into a computer. Examples include text typed on a keyboard, images captured by a camera and sound recorded by a microphone.
+
+PROCESSING
+
+Processing involves operations performed on input data. The CPU executes instructions to calculate, compare, organise or transform information.
+
+OUTPUT
+
+Output is the result produced by a computer. It may appear on a screen, come through speakers or be printed on paper.
+
+STORAGE
+
+Storage keeps data and information so they can be used later.
+
+EXAMPLE
+
+When a student calculates examination results:
+1. Scores are entered as input.
+2. The computer calculates the total.
+3. The result is displayed as output.
+4. The result may be saved for future reference.
+
+This model is useful for understanding many computer systems.
           `,
           keyTerms: [
-            "Input: Shigar da bayanai.",
-            "Processing: Sarrafa bayanai.",
-            "Output: Sakamakon aiki.",
-            "Storage: Adana bayanai."
+            {term: "Input", definition: "Data entered into a computer."},
+            {term: "Processing", definition: "Operations performed on data."},
+            {term: "Output", definition: "Information produced by a computer."},
+            {term: "Storage", definition: "Keeping information for future use."}
           ],
-          example: "Keyboard na iya zama input device, monitor kuma output device.",
-          activity: "Bayyana matakai huɗu ta amfani da misalin shigar da sakamakon jarabawa.",
+          example: "A calculator receives numbers, performs a calculation and displays the answer.",
+          activity: "Describe the input, processing, output and storage stages involved when preparing a school report on a computer.",
           questions: [
-            {
-              question: "Menene input?",
-              answer: "Shigar da bayanai cikin kwamfuta."
-            },
-            {
-              question: "Menene output?",
-              answer: "Sakamakon da kwamfuta ta fitar bayan sarrafa bayanai."
-            }
+            {question: "What is input?", answer: "Data entered into a computer."},
+            {question: "Which component commonly performs processing instructions?", answer: "The CPU."},
+            {question: "What is output?", answer: "The result produced by a computer."}
           ]
         },
         {
-          title: "7. Computer Memory and Storage",
+          id: "lesson-7",
+          title: "Computer Memory and Storage",
           explanation: `
-            Computer memory tana taimaka wa kwamfuta riƙe bayanai
-            da umarnin da take buƙata yayin aiki.
+Memory and storage allow computers to hold data and instructions.
 
-            RAM tana riƙe bayanan da kwamfuta ke amfani da su a lokacin
-            da take aiki. Bayan an kashe kwamfuta, bayanan RAM
-            ba sa kasancewa a ciki.
+PRIMARY MEMORY
 
-            ROM tana riƙe wasu muhimman umarnin kwamfuta.
+RAM is working memory used by active programs. It is generally temporary.
 
-            Storage kuwa yana adana bayanai na dogon lokaci.
-            Misalai sun haɗa da Hard Disk Drive (HDD),
-            Solid State Drive (SSD), memory card da flash drive.
+ROM is non-volatile memory that stores information needed for particular system functions.
 
-            Ana auna girman bayanai da units kamar Byte,
-            Kilobyte, Megabyte, Gigabyte da Terabyte.
+SECONDARY STORAGE
+
+Secondary storage keeps information for longer periods.
+
+Examples include:
+- Hard Disk Drives (HDD).
+- Solid-State Drives (SSD).
+- USB flash drives.
+- Memory cards.
+- Optical discs.
+
+UNITS OF STORAGE
+
+A bit is a binary digit, either 0 or 1.
+A byte commonly contains 8 bits.
+Larger units include kilobytes, megabytes, gigabytes and terabytes.
+
+RAM AND STORAGE ARE DIFFERENT
+
+More RAM can help a computer handle more active tasks. More storage provides space for files, applications and other information.
+
+BACKUP
+
+A backup is an additional copy of important information. Backups help people recover data if the original copy becomes unavailable.
           `,
           keyTerms: [
-            "RAM: Memory da ke riƙe bayanai yayin aiki.",
-            "ROM: Memory mai riƙe wasu umarni.",
-            "HDD: Na'urar adana bayanai.",
-            "SSD: Storage mai amfani da flash memory.",
-            "Byte: Unit na auna bayanai."
+            {term: "RAM", definition: "Temporary working memory."},
+            {term: "ROM", definition: "Non-volatile memory used for particular system information."},
+            {term: "HDD", definition: "A storage device that uses magnetic disks."},
+            {term: "SSD", definition: "A storage device that uses flash memory."},
+            {term: "Backup", definition: "An additional copy of information kept for recovery."}
           ],
-          example: "Hotunan da ka ajiye a memory card suna cikin storage.",
-          activity: "Bayyana bambanci tsakanin RAM da storage da misalai.",
+          example: "A phone may have 4 GB of RAM and 64 GB of storage. These figures describe different resources and are not interchangeable.",
+          activity: "Compare RAM, ROM, HDD and SSD in a table. Include their main purposes.",
           questions: [
-            {
-              question: "Wane memory ne ke rasa bayanansa idan aka kashe kwamfuta?",
-              answer: "RAM."
-            },
-            {
-              question: "Ka ambaci na'urorin storage guda biyu.",
-              answer: "HDD da SSD."
-            }
+            {question: "What is RAM?", answer: "Temporary working memory used by active programs."},
+            {question: "What is secondary storage?", answer: "Storage used to keep information for longer periods."},
+            {question: "Why are backups important?", answer: "They help recover information if the original data is lost or damaged."}
           ]
         },
         {
-          title: "8. Computer Security and Responsible Use",
+          id: "lesson-8",
+          title: "Computer Security and Responsible Use",
           explanation: `
-            Computer security yana nufin kare kwamfuta da bayananta
-            daga asara, lalacewa ko amfani ba tare da izini ba.
+Computer security means protecting computer systems, accounts, networks and information from unauthorised access, damage or misuse.
 
-            Ya kamata mai amfani ya:
-            - Yi amfani da kalmomin sirri masu ƙarfi.
-            - Kada ya raba password da wasu.
-            - Yi sabunta software idan ya dace.
-            - Guji buɗe hanyoyin intanet da ba a yarda da su ba.
-            - Yi backup na muhimman bayanai.
-            - Yi amfani da intanet cikin mutunci da bin doka.
+COMMON SECURITY RISKS
 
-            Malware suna ne na software masu cutarwa.
-            Phishing kuma hanya ce ta yaudarar mutum domin ya
-            bayar da bayanansa na sirri.
+- Malware: Harmful software that may damage systems or misuse information.
+- Phishing: Deceptive messages designed to trick people into revealing information.
+- Weak passwords: Passwords that are easy to guess.
+- Unauthorised access: Access to systems or information without permission.
+- Data loss: Information becoming unavailable or damaged.
+
+BASIC PROTECTION
+
+1. Use strong, unique passwords.
+2. Enable multi-factor authentication where available.
+3. Keep operating systems and applications updated.
+4. Avoid suspicious links and unexpected attachments.
+5. Back up important files.
+6. Lock devices when not in use.
+7. Use trusted networks and websites.
+
+RESPONSIBLE COMPUTER USE
+
+Respect other people's privacy, intellectual property and accounts. Do not access systems without permission or share private information carelessly.
+
+DIGITAL CITIZENSHIP
+
+Digital citizenship means using technology responsibly, respectfully and safely.
           `,
           keyTerms: [
-            "Cybersecurity: Kare kwamfuta da bayananta.",
-            "Password: Kalmar sirri.",
-            "Malware: Software mai cutarwa.",
-            "Phishing: Yaudarar mutum domin satar bayanansa.",
-            "Backup: Kwafin bayanai domin kariya."
+            {term: "Cybersecurity", definition: "The protection of digital systems and information."},
+            {term: "Malware", definition: "Software designed to cause harm or misuse a system."},
+            {term: "Phishing", definition: "A deceptive attempt to obtain private information."},
+            {term: "Backup", definition: "An additional copy of important data."},
+            {term: "Digital Citizenship", definition: "Responsible and respectful use of digital technology."}
           ],
-          example: "Kada ka ba wani OTP ko password ɗinka ko da ya ce ma'aikacin banki ne.",
-          activity: "Rubuta dokoki biyar da za su taimaka wajen kare asusunka na intanet.",
+          example: "A student receives an unexpected message asking for an account password. The responsible action is not to share the password and to verify the message through an official channel.",
+          activity: "Prepare a list of ten rules for safe and responsible computer use.",
           questions: [
-            {
-              question: "Menene phishing?",
-              answer: "Hanyar yaudarar mutum domin samun bayanansa na sirri."
-            },
-            {
-              question: "Me ya kamata ka yi domin kare bayananka?",
-              answer: "Amfani da password mai ƙarfi da yin backup."
-            }
+            {question: "What is cybersecurity?", answer: "The protection of digital systems and information."},
+            {question: "What is phishing?", answer: "A deceptive attempt to obtain private information."},
+            {question: "Mention three ways to protect a computer account.", answer: "Use unique passwords, enable multi-factor authentication and avoid suspicious links."}
           ]
         }
       ],
       finalAssessment: [
-        {
-          question: "Menene computer?",
-          answer: "Na'urar lantarki da ke karɓar bayanai, sarrafa su da fitar da sakamako."
-        },
-        {
-          question: "Menene bambanci tsakanin hardware da software?",
-          answer: "Hardware ana iya gani ko taɓawa; software kuma manhaja ce ko umarni."
-        },
-        {
-          question: "Ka ambaci matakai huɗu na aikin kwamfuta.",
-          answer: "Input, Processing, Output da Storage."
-        },
-        {
-          question: "Menene bambanci tsakanin RAM da ROM?",
-          answer: "RAM tana riƙe bayanai yayin aiki; ROM tana riƙe wasu umarni."
-        },
-        {
-          question: "Ka ambaci hanyoyi biyu na kare kwamfuta.",
-          answer: "Amfani da password mai ƙarfi da yin backup."
-        }
+        {question: "Define a computer.", answer: "An electronic device that receives and processes data according to instructions."},
+        {question: "Name the four basic computer functions.", answer: "Input, processing, output and storage."},
+        {question: "What technology was used in first-generation computers?", answer: "Vacuum tubes."},
+        {question: "What is hardware?", answer: "The physical components of a computer."},
+        {question: "What is software?", answer: "Programs and instructions used by a computer."},
+        {question: "What is the role of an operating system?", answer: "It manages computer resources and provides services for applications."},
+        {question: "Explain the difference between RAM and secondary storage.", answer: "RAM is temporary working memory; secondary storage keeps files for longer periods."},
+        {question: "What is a backup?", answer: "An additional copy of information kept for recovery."},
+        {question: "What is phishing?", answer: "A deceptive attempt to obtain private information."},
+        {question: "Mention two responsible computer-use practices.", answer: "Respect privacy and use technology only with proper permission."}
       ],
-      summary: `
-        A wannan course mun koyi ma'anar kwamfuta, tarihinta,
-        nau'ikanta, hardware, software, yadda take sarrafa bayanai,
-        memory da storage, da kuma hanyoyin kare bayanai.
-
-        Wannan ilimi shi ne ginshiƙin fara koyon Computer Engineering.
-      `
-    }
-  ]
-};
-
-{
-  id: "html-css",
-  name: "HTML and CSS",
-  duration: "10 Lessons",
-  level: "Beginner",
-  introduction: `
-    HTML da CSS su ne ginshiƙan gina shafukan yanar gizo.
-    HTML yana tsara abubuwan da za su bayyana a shafi,
-    kamar rubutu, hotuna, links da forms.
-    CSS kuma yana tsara kamanni, launuka, girma da tsarin
-    yadda abubuwan za su bayyana a shafin.
-
-    A wannan course za ka koyi gina website daga farko,
-    ka tsara shi yadda zai iya aiki a waya da kwamfuta.
-  `,
-  objectives: [
-    "Fahimtar HTML da CSS.",
-    "Gina cikakken HTML document.",
-    "Amfani da headings, paragraphs, links da images.",
-    "Gina lists, tables da forms.",
-    "Amfani da CSS wajen tsara website.",
-    "Fahimtar CSS selectors da box model.",
-    "Gina responsive website.",
-    "Kammala ƙaramin aikin website."
-  ],
-  lessons: [
-    {
-      title: "1. Introduction to HTML",
-      explanation: `
-        HTML na nufin HyperText Markup Language.
-        Shi ne harshen da ake amfani da shi wajen tsara
-        abubuwan da ke cikin website.
-
-        HTML ba programming language ba ne kamar Python,
-        domin babban aikinsa shi ne tsara tsarin shafi.
-
-        Ana amfani da tags wajen nuna wa browser irin
-        abin da za a nuna.
-
-        Misali:
-        <h1>Welcome</h1>
-
-        Wannan yana nuna babban heading a shafi.
-
-        Yawancin HTML tags suna da opening tag da closing tag.
-        Misali: <p> da </p>.
-
-        Wasu tags kamar img ba sa buƙatar closing tag.
-      `,
-      keyTerms: [
-        "HTML: Harshen tsara abubuwan website.",
-        "Tag: Alamar HTML da ke bayyana wani abu.",
-        "Element: Cikakken HTML component.",
-        "Browser: Manhajar buɗe website."
-      ],
-      example: `
-        <h1>HG ACADEMY</h1>
-        <p>Learn Today. Build Tomorrow.</p>
-      `,
-      activity: "Rubuta heading mai sunanka sannan ka ƙara paragraph da ke bayyana kanka.",
-      questions: [
-        {
-          question: "Menene cikakken ma'anar HTML?",
-          answer: "HyperText Markup Language."
-        },
-        {
-          question: "Menene aikin HTML?",
-          answer: "Tsara abubuwan da za su bayyana a shafin website."
-        }
-      ]
-    },
-    {
-      title: "2. HTML Document Structure",
-      explanation: `
-        Kowanne HTML document yana da tsarin da browser
-        ke bi domin ya fahimci shafin.
-
-        <!DOCTYPE html> yana sanar da browser cewa
-        wannan HTML document ne na zamani.
-
-        <html> shi ne babban element na shafin.
-
-        <head> yana ɗauke da bayanan shafi, kamar title
-        da wasu settings.
-
-        <title> yana bayyana sunan shafin a browser tab.
-
-        <body> yana ɗauke da abubuwan da mai ziyara
-        zai gani a shafin.
-
-        Ka fahimci cewa HTML document yana buƙatar
-        tsari mai kyau domin ya zama mai sauƙin gyarawa.
-      `,
-      keyTerms: [
-        "DOCTYPE: Sanarwar nau'in HTML document.",
-        "Head: Wurin bayanan shafi.",
-        "Title: Sunan shafi.",
-        "Body: Abubuwan da ake gani a shafi."
-      ],
-      example: `
-        <!DOCTYPE html>
-        <html lang="en">
-        <head>
-          <meta charset="UTF-8">
-          <title>My First Website</title>
-        </head>
-        <body>
-          <h1>Hello World</h1>
-          <p>My first web page.</p>
-        </body>
-        </html>
-      `,
-      activity: "Ƙirƙiri HTML file mai suna index.html sannan ka buɗe shi a browser.",
-      questions: [
-        {
-          question: "Wanne tag ne yake ɗauke da abubuwan da ake gani?",
-          answer: "body."
-        },
-        {
-          question: "Menene aikin title?",
-          answer: "Yana bayyana sunan shafin a browser tab."
-        }
-      ]
-    },
-    {
-      title: "3. Headings, Paragraphs and Text",
-      explanation: `
-        Ana amfani da headings wajen tsara taken shafi.
-        HTML yana da headings guda shida daga h1 zuwa h6.
-
-        h1 shi ne mafi girma a tsarin headings,
-        h6 kuma shi ne mafi ƙanƙanta.
-
-        <p> yana ƙirƙirar paragraph.
-
-        <strong> yana nuna rubutu mai muhimmanci,
-        <em> kuma yana nuna emphasis.
-
-        <hr> yana saka layi mai raba sassa.
-        <br> yana fara sabon layi.
-
-        Ka yi amfani da headings bisa tsarin ma'ana,
-        ba wai girman rubutu kawai ba.
-      `,
-      keyTerms: [
-        "Heading: Taken sashe.",
-        "Paragraph: Ƙungiyar rubutu.",
-        "Strong: Rubutu mai muhimmanci.",
-        "Emphasis: Jaddada wani rubutu."
-      ],
-      example: `
-        <h1>About HG ACADEMY</h1>
-        <h2>Our Mission</h2>
-        <p>We make learning easier.</p>
-        <strong>Learn every day.</strong>
-      `,
-      activity: "Ƙirƙiri shafi mai h1, h2 da paragraphs uku.",
-      questions: [
-        {
-          question: "Headings nawa HTML yake da su?",
-          answer: "Shida, daga h1 zuwa h6."
-        },
-        {
-          question: "Wanne tag ake amfani da shi wajen paragraph?",
-          answer: "p."
-        }
-      ]
-    },
-    {
-      title: "4. Links and Images",
-      explanation: `
-        Links suna taimaka wa mai amfani ya tashi daga
-        wani shafi zuwa wani.
-
-        Ana amfani da <a> wajen ƙirƙirar link.
-        href yana nuna adireshin da link zai buɗe.
-
-        Images suna ba website damar nuna hotuna.
-        Ana amfani da <img> wajen saka hoto.
-        src yana nuna adireshin hoton.
-        alt yana ba da bayanin hoton idan bai bayyana ba,
-        kuma yana taimaka wa masu amfani da screen readers.
-
-        Ka yi amfani da hotunan da kake da izinin amfani da su.
-      `,
-      keyTerms: [
-        "Anchor: Tag na ƙirƙirar link.",
-        "href: Adireshin link.",
-        "Image: Hoto.",
-        "src: Wurin da browser zai samo hoto.",
-        "alt: Bayanin hoto."
-      ],
-      example: `
-        <a href="https://example.com">Visit Website</a>
-
-        <img src="photo.jpg" alt="A student learning">
-      `,
-      activity: "Saka link zuwa wani website da hoto mai alt text a shafinka.",
-      questions: [
-        {
-          question: "Wanne attribute ake amfani da shi wajen link address?",
-          answer: "href."
-        },
-        {
-          question: "Menene amfanin alt?",
-          answer: "Bayyana abin da hoton yake nunawa."
-        }
-      ]
-    },
-    {
-      title: "5. HTML Lists and Tables",
-      explanation: `
-        Lists suna tsara abubuwa cikin jerin rubutu.
-
-        <ul> yana ƙirƙirar unordered list,
-        wato jerin da ba ya amfani da lambobi.
-
-        <ol> yana ƙirƙirar ordered list,
-        wato jerin da ke amfani da lambobi.
-
-        <li> yana wakiltar kowane abu a cikin list.
-
-        Tables kuma suna tsara bayanai cikin layuka da ginshiƙai.
-
-        <table> yana fara table.
-        <tr> yana ƙirƙirar row.
-        <th> yana nuna heading cell.
-        <td> yana nuna data cell.
-
-        Ya kamata a yi amfani da table wajen bayanan
-        da suka dace da tsarin layuka da ginshiƙai.
-      `,
-      keyTerms: [
-        "List: Jerin abubuwa.",
-        "Ordered List: Jerin abubuwa masu lambobi.",
-        "Unordered List: Jerin abubuwa marasa lambobi.",
-        "Table: Teburin bayanai.",
-        "Row: Layin table."
-      ],
-      example: `
-        <ul>
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-        </ul>
-
-        <table>
-          <tr>
-            <th>Name</th>
-            <th>Course</th>
-          </tr>
-          <tr>
-            <td>Ali</td>
-            <td>HTML</td>
-          </tr>
-        </table>
-      `,
-      activity: "Gina list na courses uku da table mai ɗauke da sunayen ɗalibai biyu.",
-      questions: [
-        {
-          question: "Menene bambanci tsakanin ul da ol?",
-          answer: "ul jerin abubuwa ne marasa lambobi; ol jerin abubuwa ne masu lambobi."
-        },
-        {
-          question: "Wanne tag ake amfani da shi wajen table row?",
-          answer: "tr."
-        }
-      ]
-    },
-    {
-      title: "6. HTML Forms",
-      explanation: `
-        Forms suna taimaka wa website tattara bayanai
-        daga masu amfani.
-
-        Ana amfani da su wajen registration, login,
-        neman bayanai da aika saƙonni.
-
-        <form> shi ne babban element na form.
-        <label> yana bayyana sunan input.
-        <input> yana karɓar bayanai.
-        <textarea> yana karɓar dogon rubutu.
-        <button> yana ƙirƙirar maballi.
-
-        type="email" yana taimaka wa browser duba
-        tsarin email. required yana nuna cewa dole ne
-        a cika wannan filin kafin submission.
-
-        HTML form shi kaɗai ba ya adana bayanai a database.
-        Ana buƙatar backend ko wani sabis domin sarrafa su.
-      `,
-      keyTerms: [
-        "Form: Tsarin tattara bayanai.",
-        "Input: Wurin shigar da bayanai.",
-        "Label: Sunan filin form.",
-        "Textarea: Wurin rubuta dogon saƙo.",
-        "Submit: Aika bayanan form."
-      ],
-      example: `
-        <form>
-          <label for="name">Full Name</label>
-          <input id="name" type="text" required>
-
-          <label for="email">Email</label>
-          <input id="email" type="email" required>
-
-          <button type="submit">Register</button>
-        </form>
-      `,
-      activity: "Ƙirƙiri registration form mai name, email da password. Kada ka aika password zuwa wani wuri mara tsaro.",
-      questions: [
-        {
-          question: "Menene aikin form?",
-          answer: "Tattara bayanai daga mai amfani."
-        },
-        {
-          question: "Shin HTML form shi kaɗai yana adana bayanai a database?",
-          answer: "A'a, yana buƙatar backend ko wani sabis."
-        }
-      ]
-    },
-    {
-      title: "7. Introduction to CSS",
-      explanation: `
-        CSS na nufin Cascading Style Sheets.
-        Ana amfani da shi wajen tsara kamannin website.
-
-        HTML yana gina tsarin abubuwa, CSS kuma yana
-        ba su launi, girma, tazara da tsarin gani.
-
-        Akwai hanyoyi uku na saka CSS:
-
-        Inline CSS: Ana saka style a cikin HTML element.
-        Internal CSS: Ana saka style a cikin style tag.
-        External CSS: Ana saka CSS a wani file daban.
-
-        External CSS yana taimaka wa developer
-        ya raba tsarin website da kamanninsa.
-      `,
-      keyTerms: [
-        "CSS: Harshen tsara kamannin website.",
-        "Style: Dokar kamanni.",
-        "Inline CSS: CSS a cikin element.",
-        "Internal CSS: CSS a cikin style tag.",
-        "External CSS: CSS a cikin file daban."
-      ],
-      example: `
-        <style>
-          h1 {
-            color: green;
-            font-size: 30px;
-          }
-        </style>
-      `,
-      activity: "Canza launin heading da girman rubutu ta amfani da CSS.",
-      questions: [
-        {
-          question: "Menene cikakken ma'anar CSS?",
-          answer: "Cascading Style Sheets."
-        },
-        {
-          question: "Menene amfanin CSS?",
-          answer: "Tsara kamanni da layout na website."
-        }
-      ]
-    },
-    {
-      title: "8. CSS Selectors, Colours and Fonts",
-      explanation: `
-        CSS selectors suna zaɓar HTML elements da za a tsara.
-
-        Element selector yana zaɓar tag, kamar p.
-        Class selector yana amfani da dot, kamar .card.
-        ID selector yana amfani da #, kamar #header.
-
-        Ana iya tsara launi ta sunan launi,
-        HEX value ko RGB value.
-
-        font-family yana zaɓar nau'in rubutu.
-        font-size yana tsara girman rubutu.
-        font-weight yana tsara kaurin rubutu.
-
-        Ka zaɓi launuka masu sauƙin karantawa,
-        musamman idan rubutu da background suna da bambanci.
-      `,
-      keyTerms: [
-        "Selector: Abin da CSS ke amfani da shi wajen zaɓar element.",
-        "Class: Suna da elements da yawa za su iya rabawa.",
-        "ID: Suna na musamman ga element.",
-        "HEX: Tsarin rubuta launi.",
-        "Font Family: Nau'in rubutu."
-      ],
-      example: `
-        .card {
-          background-color: #f2f5f2;
-          color: #12352b;
-          font-family: Arial, sans-serif;
-          font-size: 18px;
-        }
-
-        #main-title {
-          color: blue;
-        }
-      `,
-      activity: "Ƙirƙiri class mai suna .student-card ka tsara background da font.",
-      questions: [
-        {
-          question: "Wace alama ake amfani da ita wajen class selector?",
-          answer: "Dot (.)."
-        },
-        {
-          question: "Wace alama ake amfani da ita wajen ID selector?",
-          answer: "Hash (#)."
-        }
-      ]
-    },
-    {
-      title: "9. CSS Box Model and Layout",
-      explanation: `
-        CSS Box Model yana bayyana yadda browser yake
-        lissafa girma da tazara na HTML elements.
-
-        Yana da sassa huɗu:
-
-        Content: Abin da ke cikin element.
-        Padding: Tazara tsakanin content da border.
-        Border: Iyakokin element.
-        Margin: Tazara tsakanin element da sauran abubuwa.
-
-        Ana amfani da display, flexbox da grid wajen
-        tsara abubuwa a shafi.
-
-        Flexbox yana taimakawa wajen tsara abubuwa
-        a layi ko ginshiƙi. CSS Grid kuma yana taimakawa
-        wajen tsara layout mai layuka da ginshiƙai.
-      `,
-      keyTerms: [
-        "Content: Abin da element ya ƙunsa.",
-        "Padding: Tazarar cikin element.",
-        "Border: Iyakokin element.",
-        "Margin: Tazarar wajen element.",
-        "Flexbox: Tsarin layout.",
-        "Grid: Tsarin layuka da ginshiƙai."
-      ],
-      example: `
-        .card {
-          padding: 20px;
-          border: 1px solid #cccccc;
-          margin: 15px;
-          display: flex;
-          gap: 10px;
-        }
-      `,
-      activity: "Gina card mai padding, border da margin.",
-      questions: [
-        {
-          question: "Menene bambanci tsakanin padding da margin?",
-          answer: "Padding tazara ce a cikin element; margin tazara ce a wajensa."
-        },
-        {
-          question: "Menene Flexbox?",
-          answer: "Tsarin CSS na tsara abubuwa a layi ko ginshiƙi."
-        }
-      ]
-    },
-    {
-      title: "10. Responsive Web Design and Final Project",
-      explanation: `
-        Responsive Web Design yana nufin gina website
-        wanda zai iya daidaita kamanninsa da girman screen.
-
-        Website ya kamata ya yi kyau a waya, tablet
-        da kwamfuta.
-
-        Ana amfani da viewport meta tag domin browser
-        ya tsara shafi bisa girman na'urar.
-
-        Media queries suna ba CSS damar amfani da
-        wasu dokoki bisa girman screen.
-
-        Ana kuma amfani da flexible widths, percentages,
-        Flexbox da Grid wajen gina responsive layout.
-
-        Aikin ƙarshe shi ne gina website na makaranta
-        mai home page, about section, courses section
-        da contact form.
-      `,
-      keyTerms: [
-        "Responsive Design: Website mai daidaita kansa da screen.",
-        "Viewport: Yankin shafin da ake gani.",
-        "Media Query: Dokar CSS bisa yanayin screen.",
-        "Mobile Friendly: Website mai sauƙin amfani a waya."
-      ],
-      example: `
-        <meta name="viewport"
-          content="width=device-width, initial-scale=1">
-
-        <style>
-          .container {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 15px;
-          }
-
-          @media (max-width: 600px) {
-            .container {
-              grid-template-columns: 1fr;
-            }
-          }
-        </style>
-      `,
-      activity: "Gina shafin makaranta mai sassa huɗu, sannan ka gwada shi a waya da kwamfuta.",
-      questions: [
-        {
-          question: "Menene responsive design?",
-          answer: "Gina website da ke daidaita kamanninsa da girman screen."
-        },
-        {
-          question: "Menene amfanin media query?",
-          answer: "Canza CSS bisa girman screen ko wasu yanayin na'ura."
-        }
-      ]
+      summary: "Students have studied the meaning and functions of computers, computer history, types of computers, hardware, software, data processing, memory, storage and basic cybersecurity. They should now be able to explain how computer systems work and how to use them responsibly."
     }
   ],
-  finalAssessment: [
-    {
-      question: "Menene HTML?",
-      answer: "HyperText Markup Language."
-    },
-    {
-      question: "Menene aikin CSS?",
-      answer: "Tsara kamanni da layout na website."
-    },
-    {
-      question: "Menene bambanci tsakanin class da ID?",
-      answer: "Class na iya kasancewa a elements da yawa; ID ana amfani da shi domin element na musamman."
-    },
-    {
-      question: "Menene CSS Box Model?",
-      answer: "Tsarin content, padding, border da margin."
-    },
-    {
-      question: "Menene responsive website?",
-      answer: "Website da ke daidaita kansa da girman na'urar."
-    }
-  ],
-  summary: `
-    A wannan course mun koyi HTML, tsarin HTML document,
-    rubutu, links, images, lists, tables da forms.
-    Mun kuma koyi CSS, selectors, launuka, fonts,
-    box model, layout da responsive design.
-
-    Bayan wannan course, ɗalibi ya kamata ya iya
-    gina ƙaramin website mai kyau da amfani.
-  `
-}
