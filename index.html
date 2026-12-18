@@ -108,3 +108,161 @@ const curricula={
 },
 "Economics":{
 "Introduction to Economics":["Meaning, scope and basic economic questions","Scarcity, choice and opportunity cost","Needs, wants and resources","Factors of production","Economic systems overview","Microeconomics and macroeconomics","Economics in daily life"]
+
+"Microeconomics":["Meaning and scope of microeconomics","Demand and the law of demand","Supply and the law of supply","Market equilibrium","Elasticity of demand and supply","Consumer choice and utility","Production, costs and revenue","Market structures and competition"],
+"Macroeconomics":["Meaning and scope of macroeconomics","National income and GDP concepts","Inflation and price stability","Unemployment and labour markets","Economic growth and development","Fiscal policy and government budgets","Monetary policy and central banking","International trade and exchange rates"],
+"Business Economics":["Meaning and scope of business economics","Business objectives and decision making","Demand forecasting concepts","Production and cost analysis","Pricing strategies and market competition","Revenue, profit and break-even concepts","Business risk and uncertainty","Business planning and economic environment"],
+"Financial Literacy":["Meaning and importance of financial literacy","Needs, wants and personal budgeting","Saving and financial goals","Bank accounts and digital payments","Interest, inflation and purchasing power","Borrowing, debt and responsible credit","Fraud awareness and financial safety","Introduction to investment and risk"]
+}
+};
+
+const allCourses=[];
+Object.keys(curricula).forEach(faculty=>{
+ Object.keys(curricula[faculty]).forEach(course=>{
+  allCourses.push({faculty,name:course,lessons:curricula[faculty][course]});
+ });
+});
+
+function showMessage(text,success=false){
+ const box=document.getElementById("message");
+ box.textContent=text;
+ box.className="notice"+(success?" success":"");
+ box.style.display="block";
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function hideMessage(){document.getElementById("message").style.display="none";}
+function showPage(page){
+ hideMessage();
+ ["home","faculties","courses","mycourses","learning","account"].forEach(id=>{
+  document.getElementById(id).classList.toggle("hidden",id!==page);
+ });
+ if(page==="faculties")renderFaculties();
+ if(page==="courses")renderAllCourses();
+ if(page==="mycourses")renderMyCourses();
+ if(page==="account")renderAccount();
+ if(page==="home")renderDashboard();
+}
+function userKey(){return currentUser?currentUser.uid:"guest";}
+function progressKey(){return "hgAcademyProgress_"+userKey();}
+function scoreKey(){return "hgAcademyScores_"+userKey();}
+function getProgress(){return JSON.parse(localStorage.getItem(progressKey())||"{}");}
+function saveProgress(data){localStorage.setItem(progressKey(),JSON.stringify(data));}
+function getScores(){return JSON.parse(localStorage.getItem(scoreKey())||"{}");}
+function saveScores(data){localStorage.setItem(scoreKey(),JSON.stringify(data));}
+
+async function register(){
+ const name=document.getElementById("regName").value.trim();
+ const email=document.getElementById("regEmail").value.trim();
+ const password=document.getElementById("regPassword").value;
+ if(!name||!email||!password){showMessage("Cika sunanka, email da password.");return;}
+ if(password.length<6){showMessage("Password ya kasance aƙalla haruffa 6.");return;}
+ try{
+  const result=await createUserWithEmailAndPassword(auth,email,password);
+  await setDoc(doc(db,"students",result.user.uid),{
+   name,email,createdAt:serverTimestamp(),accountType:"student"
+  });
+  showMessage("An buɗe account ɗinka cikin nasara.",true);
+ }catch(error){showMessage("Registration error: "+error.message);}
+}
+async function login(){
+ const email=document.getElementById("loginEmail").value.trim();
+ const password=document.getElementById("loginPassword").value;
+ if(!email||!password){showMessage("Shigar da email da password.");return;}
+ try{
+  await signInWithEmailAndPassword(auth,email,password);
+ }catch(error){showMessage("Login error: "+error.message);}
+}
+async function logout(){
+ try{await signOut(auth);}catch(error){showMessage(error.message);}
+}
+onAuthStateChanged(auth,async user=>{
+ currentUser=user;
+ if(user){
+  document.getElementById("auth").classList.add("hidden");
+  document.getElementById("navigation").classList.remove("hidden");
+  try{
+   const profile=await getDoc(doc(db,"students",user.uid));
+   const name=profile.exists()?profile.data().name:(user.email||"Student");
+   document.getElementById("studentWelcome").textContent="Welcome, "+name;
+   showPage("home");
+  }catch(error){
+   document.getElementById("studentWelcome").textContent="Welcome to HG ACADEMY";
+   showPage("home");
+  }
+ }else{
+  document.getElementById("auth").classList.remove("hidden");
+  document.getElementById("navigation").classList.add("hidden");
+  ["home","faculties","courses","mycourses","learning","account"].forEach(id=>document.getElementById(id).classList.add("hidden"));
+ }
+});
+
+function renderFaculties(){
+ const area=document.getElementById("facultyList");
+ area.innerHTML="";
+ Object.keys(curricula).forEach(faculty=>{
+  const count=Object.keys(curricula[faculty]).length;
+  const card=document.createElement("div");
+  card.className="card";
+  card.innerHTML="<h3></h3><p></p><button>Explore Faculty</button>";
+  card.querySelector("h3").textContent=faculty;
+  card.querySelector("p").textContent=count+" courses available";
+  card.querySelector("button").onclick=()=>renderFacultyCourses(faculty);
+  area.appendChild(card);
+ });
+}
+function renderFacultyCourses(faculty){
+ showPage("courses");
+ const area=document.getElementById("courseList");
+ area.innerHTML="<h3>"+faculty+"</h3>";
+ allCourses.filter(c=>c.faculty===faculty).forEach(c=>area.appendChild(courseCard(c)));
+}
+function courseCard(course){
+ const card=document.createElement("div");
+ card.className="course";
+ const title=document.createElement("h3");title.textContent=course.name;
+ const faculty=document.createElement("p");faculty.className="small";faculty.textContent=course.faculty;
+ const info=document.createElement("p");info.textContent=course.lessons.length+" lessons";
+ const btn=document.createElement("button");btn.textContent="View Course";
+ btn.onclick=()=>enrollCourse(course.name);
+ card.append(title,faculty,info,btn);
+ return card;
+}
+function renderAllCourses(){
+ const area=document.getElementById("courseList");area.innerHTML="";
+ allCourses.forEach(c=>area.appendChild(courseCard(c)));
+}
+async function getEnrollments(){
+ if(!currentUser)return [];
+ try{
+  const q=query(collection(db,"enrollments"),where("studentId","==",currentUser.uid));
+  const result=await getDocs(q);
+  return result.docs.map(d=>d.data().courseName);
+ }catch(error){
+  console.error(error);return [];
+ }
+}
+async function enrollCourse(courseName){
+ if(!currentUser){showMessage("Da fatan za ka fara login.");return;}
+ try{
+  const ref=doc(db,"enrollments",currentUser.uid+"_"+courseName.replace(/[^a-zA-Z0-9]/g,"_"));
+  await setDoc(ref,{studentId:currentUser.uid,courseName,enrolledAt:serverTimestamp()});
+  showMessage("An yi rajistar course ɗin cikin nasara.",true);
+  openCourse(courseName);
+ }catch(error){showMessage("Enrollment error: "+error.message);}
+}
+async function renderMyCourses(){
+ const area=document.getElementById("myCourseList");area.innerHTML="Loading courses...";
+ const enrolled=await getEnrollments();area.innerHTML="";
+ if(!enrolled.length){area.innerHTML="<div class='panel'><p>Ba ka yi enrollment a wani course ba tukuna.</p><button onclick=\"showPage('courses')\">Browse Courses</button></div>";return;}
+ enrolled.forEach(name=>{
+  const course=allCourses.find(c=>c.name===name);
+  if(course)area.appendChild(courseCard(course));
+ });
+}
+function renderAccount(){
+ if(!currentUser)return;
+ document.getElementById("accountEmail").textContent="Email: "+currentUser.email;
+ getDoc(doc(db,"students",currentUser.uid)).then(profile=>{
+  document.getElementById("accountName").textContent="Name: "+(profile.exists()?profile.data().name:"Student");
+ });
+}
