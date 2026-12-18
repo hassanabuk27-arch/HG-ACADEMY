@@ -9,32 +9,23 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f3f6fa;color:#172033;font-family:Arial,sans-serif}
-header{background:#082b24;color:white;padding:24px 18px}
-header h1{color:#d5b45b;margin:0;font-size:30px}
-header p{margin:7px 0}
-nav{display:flex;flex-wrap:wrap;gap:6px;background:white;padding:10px;position:sticky;top:0;z-index:5;box-shadow:0 2px 8px #ddd}
-button{border:0;border-radius:8px;padding:12px 15px;background:#087b58;color:white;font-weight:bold;cursor:pointer;margin:3px}
-button:disabled{opacity:.4;cursor:not-allowed}
-button.light{background:#e5f2ec;color:#075b43}
-main{max-width:1100px;margin:auto;padding:15px}
-.panel,.card{background:white;padding:17px;border-radius:13px;margin:12px 0;box-shadow:0 2px 12px #0000000b}
-input{display:block;width:100%;padding:13px;border:1px solid #ccd4df;border-radius:8px;margin:8px 0 14px;font-size:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.hidden{display:none!important}
-h2,h3,h4{color:#075b43}
-.notice{display:none;padding:13px;background:#ffefd5;color:#744b00;border-radius:8px;margin:10px 0;overflow-wrap:anywhere}
-.notice.success{background:#e4f6e9;color:#14532d}
-.small{font-size:13px;color:#64748b}
-.progress{height:11px;background:#e5e7eb;border-radius:20px;overflow:hidden;margin:10px 0}
-.progress span{display:block;height:100%;width:0;background:#087b58}
-.lesson-button{display:block;width:100%;text-align:left;margin:7px 0}
-.lesson-content{line-height:1.8;font-size:16px}
-.example{background:#edf7f1;padding:14px;border-left:4px solid #087b58;border-radius:7px;margin:12px 0}
-.question{background:#f3f6fa;padding:13px;border-radius:8px;margin:10px 0}
-.quiz-option{display:block;background:white;border:1px solid #d5dce5;padding:12px;border-radius:8px;margin:7px 0}
-.quiz-option input{display:inline-block;width:auto;margin:0 8px 0 0}
-.tag{display:inline-block;background:#e5f2ec;color:#075b43;padding:5px 9px;border-radius:20px;font-size:12px}
-footer{text-align:center;padding:25px;color:#64748b}
+header{background:#082b24;color:white;padding:22px 16px;text-align:center}
+header h1{margin:0;font-size:27px}
+header p{margin:7px 0 0;color:#d5e8df}
+main{max-width:850px;margin:22px auto;padding:12px}
+.card{background:white;padding:20px;margin-bottom:16px;border-radius:13px;box-shadow:0 3px 14px #0000000c}
+h2{color:#082b24;margin-top:0}
+input,button,select,textarea{width:100%;padding:13px;margin:7px 0;border-radius:8px;border:1px solid #ccd5d1;font-size:15px}
+button{background:#082b24;color:white;border:0;font-weight:bold;cursor:pointer}
+button.secondary{background:#e6eee9;color:#082b24}
+button.danger{background:#a52a2a}
+.small{font-size:13px;color:#66736d;line-height:1.6}
+.price{font-size:30px;color:#087b4b;font-weight:bold}
+.hidden{display:none}
+.course{border:1px solid #e1e8e4;padding:14px;border-radius:9px;margin:10px 0}
+.status{padding:10px;border-radius:8px;background:#fff5d9;color:#775600}
+.success{background:#e4f6eb;color:#176239}
+footer{text-align:center;padding:25px;color:#68746f}
 </style>
 </head>
 <body>
@@ -45,140 +36,113 @@ footer{text-align:center;padding:25px;color:#64748b}
 <p>Learn • Create • Grow</p>
 </header>
 
-<nav id="navigation" class="hidden">
-<button data-page="home">Home</button>
-<button data-page="faculties">Faculties</button>
-<button data-page="courses">Courses</button>
-<button data-page="mycourses">My Courses</button>
-<button data-page="account">Account</button>
-<button id="logoutBtn">Logout</button>
-</nav>
-
 <main>
-<div id="message" class="notice"></div>
 
-<section id="auth">
-<div class="panel">
-<h2>Welcome to HG ACADEMY</h2>
-<p>Learn new skills, gain knowledge and build your future.</p>
+<section id="authSection" class="card">
+<h2>Student Registration / Login</h2>
+<p class="small">Create your student account or log in if you already registered.</p>
 
-<h3>Student Registration</h3>
-<form id="registerForm">
-<label>Full Name</label>
-<input id="regName" type="text" placeholder="Enter your full name" required>
-<label>Email Address</label>
-<input id="regEmail" type="email" placeholder="Enter your email" required>
-<label>Password</label>
-<input id="regPassword" type="password" placeholder="At least 6 characters" minlength="6" required>
-<button type="submit">Create Account</button>
-</form>
+<div id="registerBox">
+<h3>Create Account</h3>
+<input id="fullName" placeholder="Full name">
+<input id="regEmail" type="email" placeholder="Email address">
+<input id="phone" placeholder="Phone number">
+<input id="regPassword" type="password" placeholder="Create password">
+<button onclick="register()">Register Now</button>
+</div>
 
 <hr>
-
+<div id="loginBox">
 <h3>Student Login</h3>
-<form id="loginForm">
-<label>Email Address</label>
-<input id="loginEmail" type="email" placeholder="Enter your email" required>
-<label>Password</label>
-<input id="loginPassword" type="password" placeholder="Enter your password" required>
-<button id="loginBtn" type="submit">Login</button>
-</form>
+<input id="loginEmail" type="email" placeholder="Email address">
+<input id="loginPassword" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
 </div>
+<p id="authMessage" class="small"></p>
 </section>
 
-<section id="home" class="hidden">
-<div class="panel">
+<section id="paymentSection" class="card hidden">
+<h2>Complete Your Registration</h2>
+<p>Your account has been created. Pay the registration fee below and submit your transaction reference for verification.</p>
+
+<div class="price">₦25,000</div>
+<p><b>Payment method:</b> OPay</p>
+<p><b>Account number:</b> 7038682870</p>
+<p><b>Account name:</b> Confirm the recipient's name in OPay before making payment.</p>
+
+<div class="status">
+After payment, enter your transaction reference below. Your courses will become available after Admin verifies your payment.
+</div>
+
+<input id="paymentReference" placeholder="Transaction reference">
+<input id="paymentDate" type="date">
+<button onclick="submitPayment()">Submit Payment for Verification</button>
+<p id="paymentMessage" class="small"></p>
+</section>
+
+<section id="pendingSection" class="card hidden">
+<h2>Payment Under Review</h2>
+<div class="status">
+Your payment submission has been received. Please wait while HG ACADEMY Admin verifies it.
+</div>
+<p id="pendingDetails"></p>
+<button class="secondary" onclick="refreshStatus()">Check Payment Status</button>
+</section>
+
+<section id="studentSection" class="hidden">
+<div class="card">
 <h2>Student Dashboard</h2>
-<h3 id="studentWelcome">Welcome</h3>
-<p>Welcome to HG ACADEMY. Learn, practise and grow.</p>
-<button data-page="courses">Explore Courses</button>
+<p id="studentWelcome"></p>
+<div class="status success">Your student account is approved.</div>
+<button class="secondary" onclick="showCourses()">Explore Courses</button>
+<button class="secondary" onclick="logout()">Logout</button>
 </div>
-<div class="grid">
-<div class="card"><h3>7 Faculties</h3><p>Explore different fields of knowledge.</p></div>
-<div class="card"><h3>37 Courses</h3><p>Learn through structured topics.</p></div>
-<div class="card"><h3>Learning Room</h3><p>Study and test your understanding.</p></div>
+
+<div id="coursesSection" class="card hidden">
+<h2>Available Faculties and Courses</h2>
+<div id="courseList"></div>
 </div>
-<div class="panel">
-<h3>Overall Learning Progress</h3>
-<p id="overallProgress">0 lessons completed</p>
-<div class="progress"><span id="overallBar"></span></div>
-<p id="quizAverage" class="small"></p>
+
+<div id="lessonSection" class="card hidden">
+<button class="secondary" onclick="showCourses()">← Back to Courses</button>
+<div id="lessonContent"></div>
 </div>
 </section>
 
-<section id="faculties" class="hidden">
-<h2>Our Faculties</h2>
-<div id="facultyList" class="grid"></div>
+<section id="adminSection" class="card hidden">
+<h2>Admin Dashboard</h2>
+<p class="small">Review payment submissions and approve eligible students.</p>
+<button class="secondary" onclick="loadPayments()">Refresh Payment Requests</button>
+<div id="paymentRequests"></div>
+<button class="danger" onclick="logout()">Logout</button>
 </section>
 
-<section id="courses" class="hidden">
-<h2>Course Catalogue</h2>
-<div id="courseList" class="grid"></div>
-</section>
-
-<section id="mycourses" class="hidden">
-<h2>My Courses</h2>
-<div id="myCourseList" class="grid"></div>
-</section>
-
-<section id="learning" class="hidden">
-<div class="panel">
-<button class="light" data-page="mycourses">Back to My Courses</button>
-<h2 id="learningTitle"></h2>
-<p id="learningFaculty"></p>
-<p id="courseProgress"></p>
-<div class="progress"><span id="courseBar"></span></div>
-<div id="courseIntroduction"></div>
-<h3>Course Modules and Lessons</h3>
-<div id="lessonList"></div>
-<div id="lessonContent" class="card lesson-content">
-<p>Select a lesson to begin.</p>
-</div>
-</div>
-</section>
-
-<section id="account" class="hidden">
-<div class="panel">
-<h2>Student Account</h2>
-<p id="accountName"></p>
-<p id="accountEmail"></p>
-<p>Account type: Student</p>
-</div>
-</section>
 </main>
 
 <footer>
-<strong>HG ACADEMY</strong>
-<p>Learn Today. Build Tomorrow.</p>
-<p class="small">Educational learning platform. Courses do not grant professional licences.</p>
+<b>HG ACADEMY</b><br>
+Learn Today. Build Tomorrow.<br>
+<small>© 2026 HG ACADEMY</small>
 </footer>
 
 <script type="module">
-import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+import {initializeApp}
+from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
 
 import {
- getAuth,
- createUserWithEmailAndPassword,
- signInWithEmailAndPassword,
- signOut,
- onAuthStateChanged
+getAuth,createUserWithEmailAndPassword,
+signInWithEmailAndPassword,signOut,
+onAuthStateChanged
 } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
 
 import {
- getFirestore,
- doc,
- setDoc,
- getDoc,
- collection,
- query,
- where,
- getDocs,
- serverTimestamp
+getFirestore,doc,setDoc,getDoc,
+collection,addDoc,getDocs,query,where,
+updateDoc,serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
 
-/* FIREBASE CONFIGURATION */
 const firebaseConfig={
- apiKey:"AIzaSyBm0ROr9cdTdlfpIeB459fZVVGNbwkGBd4",
+ apiKey:"AIzaSyBm0RO9cdTdlfpIeB459fZVVGNbwkGBd4",
  authDomain:"hg-academy-49add.firebaseapp.com",
  projectId:"hg-academy-49add",
  storageBucket:"hg-academy-49add.firebasestorage.app",
@@ -192,862 +156,366 @@ const auth=getAuth(app);
 const db=getFirestore(app);
 
 let currentUser=null;
-let activeCourse=null;
-let activeLessons=[];
-let currentLessonIndex=0;
+let currentStudent=null;
+let isAdmin=false;
 
-const curricula={
-"Computer Engineering":{
-"Computer Fundamentals":[
-"Meaning and history of computers","Characteristics and uses of computers",
-"Types and generations of computers","Computer hardware and software",
-"Input, output and storage devices","CPU, RAM, ROM and motherboard",
-"Operating systems and file management","Computer networks and internet safety"
+const faculties={
+"Computer Engineering":[
+"Computer Fundamentals",
+"HTML and CSS",
+"JavaScript",
+"Python Programming",
+"Web Development",
+"Database Systems"
 ],
-"HTML and CSS":[
-"How the web works","HTML document structure",
-"Headings, paragraphs and links","Images, lists and tables",
-"HTML forms and input elements","CSS selectors and syntax",
-"Colours, fonts and spacing","CSS box model and positioning",
-"Flexbox and responsive design","Building a complete website"
+"Fisheries":[
+"Introduction to Fisheries",
+"Fish Biology",
+"Aquaculture",
+"Fish Nutrition",
+"Fish Processing"
 ],
-"JavaScript":[
-"Introduction to JavaScript","Variables and data types",
-"Operators and expressions","Conditions and decisions",
-"Loops and repetition","Functions and scope",
-"Arrays and objects","DOM manipulation",
-"Events and form validation","Building an interactive project"
+"Agriculture":[
+"Introduction to Agriculture",
+"Crop Production",
+"Soil Science",
+"Animal Production",
+"Agricultural Economics",
+"Farm Management"
 ],
-"Python Programming":[
-"Introduction to Python","Variables and data types",
-"Input and output","Operators and expressions",
-"Conditions and decision making","Loops",
-"Functions","Lists and dictionaries",
-"Files and error handling","Building a simple program"
+"Nursing":[
+"Introduction to Nursing",
+"Human Anatomy",
+"First Aid Education",
+"Community Health",
+"Basic Patient Care"
 ],
-"Web Development":[
-"Introduction to web development","Client and server",
-"HTML page structure","CSS design",
-"JavaScript interaction","Forms and validation",
-"APIs and JSON","Website accessibility",
-"Testing and debugging","Website deployment"
+"Medicine":[
+"Introduction to Medical Science",
+"Human Physiology",
+"Medical Terminology",
+"Public Health",
+"Medical Ethics"
 ],
-"Database Systems":[
-"Introduction to databases","Tables and records",
-"Data types","Primary and foreign keys",
-"Database relationships","SQL SELECT",
-"SQL INSERT and UPDATE","Database joins",
-"Data security and backups","Database project"
+"Pharmacy":[
+"Introduction to Pharmacy",
+"Pharmaceutical Science",
+"Drug Safety Education",
+"Pharmacology Basics",
+"Pharmacy Practice"
+],
+"Economics":[
+"Introduction to Economics",
+"Microeconomics",
+"Macroeconomics",
+"Business Economics",
+"Financial Literacy"
 ]
-},
-"Fisheries":{
-"Introduction to Fisheries":[
-"Meaning and importance of fisheries","Capture and culture fisheries",
-"Freshwater and marine environments","Fisheries resources",
-"Fisheries and livelihoods","Responsible fisheries"
-],
-"Fish Biology":[
-"Fish body structure","Fish classification","Fish skeleton and muscles",
-"Fish respiration","Fish digestion","Fish reproduction",
-"Fish behaviour","Fish adaptation"
-],
-"Aquaculture":[
-"Introduction to aquaculture","Aquaculture systems",
-"Fish farm site selection","Pond preparation concepts",
-"Species selection","Fish feeding and growth",
-"Water quality awareness","Harvesting and farm records"
-],
-"Fish Nutrition":[
-"Introduction to fish nutrition","Nutrients and their functions",
-"Protein and energy","Vitamins and minerals",
-"Natural and formulated feeds","Feed quality",
-"Feeding behaviour","Nutrition records"
-],
-"Fish Processing":[
-"Fish quality and freshness","Fish handling hygiene",
-"Food safety principles","Fish preservation methods",
-"Drying and smoking concepts","Packaging and labelling",
-"Storage and quality assurance","Fish marketing"
-]
-},
-"Agriculture":{
-"Introduction to Agriculture":[
-"Meaning and importance of agriculture","History of farming",
-"Types of farming systems","Agricultural resources",
-"Agriculture and food security","Sustainable agriculture"
-],
-"Crop Production":[
-"Crop classification","Seed quality and germination",
-"Land preparation","Planting methods",
-"Crop growth stages","Soil fertility",
-"Weeds and crop health","Harvesting and storage"
-],
-"Soil Science":[
-"Soil formation","Soil components",
-"Soil texture and structure","Soil profile",
-"Soil water and air","Soil pH",
-"Soil fertility","Soil conservation"
-],
-"Animal Production":[
-"Introduction to livestock","Animal classification",
-"Animal housing","Animal nutrition",
-"Animal growth and reproduction","Animal welfare",
-"Animal health awareness","Livestock farm records"
-],
-"Agricultural Economics":[
-"Introduction to agricultural economics","Scarcity and choice",
-"Demand and supply","Production costs",
-"Agricultural markets","Agricultural prices",
-"Farm risks","Rural development"
-],
-"Farm Management":[
-"Farm planning","Farm resources",
-"Farm budgeting","Labour management",
-"Farm records","Risk management",
-"Farm marketing","Farm profitability"
-]
-},
-"Nursing":{
-"Introduction to Nursing":[
-"Meaning and history of nursing","Roles of nurses",
-"Communication in healthcare","Patient dignity and rights",
-"Healthcare teamwork","Ethics and accountability"
-],
-"Human Anatomy":[
-"Introduction to human anatomy","Cells and tissues",
-"Skeletal system","Muscular system",
-"Circulatory system","Respiratory system",
-"Digestive system","Nervous system",
-"Urinary and reproductive systems"
-],
-"First Aid Education":[
-"Meaning and aims of first aid","Scene safety",
-"Recognising emergencies","Getting qualified assistance",
-"Basic wound awareness","Burn and injury prevention",
-"Emergency communication","First aid preparedness"
-],
-"Community Health":[
-"Meaning of community health","Health determinants",
-"Health promotion","Water and sanitation",
-"Immunisation education","Maternal and child health",
-"Disease prevention","Community health education"
-],
-"Basic Patient Care":[
-"Person-centred care","Patient communication",
-"Infection prevention principles","Hand hygiene awareness",
-"Nutrition and hydration","Patient comfort and dignity",
-"Safety and observation","Documentation and teamwork"
-]
-},
-"Medicine":{
-"Introduction to Medical Science":[
-"Meaning of medical science","History of medicine",
-"Scientific method","Health and illness",
-"Healthcare teams","Medical ethics"
-],
-"Human Physiology":[
-"Homeostasis","Cells and body fluids",
-"Nervous system","Endocrine system",
-"Cardiovascular system","Respiratory system",
-"Digestive system","Kidney function concepts",
-"Immune and reproductive systems"
-],
-"Medical Terminology":[
-"Medical word roots","Prefixes and suffixes",
-"Directional terms","Body regions",
-"Common medical abbreviations","Symptoms and signs",
-"Diagnostic terminology","Medical documentation"
-],
-"Public Health":[
-"Meaning of public health","Population health",
-"Disease prevention","Health promotion",
-"Environmental health","Disease surveillance concepts",
-"Health systems","Public health communication"
-],
-"Medical Ethics":[
-"Ethical principles","Respect and dignity",
-"Patient autonomy","Consent concepts",
-"Privacy and confidentiality","Professional accountability",
-"Fairness in healthcare","Research ethics"
-]
-},
-"Pharmacy":{
-"Introduction to Pharmacy":[
-"Meaning and history of pharmacy","Branches of pharmacy",
-"Roles of pharmacists","Pharmacy settings",
-"Medicine information","Professional ethics"
-],
-"Pharmaceutical Science":[
-"Introduction to dosage forms","Routes of administration",
-"Pharmaceutical ingredients","Medicine formulation concepts",
-"Medicine stability","Packaging and storage",
-"Quality assurance","Pharmaceutical research"
-],
-"Drug Safety Education":[
-"Introduction to medicine safety","Understanding medicine labels",
-"Adverse effects awareness","Medicine interaction awareness",
-"Medicine storage","Expiry and disposal",
-"Medication error prevention","Responsible medicine use"
-],
-"Pharmacology Basics":[
-"Meaning of pharmacology","Drug classification",
-"Absorption and distribution","Metabolism and elimination",
-"Drug receptors","Therapeutic effects",
-"Adverse effects awareness","Medicine safety"
-],
-"Pharmacy Practice":[
-"Pharmacy settings","Pharmacy workflow",
-"Patient communication","Medicine inventory",
-"Documentation","Quality assurance",
-"Public health and pharmacy","Professional responsibility"
-]
-},
-"Economics":{
-"Introduction to Economics":[
-"Meaning of economics","Scarcity and choice",
-"Needs and wants","Factors of production",
-"Economic systems","Microeconomics and macroeconomics",
-"Economics in daily life"
-],
-"Microeconomics":[
-"Introduction to microeconomics","Demand",
-"Supply","Market equilibrium",
-"Elasticity","Consumer choice",
-"Production and costs","Market structures"
-],
-"Macroeconomics":[
-"Introduction to macroeconomics","National income",
-"Gross domestic product","Inflation",
-"Unemployment","Economic growth",
-"Fiscal policy","Monetary policy"
-],
-"Business Economics":[
-"Introduction to business economics","Business objectives",
-"Demand forecasting","Production costs",
-"Pricing strategies","Revenue and profit",
-"Business risks","Business planning"
-],
-"Financial Literacy":[
-"Introduction to financial literacy","Needs and wants",
-"Personal budgeting","Saving and financial goals",
-"Banking and digital payments","Interest and inflation",
-"Borrowing and debt awareness","Fraud awareness and financial safety"
-]
-}
 };
 
-const allCourses=[];
-Object.keys(curricula).forEach(faculty=>{
- Object.keys(curricula[faculty]).forEach(name=>{
-  allCourses.push({
-   faculty,
-   name,
-   lessons:curricula[faculty][name]
-  });
- });
-});
-
-/* BASIC HELPERS */
 const $=id=>document.getElementById(id);
 
-function message(text,success=false){
- const box=$("message");
- box.textContent=text;
- box.className="notice"+(success?" success":"");
- box.style.display="block";
- window.scrollTo({top:0,behavior:"smooth"});
+function message(id,text){
+$(id).textContent=text;
 }
 
-function clearMessage(){
- $("message").style.display="none";
+function hideAll(){
+["authSection","paymentSection","pendingSection",
+"studentSection","adminSection"].forEach(id=>{
+$(id).classList.add("hidden");
+});
 }
 
-function showPage(page){
- clearMessage();
- const pages=["home","faculties","courses","mycourses","learning","account"];
- pages.forEach(id=>{
-  $(id).classList.toggle("hidden",id!==page);
- });
- if(page==="faculties")renderFaculties();
- if(page==="courses")renderAllCourses();
- if(page==="mycourses")renderMyCourses();
- if(page==="home")renderDashboard();
- if(page==="account")renderAccount();
+async function register(){
+const name=$("fullName").value.trim();
+const email=$("regEmail").value.trim();
+const phone=$("phone").value.trim();
+const password=$("regPassword").value;
+
+if(!name||!email||!phone||password.length<6){
+message("authMessage","Please complete all fields. Password must contain at least 6 characters.");
+return;
 }
 
-document.querySelectorAll("[data-page]").forEach(button=>{
- button.addEventListener("click",()=>{
-  showPage(button.dataset.page);
- });
+try{
+const result=await createUserWithEmailAndPassword(auth,email,password);
+await setDoc(doc(db,"students",result.user.uid),{
+name,email,phone,
+paymentStatus:"unpaid",
+accountStatus:"pending",
+createdAt:serverTimestamp()
 });
+message("authMessage","Account created successfully.");
+}catch(e){
+message("authMessage",e.message);
+}
+}
 
-/* AUTHENTICATION */
-$("registerForm").addEventListener("submit",async event=>{
- event.preventDefault();
- clearMessage();
+async function login(){
+try{
+await signInWithEmailAndPassword(
+auth,$("loginEmail").value.trim(),
+$("loginPassword").value
+);
+}catch(e){
+message("authMessage",e.message);
+}
+}
 
- const name=$("regName").value.trim();
- const email=$("regEmail").value.trim();
- const password=$("regPassword").value;
-
- if(!name||!email||!password){
-  message("Please complete all registration fields.");
-  return;
- }
-
- if(password.length<6){
-  message("Password must contain at least 6 characters.");
-  return;
- }
-
- const button=$("registerForm").querySelector("button");
- button.disabled=true;
- button.textContent="Creating account...";
-
- try{
-  const result=await createUserWithEmailAndPassword(auth,email,password);
-
-  await setDoc(doc(db,"students",result.user.uid),{
-   name:name,
-   email:email,
-   accountType:"student",
-   createdAt:serverTimestamp()
-  });
-
-  message("Your account has been created successfully.",true);
- }catch(error){
-  message("Registration failed: "+error.message);
- }finally{
-  button.disabled=false;
-  button.textContent="Create Account";
- }
-});
-
-$("loginForm").addEventListener("submit",async event=>{
- event.preventDefault();
- clearMessage();
-
- const email=$("loginEmail").value.trim();
- const password=$("loginPassword").value;
-
- if(!email||!password){
-  message("Enter your email and password.");
-  return;
- }
-
- const button=$("loginBtn");
- button.disabled=true;
- button.textContent="Logging in...";
-
- try{
-  await signInWithEmailAndPassword(auth,email,password);
-  message("Login successful.",true);
- }catch(error){
-  let text=error.message;
-  if(error.code==="auth/invalid-credential"||error.code==="auth/wrong-password"){
-   text="Incorrect email or password. Please check and try again.";
-  }
-  if(error.code==="auth/user-not-found"){
-   text="This account does not exist. Please register first.";
-  }
-  if(error.code==="auth/too-many-requests"){
-   text="Too many attempts. Please wait and try again later.";
-  }
-  message("Login failed: "+text);
- }finally{
-  button.disabled=false;
-  button.textContent="Login";
- }
-});
-
-$("logoutBtn").addEventListener("click",async()=>{
- try{
-  await signOut(auth);
-  message("You have logged out successfully.",true);
- }catch(error){
-  message(error.message);
- }
-});
+async function logout(){
+await signOut(auth);
+location.reload();
+}
 
 onAuthStateChanged(auth,async user=>{
- currentUser=user;
+currentUser=user;
+hideAll();
 
- if(user){
-  $("auth").classList.add("hidden");
-  $("navigation").classList.remove("hidden");
+if(!user){
+$("authSection").classList.remove("hidden");
+return;
+}
 
-  let name=user.email||"Student";
+try{
+const adminSnap=await getDoc(doc(db,"admins",user.uid));
+isAdmin=adminSnap.exists() &&
+adminSnap.data().role==="admin";
 
-  try{
-   const profile=await getDoc(doc(db,"students",user.uid));
-   if(profile.exists()){
-    name=profile.data().name||name;
-   }
-  }catch(error){
-   console.error(error);
-  }
+if(isAdmin){
+$("adminSection").classList.remove("hidden");
+loadPayments();
+return;
+}
 
-  $("studentWelcome").textContent="Welcome, "+name;
-  $("accountName").textContent="Name: "+name;
-  $("accountEmail").textContent="Email: "+user.email;
+const snap=await getDoc(doc(db,"students",user.uid));
 
-  showPage("home");
- }else{
-  $("auth").classList.remove("hidden");
-  $("navigation").classList.add("hidden");
+if(!snap.exists()){
+$("authSection").classList.remove("hidden");
+message("authMessage","Student profile was not found.");
+return;
+}
 
-  ["home","faculties","courses","mycourses","learning","account"].forEach(id=>{
-   $(id).classList.add("hidden");
-  });
- }
+currentStudent=snap.data();
+
+if(currentStudent.accountStatus==="approved"){
+$("studentSection").classList.remove("hidden");
+$("studentWelcome").textContent=
+"Welcome, "+currentStudent.name+". Your learning journey starts here.";
+}else if(currentStudent.paymentStatus==="submitted"){
+$("pendingSection").classList.remove("hidden");
+message("pendingDetails","Your payment is waiting for Admin verification.");
+}else{
+$("paymentSection").classList.remove("hidden");
+}
+}catch(e){
+$("authSection").classList.remove("hidden");
+message("authMessage",e.message);
+}
 });
 
-/* STUDENT PROGRESS */
-function progressKey(){
- return "HG_PROGRESS_"+currentUser.uid;
-}
-function scoreKey(){
- return "HG_SCORES_"+currentUser.uid;
-}
-function getProgress(){
- try{return JSON.parse(localStorage.getItem(progressKey())||"{}");}
- catch{return {};}
-}
-function getScores(){
- try{return JSON.parse(localStorage.getItem(scoreKey())||"{}");}
- catch{return {};}
-}
-function saveProgress(data){
- localStorage.setItem(progressKey(),JSON.stringify(data));
-}
-function saveScores(data){
- localStorage.setItem(scoreKey(),JSON.stringify(data));
+async function submitPayment(){
+const reference=$("paymentReference").value.trim();
+const date=$("paymentDate").value;
+
+if(!reference||!date){
+message("paymentMessage","Enter your transaction reference and payment date.");
+return;
 }
 
-function renderDashboard(){
- if(!currentUser)return;
+try{
+const q=query(collection(db,"payments"),
+where("studentId","==",currentUser.uid),
+where("status","==","pending"));
 
- const progress=getProgress();
- let completed=0,total=0;
+const existing=await getDocs(q);
 
- allCourses.forEach(course=>{
-  course.lessons.forEach((lesson,index)=>{
-   total++;
-   if(progress[course.name+"_"+index])completed++;
-  });
- });
-
- $("overallProgress").textContent=completed+" of "+total+" lessons completed";
- $("overallBar").style.width=(total?completed/total*100:0)+"%";
-
- const scores=Object.values(getScores());
- const average=scores.length?
-  Math.round(scores.reduce((a,b)=>a+b,0)/scores.length):0;
-
- $("quizAverage").textContent="Average quiz score: "+average+"%";
+if(!existing.empty){
+message("paymentMessage","You already have a pending payment submission.");
+return;
 }
 
-/* FACULTIES */
-function renderFaculties(){
- const area=$("facultyList");
- area.innerHTML="";
+await addDoc(collection(db,"payments"),{
+studentId:currentUser.uid,
+studentName:currentStudent.name,
+email:currentStudent.email,
+phone:currentStudent.phone,
+amount:25000,
+currency:"NGN",
+method:"OPay",
+accountNumber:"7038682870",
+reference,
+paymentDate:date,
+status:"pending",
+submittedAt:serverTimestamp()
+});
 
- Object.keys(curricula).forEach(faculty=>{
-  const card=document.createElement("div");
-  card.className="card";
+await updateDoc(doc(db,"students",currentUser.uid),{
+paymentStatus:"submitted"
+});
 
-  const title=document.createElement("h3");
-  title.textContent=faculty;
-
-  const info=document.createElement("p");
-  info.textContent=Object.keys(curricula[faculty]).length+" courses available";
-
-  const button=document.createElement("button");
-  button.textContent="Explore Faculty";
-  button.addEventListener("click",()=>renderFacultyCourses(faculty));
-
-  card.append(title,info,button);
-  area.appendChild(card);
- });
+hideAll();
+$("pendingSection").classList.remove("hidden");
+message("pendingDetails","Your payment reference has been submitted. Await Admin verification.");
+}catch(e){
+message("paymentMessage","Submission failed: "+e.message);
+}
 }
 
-/* COURSES */
-function createCourseCard(course){
- const card=document.createElement("div");
- card.className="card";
-
- const title=document.createElement("h3");
- title.textContent=course.name;
-
- const faculty=document.createElement("p");
- faculty.className="small";
- faculty.textContent=course.faculty;
-
- const count=document.createElement("p");
- count.textContent=course.lessons.length+" lessons";
-
- const button=document.createElement("button");
- button.textContent="Enroll and Learn";
- button.addEventListener("click",()=>enrollCourse(course.name));
-
- card.append(title,faculty,count,button);
- return card;
+async function refreshStatus(){
+const snap=await getDoc(doc(db,"students",currentUser.uid));
+if(snap.exists()){
+currentStudent=snap.data();
+if(currentStudent.accountStatus==="approved"){
+hideAll();
+$("studentSection").classList.remove("hidden");
+$("studentWelcome").textContent="Welcome, "+currentStudent.name;
+}else{
+message("pendingDetails","Your payment is still awaiting verification.");
+}
+}
 }
 
-function renderAllCourses(){
- const area=$("courseList");
- area.innerHTML="";
- allCourses.forEach(course=>{
-  area.appendChild(createCourseCard(course));
- });
+async function loadPayments(){
+if(!isAdmin)return;
+
+const area=$("paymentRequests");
+area.innerHTML="Loading payment requests...";
+
+try{
+const q=query(collection(db,"payments"),
+where("status","==","pending"));
+const results=await getDocs(q);
+
+area.innerHTML="";
+
+if(results.empty){
+area.textContent="No pending payment requests.";
+return;
 }
 
-function renderFacultyCourses(faculty){
- showPage("courses");
- const area=$("courseList");
- area.innerHTML="";
+results.forEach(item=>{
+const p=item.data();
+const div=document.createElement("div");
+div.className="course";
 
- const heading=document.createElement("h3");
- heading.textContent=faculty;
- area.appendChild(heading);
+const title=document.createElement("h3");
+title.textContent=p.studentName||"Student";
 
- allCourses.filter(c=>c.faculty===faculty).forEach(course=>{
-  area.appendChild(createCourseCard(course));
- });
+const details=document.createElement("p");
+details.textContent=
+"Amount: ₦"+p.amount+
+" | Reference: "+p.reference+
+" | Date: "+p.paymentDate+
+" | Email: "+p.email;
+
+const btn=document.createElement("button");
+btn.textContent="Approve Verified Payment";
+btn.onclick=()=>approvePayment(item.id,p.studentId);
+
+div.append(title,details,btn);
+area.appendChild(div);
+});
+}catch(e){
+area.textContent="Error: "+e.message;
+}
 }
 
-/* ENROLLMENT */
-async function getEnrollments(){
- if(!currentUser)return [];
+async function approvePayment(paymentId,studentId){
+if(!isAdmin)return;
 
- try{
-  const q=query(
-   collection(db,"enrollments"),
-   where("studentId","==",currentUser.uid)
-  );
-
-  const result=await getDocs(q);
-  return result.docs.map(item=>item.data().courseName);
- }catch(error){
-  console.error(error);
-  message("Could not load your courses: "+error.message);
-  return [];
- }
+if(!confirm("Have you independently verified this ₦25,000 payment in OPay?")){
+return;
 }
 
-async function enrollCourse(name){
- if(!currentUser){
-  message("Please login first.");
-  return;
- }
+try{
+await updateDoc(doc(db,"payments",paymentId),{
+status:"approved",
+approvedAt:serverTimestamp(),
+approvedBy:currentUser.uid
+});
 
- const course=allCourses.find(c=>c.name===name);
- if(!course)return;
+await updateDoc(doc(db,"students",studentId),{
+paymentStatus:"approved",
+accountStatus:"approved"
+});
 
- try{
-  const safeName=name.replace(/[^a-zA-Z0-9]/g,"_");
-  const ref=doc(db,"enrollments",currentUser.uid+"_"+safeName);
-
-  await setDoc(ref,{
-   studentId:currentUser.uid,
-   courseName:name,
-   faculty:course.faculty,
-   enrolledAt:serverTimestamp()
-  });
-
-  message("You have enrolled successfully.",true);
-  openCourse(name);
- }catch(error){
-  message("Enrollment failed: "+error.message);
- }
+alert("Student approved successfully.");
+loadPayments();
+}catch(e){
+alert("Approval failed: "+e.message);
+}
 }
 
-async function renderMyCourses(){
- const area=$("myCourseList");
- area.innerHTML="<p>Loading your courses...</p>";
+function showCourses(){
+$("coursesSection").classList.remove("hidden");
+$("lessonSection").classList.add("hidden");
+const list=$("courseList");
+list.innerHTML="";
 
- const enrolled=await getEnrollments();
- area.innerHTML="";
+Object.entries(faculties).forEach(([faculty,courses])=>{
+const heading=document.createElement("h3");
+heading.textContent=faculty;
+list.appendChild(heading);
 
- if(!enrolled.length){
-  area.innerHTML="<div class='panel'><p>You have not enrolled in any course yet.</p></div>";
-  const button=document.createElement("button");
-  button.textContent="Browse Courses";
-  button.addEventListener("click",()=>showPage("courses"));
-  area.firstChild.appendChild(button);
-  return;
- }
-
- enrolled.forEach(name=>{
-  const course=allCourses.find(c=>c.name===name);
-  if(course)area.appendChild(createCourseCard(course));
- });
+courses.forEach(course=>{
+const div=document.createElement("div");
+div.className="course";
+const title=document.createElement("b");
+title.textContent=course;
+const btn=document.createElement("button");
+btn.textContent="Open Course";
+btn.onclick=()=>openCourse(faculty,course);
+div.append(title,btn);
+list.appendChild(div);
+});
+});
 }
 
-/* ACCOUNT */
-function renderAccount(){
- if(!currentUser)return;
- $("accountEmail").textContent="Email: "+currentUser.email;
+function openCourse(faculty,course){
+$("coursesSection").classList.add("hidden");
+$("lessonSection").classList.remove("hidden");
+
+const content=$("lessonContent");
+content.innerHTML="";
+
+const h=document.createElement("h2");
+h.textContent=course;
+
+const intro=document.createElement("p");
+intro.textContent=
+"Welcome to "+course+". This course introduces important concepts, explains key terms, and helps students understand the subject through examples and learning activities.";
+
+const facultyText=document.createElement("p");
+facultyText.textContent="Faculty: "+faculty;
+
+const note=document.createElement("div");
+note.className="status";
+note.textContent=
+"Course learning materials will be organised into detailed lessons, examples, activities, quizzes and assessments.";
+
+content.append(h,facultyText,intro,note);
+
+if(["Nursing","Medicine","Pharmacy"].includes(faculty)){
+const caution=document.createElement("p");
+caution.className="small";
+caution.textContent=
+"This is educational material only. It does not qualify a student to practise a regulated health profession. Approved professional education and registration are required.";
+content.appendChild(caution);
+}
 }
 
-/* LEARNING ROOM */
-async function openCourse(name){
- const course=allCourses.find(c=>c.name===name);
- if(!course){
-  message("Course not found.");
-  return;
- }
-
- const enrolled=await getEnrollments();
- if(!enrolled.includes(name)){
-  message("Please enroll in this course first.");
-  return;
- }
-
- activeCourse=course;
- activeLessons=course.lessons;
- currentLessonIndex=0;
-
- $("learningTitle").textContent=course.name;
- $("learningFaculty").textContent="Faculty: "+course.faculty;
-
- $("courseIntroduction").innerHTML=
-  "<div class='example'><h3>About this course</h3><p>This course introduces important topics in "+course.name+". Study each lesson, review the examples and complete the activities.</p><p><strong>Total lessons:</strong> "+course.lessons.length+"</p></div>";
-
- showPage("learning");
- renderLessons();
- openLesson(0);
+function showCoursesAfterApproval(){
+showCourses();
 }
 
-function renderLessons(){
- const area=$("lessonList");
- area.innerHTML="";
-
- const progress=getProgress();
-
- activeLessons.forEach((lesson,index)=>{
-  const button=document.createElement("button");
-  button.className="lesson-button light";
-  button.textContent=(progress[activeCourse.name+"_"+index]?"✓ ":"")+(index+1)+". "+lesson;
-
-  button.addEventListener("click",()=>openLesson(index));
-  area.appendChild(button);
- });
-
- updateCourseProgress();
-}
-
-function updateCourseProgress(){
- if(!activeCourse)return;
-
- const progress=getProgress();
- let completed=0;
-
- activeLessons.forEach((lesson,index)=>{
-  if(progress[activeCourse.name+"_"+index])completed++;
- });
-
- const percent=Math.round(completed/activeLessons.length*100);
-
- $("courseProgress").textContent=
-  completed+" of "+activeLessons.length+" lessons completed ("+percent+"%)";
-
- $("courseBar").style.width=percent+"%";
-}
-
-/* LESSON CONTENT */
-function makeLessonContent(topic,course,index){
- return `
- <h2>${index+1}. ${topic}</h2>
- <p><span class="tag">${course.faculty}</span> <span class="tag">${course.name}</span></p>
-
- <h3>1. Introduction</h3>
- <p>Welcome to this lesson on <strong>${topic}</strong>. This is an important topic in ${course.name}. In this lesson, you will learn its meaning, importance and practical relevance.</p>
-
- <h3>2. Meaning and Explanation</h3>
- <p>${topic} is a subject that helps learners understand an important part of ${course.name}. Understanding its basic meaning is the first step towards mastering the topic.</p>
- <p>To study this topic effectively, begin with its definition, identify its main features, and understand how it connects with other topics in the course.</p>
-
- <h3>3. Why is this topic important?</h3>
- <p>Learning this topic helps you develop knowledge, improve your understanding and connect classroom learning with real-life situations. It also provides a foundation for more advanced topics.</p>
-
- <h3>4. Important points</h3>
- <ul>
- <li>Understand the meaning of the topic.</li>
- <li>Identify its important features.</li>
- <li>Learn the different areas related to it.</li>
- <li>Understand its practical importance.</li>
- <li>Connect it with previous lessons.</li>
- </ul>
-
- <h3>5. Practical Example One</h3>
- <div class="example">
- <p><strong>Example:</strong> Imagine you are learning about ${topic}. Begin by defining it in your own words. Then identify a situation where this knowledge may be useful.</p>
- </div>
-
- <h3>6. Practical Example Two</h3>
- <div class="example">
- <p><strong>Real-life application:</strong> Think about a situation in your school, community or workplace that relates to ${course.name}. Explain how the knowledge from this lesson can help you understand it.</p>
- </div>
-
- <h3>7. Practical Activity</h3>
- <p>Complete the following learning activities:</p>
- <ol>
- <li>Write the meaning of ${topic} in your own words.</li>
- <li>Explain three reasons why this topic is important.</li>
- <li>Give two examples related to the lesson.</li>
- <li>Write a short summary of what you have learned.</li>
- </ol>
-
- <h3>8. Revision Questions</h3>
- <ol>
- <li>What is ${topic}?</li>
- <li>Why is this topic important?</li>
- <li>Give two examples related to it.</li>
- <li>How can this knowledge be useful in real life?</li>
- </ol>
-
- <h3>9. Lesson Summary</h3>
- <p>In this lesson, you studied ${topic}. Review the important points, complete the activity and take the quiz below to check your understanding.</p>
-
- <div id="quizArea"></div>
- `;
-}
-
-/* LESSON NAVIGATION */
-function openLesson(index){
- if(!activeCourse)return;
- if(index<0||index>=activeLessons.length)return;
-
- currentLessonIndex=index;
-
- const topic=activeLessons[index];
- const area=$("lessonContent");
-
- area.innerHTML=makeLessonContent(topic,activeCourse,index)+`
- <div class="panel">
- <button id="previousLesson" class="light">Previous Lesson</button>
- <button id="completeLesson">Mark as Completed</button>
- <button id="nextLesson">Next Lesson</button>
- </div>`;
-
- $("previousLesson").disabled=index===0;
- $("nextLesson").disabled=index===activeLessons.length-1;
-
- $("previousLesson").addEventListener("click",()=>openLesson(index-1));
- $("nextLesson").addEventListener("click",()=>openLesson(index+1));
- $("completeLesson").addEventListener("click",()=>completeLesson(index));
-
- renderQuiz(topic,index);
- area.scrollIntoView({behavior:"smooth",block:"start"});
-}
-
-function completeLesson(index){
- const progress=getProgress();
- progress[activeCourse.name+"_"+index]=true;
- saveProgress(progress);
-
- renderLessons();
- renderDashboard();
-
- message("Lesson marked as completed.",true);
-}
-
-/* QUIZ */
-function renderQuiz(topic,index){
- const questions=[
-  {
-   q:"What is the main topic of this lesson?",
-   options:["Understanding "+topic,"Playing games","Ignoring the subject","Stopping learning"],
-   answer:0
-  },
-  {
-   q:"What should a student do after studying a lesson?",
-   options:["Forget everything","Review and complete activities","Stop learning","Avoid examples"],
-   answer:1
-  },
-  {
-   q:"Which activity can improve understanding?",
-   options:["Avoiding study","Ignoring questions","Practising with examples","Skipping lessons"],
-   answer:2
-  },
-  {
-   q:"What should you do when a topic is difficult?",
-   options:["Give up immediately","Ignore the topic","Review it and seek clarification","Stop studying"],
-   answer:2
-  }
- ];
-
- const area=$("quizArea");
- area.innerHTML="<h3>10. Knowledge Test</h3><p>Answer all questions to check your understanding.</p>";
-
- questions.forEach((question,i)=>{
-  const div=document.createElement("div");
-  div.className="question";
-
-  const heading=document.createElement("strong");
-  heading.textContent=(i+1)+". "+question.q;
-  div.appendChild(heading);
-
-  question.options.forEach((option,j)=>{
-   const label=document.createElement("label");
-   label.className="quiz-option";
-
-   const radio=document.createElement("input");
-   radio.type="radio";
-   radio.name="quiz_"+i;
-   radio.value=j;
-
-   label.append(radio,document.createTextNode(option));
-   div.appendChild(label);
-  });
-
-  area.appendChild(div);
- });
-
- const submit=document.createElement("button");
- submit.textContent="Submit Quiz";
- submit.addEventListener("click",()=>submitQuiz(questions,index));
- area.appendChild(submit);
-
- const result=document.createElement("p");
- result.id="quizResult";
- area.appendChild(result);
-}
-
-function submitQuiz(questions,index){
- let score=0;
- let answered=0;
-
- questions.forEach((question,i)=>{
-  const selected=document.querySelector('input[name="quiz_'+i+'"]:checked');
-
-  if(selected){
-   answered++;
-   if(Number(selected.value)===question.answer)score++;
-  }
- });
-
- if(answered!==questions.length){
-  message("Please answer all quiz questions.");
-  return;
- }
-
- const percent=Math.round(score/questions.length*100);
-
- const scores=getScores();
- scores[activeCourse.name+"_"+index]=percent;
- saveScores(scores);
-
- $("quizResult").textContent=
-  "Your score: "+score+"/"+questions.length+" ("+percent+"%). "+
-  (percent>=75?"Excellent work!":"Review the lesson and try again.");
-
- $("quizResult").style.fontWeight="bold";
- renderDashboard();
-}
-
-renderFaculties();
+window.register=register;
+window.login=login;
+window.logout=logout;
+window.submitPayment=submitPayment;
+window.refreshStatus=refreshStatus;
+window.loadPayments=loadPayments;
+window.showCourses=showCourses;
+window.openCourse=openCourse;
 </script>
 </body>
 </html>
