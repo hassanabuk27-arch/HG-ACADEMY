@@ -3973,3 +3973,265 @@ This project demonstrates your ability to combine HTML and CSS.
       summary: "Crop production involves selecting suitable crops and seeds, preparing land, establishing plants, managing nutrients and pests, harvesting and storing produce. Sustainable crop management supports food security, farm income and long-term environmental protection."
     },
 
+    {
+      id: "soil-science",
+      title: "Soil Science",
+      faculty: "Agriculture",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "A detailed introduction to soil formation, soil properties, soil types, soil fertility, soil organisms, soil conservation and soil management.",
+
+      objectives: [
+        "Understand the meaning and importance of soil science.",
+        "Explain how soil is formed.",
+        "Identify the major components of soil.",
+        "Understand physical and chemical soil properties.",
+        "Identify common soil types and soil horizons.",
+        "Understand soil fertility and nutrient availability.",
+        "Explain the role of soil organisms.",
+        "Understand soil conservation and sustainable management."
+      ],
+
+      lessons: [
+        {
+          title: "1. Introduction to Soil Science",
+          explanation: "Soil science is the scientific study of soil, including its formation, composition, properties, classification and management. Soil is a natural resource that supports plant growth and provides habitats for many organisms. It also stores and filters water, recycles nutrients and supports agricultural production. Farmers and agricultural professionals study soil to understand how to maintain fertility and improve crop productivity.",
+          keyTerms: [
+            "Soil science: The scientific study of soil.",
+            "Soil: A natural material made from mineral particles, organic matter, water and air.",
+            "Soil fertility: The ability of soil to supply nutrients for plant growth.",
+            "Soil management: Practices used to maintain or improve soil condition."
+          ],
+          example: "A farmer who tests soil before planting maize is applying knowledge from soil science.",
+          activity: "Write five reasons why soil is important to agriculture and the environment.",
+          questions: [
+            {
+              question: "What is soil science?",
+              answer: "The scientific study of soil and its properties."
+            },
+            {
+              question: "Mention two functions of soil.",
+              answer: "Supporting plant growth and storing water."
+            }
+          ]
+        },
+
+        {
+          title: "2. Soil Formation and Development",
+          explanation: "Soil forms gradually through the weathering of rocks and the accumulation and decomposition of organic materials. Weathering can occur through physical, chemical and biological processes. Climate, parent material, organisms, topography and time influence soil development. These factors help explain why soils differ in colour, texture, depth and fertility from one location to another.",
+          keyTerms: [
+            "Weathering: The breakdown or alteration of rocks.",
+            "Parent material: The material from which soil develops.",
+            "Organic matter: Material from decomposed plant and animal remains.",
+            "Topography: The shape and arrangement of land surfaces.",
+            "Soil formation: The process through which soil develops."
+          ],
+          example: "Rock fragments gradually break down and contribute mineral materials to developing soil.",
+          activity: "Explain the five major factors that influence soil formation.",
+          questions: [
+            {
+              question: "What is weathering?",
+              answer: "The breakdown or alteration of rocks."
+            },
+            {
+              question: "Name two factors that influence soil formation.",
+              answer: "Climate and parent material."
+            }
+          ]
+        },
+
+        {
+          title: "3. Components of Soil",
+          explanation: "Soil contains four major components: mineral matter, organic matter, water and air. Mineral particles form much of the soil's solid structure. Organic matter comes from decomposed plant and animal materials. Soil water carries dissolved nutrients, while soil air occupies spaces between particles. The proportions of these components influence soil structure, drainage, aeration and plant growth.",
+          keyTerms: [
+            "Mineral matter: Inorganic particles derived mainly from rocks.",
+            "Organic matter: Decomposed material from living organisms.",
+            "Soil water: Water held within soil spaces.",
+            "Soil air: Air present in spaces between soil particles.",
+            "Pore space: Empty spaces within soil that may contain water or air."
+          ],
+          example: "A well-structured agricultural soil contains mineral particles, organic matter, water and air.",
+          activity: "Draw a labelled diagram showing the four major components of soil.",
+          questions: [
+            {
+              question: "Name the four major components of soil.",
+              answer: "Mineral matter, organic matter, water and air."
+            },
+            {
+              question: "What is pore space?",
+              answer: "The spaces between soil particles that may contain water or air."
+            }
+          ]
+        },
+
+        {
+          title: "4. Physical Properties of Soil",
+          explanation: "Physical soil properties describe the physical characteristics of soil. Important properties include texture, structure, colour, porosity, permeability and bulk density. Soil texture depends on the relative proportions of sand, silt and clay. Soil structure describes how particles are arranged into aggregates. These properties influence water movement, air circulation, root development and the ease of cultivation.",
+          keyTerms: [
+            "Soil texture: The relative proportions of sand, silt and clay.",
+            "Soil structure: The arrangement of soil particles into aggregates.",
+            "Porosity: The amount of pore space in soil.",
+            "Permeability: The ability of soil to allow water to pass through.",
+            "Bulk density: The mass of dry soil per unit volume."
+          ],
+          example: "Sandy soil generally allows water to drain more quickly than many clay-rich soils.",
+          activity: "Compare sandy, silty and clayey soils using their general characteristics.",
+          questions: [
+            {
+              question: "What determines soil texture?",
+              answer: "The relative proportions of sand, silt and clay."
+            },
+            {
+              question: "What is soil permeability?",
+              answer: "The ability of soil to allow water to pass through."
+            }
+          ]
+        },
+
+        {
+          title: "5. Soil Types and Soil Horizons",
+          explanation: "Soils are commonly described according to their texture, development and other characteristics. Sandy soils contain relatively large particles, while clayey soils contain very fine particles. Loamy soils contain a mixture of sand, silt and clay and may have useful agricultural properties. A soil profile is a vertical section showing different layers called horizons. These horizons differ in colour, texture, organic matter and other properties.",
+          keyTerms: [
+            "Sandy soil: Soil with a relatively high proportion of sand.",
+            "Clayey soil: Soil with a relatively high proportion of clay.",
+            "Loamy soil: Soil containing a mixture of sand, silt and clay.",
+            "Soil profile: A vertical section showing soil layers.",
+            "Soil horizon: A distinct layer within a soil profile."
+          ],
+          example: "The A horizon is commonly a topsoil layer containing mineral material and organic matter.",
+          activity: "Draw a simple soil profile and label the major horizons.",
+          questions: [
+            {
+              question: "What is a soil profile?",
+              answer: "A vertical section showing different soil layers."
+            },
+            {
+              question: "What is loamy soil?",
+              answer: "Soil containing a mixture of sand, silt and clay."
+            }
+          ]
+        },
+
+        {
+          title: "6. Soil Chemistry and Fertility",
+          explanation: "Soil chemistry studies the chemical properties and reactions of soil. Soil pH influences nutrient availability and the activity of soil organisms. Nutrients such as nitrogen, phosphorus and potassium are essential for plant growth. Soil organic matter contributes to nutrient cycling and soil structure. Soil testing provides useful information for making appropriate fertiliser and soil management decisions.",
+          keyTerms: [
+            "Soil pH: A measure of soil acidity or alkalinity.",
+            "Nutrient availability: The extent to which nutrients can be accessed by plants.",
+            "Nitrogen: A nutrient important for plant growth.",
+            "Phosphorus: A nutrient involved in energy transfer and root development.",
+            "Potassium: A nutrient involved in plant regulation.",
+            "Soil testing: Examination of soil properties and nutrient status."
+          ],
+          example: "A soil test can help determine whether a field requires particular nutrients or soil amendments.",
+          activity: "Explain why farmers should test soil before making major fertiliser decisions.",
+          questions: [
+            {
+              question: "What does soil pH measure?",
+              answer: "The acidity or alkalinity of soil."
+            },
+            {
+              question: "Name the three major primary plant nutrients.",
+              answer: "Nitrogen, phosphorus and potassium."
+            }
+          ]
+        },
+
+        {
+          title: "7. Soil Organisms and Biological Activity",
+          explanation: "Soil contains many living organisms, including bacteria, fungi, earthworms, insects and other small animals. These organisms contribute to decomposition, nutrient cycling, soil structure and biological activity. Some microorganisms help make nutrients available to plants, while others may cause plant diseases. A healthy soil ecosystem supports sustainable agricultural production.",
+          keyTerms: [
+            "Soil organism: A living organism found in soil.",
+            "Microorganism: A microscopic living organism.",
+            "Bacteria: Single-celled microorganisms.",
+            "Fungi: Organisms that include yeasts and moulds.",
+            "Decomposition: The breakdown of dead organic materials.",
+            "Nutrient cycling: The movement and reuse of nutrients in an ecosystem."
+          ],
+          example: "Earthworms contribute to soil mixing and the development of soil structure.",
+          activity: "List five soil organisms and explain their roles in soil.",
+          questions: [
+            {
+              question: "What is decomposition?",
+              answer: "The breakdown of dead organic materials."
+            },
+            {
+              question: "How can earthworms benefit soil?",
+              answer: "They contribute to soil mixing and improved soil structure."
+            }
+          ]
+        },
+
+        {
+          title: "8. Soil Conservation and Sustainable Management",
+          explanation: "Soil conservation involves protecting soil from erosion, nutrient loss, compaction and other forms of degradation. Common practices include maintaining vegetation cover, contour farming, mulching, crop rotation, appropriate tillage and planting cover crops. Sustainable soil management maintains soil productivity while protecting water resources and biodiversity. Farmers should select practices suitable for local soil and climate conditions.",
+          keyTerms: [
+            "Soil conservation: Protecting soil from degradation.",
+            "Soil erosion: Removal of topsoil by water, wind or other forces.",
+            "Mulching: Covering soil with suitable materials.",
+            "Contour farming: Farming along the natural contours of sloping land.",
+            "Cover crop: A crop grown mainly to protect and improve soil.",
+            "Soil degradation: Decline in soil quality and productive capacity."
+          ],
+          example: "Maintaining vegetation cover can reduce the impact of rainfall on exposed soil.",
+          activity: "Write five ways farmers can reduce soil erosion in their communities.",
+          questions: [
+            {
+              question: "What is soil erosion?",
+              answer: "The removal of soil by water, wind or other forces."
+            },
+            {
+              question: "Mention two soil conservation practices.",
+              answer: "Mulching and contour farming."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define soil science.",
+          answer: "The scientific study of soil and its properties."
+        },
+        {
+          question: "What is weathering?",
+          answer: "The breakdown or alteration of rocks."
+        },
+        {
+          question: "Name the four major components of soil.",
+          answer: "Mineral matter, organic matter, water and air."
+        },
+        {
+          question: "What determines soil texture?",
+          answer: "The proportions of sand, silt and clay."
+        },
+        {
+          question: "Define soil profile.",
+          answer: "A vertical section showing different soil layers."
+        },
+        {
+          question: "What does soil pH measure?",
+          answer: "Soil acidity or alkalinity."
+        },
+        {
+          question: "Mention two important soil organisms.",
+          answer: "Earthworms and bacteria."
+        },
+        {
+          question: "What is decomposition?",
+          answer: "The breakdown of dead organic materials."
+        },
+        {
+          question: "Define soil erosion.",
+          answer: "The removal of soil by water, wind or other forces."
+        },
+        {
+          question: "Mention three soil conservation practices.",
+          answer: "Mulching, crop rotation and contour farming."
+        }
+      ],
+
+      summary: "Soil science helps learners understand how soil forms, what it contains, how its physical and chemical properties influence plant growth, and how it can be conserved. Proper soil management is essential for productive and sustainable agriculture."
+    },
+
