@@ -2980,3 +2980,261 @@ This project demonstrates your ability to combine HTML and CSS.
       summary: "Aquaculture is an important part of modern food production. Understanding production systems, pond preparation, water quality, feeding, fish health, farm economics and environmental sustainability helps learners understand how responsible fish farming works."
     },
 
+    {
+      id: "fish-nutrition",
+      title: "Fish Nutrition",
+      faculty: "Fisheries",
+      level: "Beginner",
+      duration: "8 Lessons",
+
+      description: "An introduction to fish nutritional requirements, nutrients, feed ingredients, digestion, feeding practices and feed management in aquaculture.",
+
+      objectives: [
+        "Understand the meaning and importance of fish nutrition.",
+        "Identify the major nutrients required by fish.",
+        "Understand the functions of proteins, fats and carbohydrates.",
+        "Explain the importance of vitamins and minerals.",
+        "Identify common natural and manufactured fish feeds.",
+        "Understand fish digestion and nutrient absorption.",
+        "Explain responsible feeding and feed management.",
+        "Understand the relationship between nutrition, growth and fish health."
+      ],
+
+      lessons: [
+        {
+          title: "1. Introduction to Fish Nutrition",
+          explanation: "Fish nutrition is the study of how fish obtain and use nutrients from food for energy, growth, tissue repair and normal body functions. Proper nutrition is important in both natural aquatic environments and fish farming. Fish require balanced diets that provide suitable amounts of protein, fats, carbohydrates, vitamins, minerals and water. Nutritional requirements vary according to species, age, size, activity and environmental conditions.",
+          keyTerms: [
+            "Nutrition: The process of obtaining and using food nutrients.",
+            "Nutrient: A substance needed by an organism for normal growth and function.",
+            "Balanced diet: Food containing appropriate nutrients.",
+            "Growth: An increase in body size or mass."
+          ],
+          example: "Farmed catfish require suitable feed containing nutrients that support growth and normal body functions.",
+          activity: "Write five reasons why nutrition is important in fish farming.",
+          questions: [
+            {
+              question: "What is fish nutrition?",
+              answer: "The study of how fish obtain and use nutrients from food."
+            },
+            {
+              question: "Mention three functions of nutrients.",
+              answer: "Energy production, growth and tissue repair."
+            }
+          ]
+        },
+
+        {
+          title: "2. Proteins and Amino Acids",
+          explanation: "Protein is an essential nutrient used for building and repairing body tissues. It is made up of smaller units called amino acids. Fish require different amino acids, some of which must be obtained through their diet. Protein requirements vary among fish species and at different growth stages. Suitable protein sources in fish feed may include fishmeal, soybean products and other properly processed ingredients.",
+          keyTerms: [
+            "Protein: A nutrient needed for tissue building and repair.",
+            "Amino acid: A basic unit that makes up proteins.",
+            "Essential amino acid: An amino acid that must be supplied through the diet.",
+            "Fishmeal: A protein-rich ingredient made from processed fish."
+          ],
+          example: "Soybean meal can be used as a protein ingredient in some formulated fish feeds.",
+          activity: "Explain why protein is important for growing fish.",
+          questions: [
+            {
+              question: "What are proteins made of?",
+              answer: "Amino acids."
+            },
+            {
+              question: "Mention one function of protein.",
+              answer: "Building and repairing body tissues."
+            }
+          ]
+        },
+
+        {
+          title: "3. Fats and Carbohydrates",
+          explanation: "Fats and carbohydrates are important sources of energy. Fats also supply essential fatty acids and help the body absorb fat-soluble vitamins. Carbohydrates include substances such as starches and sugars. Fish species differ in how efficiently they use carbohydrates, and their nutritional requirements vary. A suitable feed formulation balances energy and other nutrients so that the diet supports normal growth and health.",
+          keyTerms: [
+            "Fat: A nutrient that supplies energy and essential fatty acids.",
+            "Fatty acid: A component of many fats.",
+            "Carbohydrate: An energy-containing nutrient such as starch.",
+            "Starch: A carbohydrate found in many plant ingredients.",
+            "Energy: The capacity to perform biological activities."
+          ],
+          example: "Some plant-based ingredients supply starch that can contribute energy to formulated fish feed.",
+          activity: "Create a table comparing the functions of fats and carbohydrates.",
+          questions: [
+            {
+              question: "What is one major function of fats?",
+              answer: "They provide energy and essential fatty acids."
+            },
+            {
+              question: "Give one example of a carbohydrate.",
+              answer: "Starch."
+            }
+          ]
+        },
+
+        {
+          title: "4. Vitamins and Minerals",
+          explanation: "Vitamins and minerals are required in relatively small amounts but perform important biological functions. Vitamins support processes such as metabolism, normal growth and immune function. Minerals contribute to bone development, tissue function and other body processes. Nutritional deficiencies may affect fish health and development. The type and quantity required depend on the species and the composition of the diet.",
+          keyTerms: [
+            "Vitamin: An organic nutrient required for normal body functions.",
+            "Mineral: An inorganic nutrient required by the body.",
+            "Calcium: A mineral important for skeletal development.",
+            "Phosphorus: A mineral involved in bone development and energy-related processes.",
+            "Deficiency: A condition caused by insufficient supply of a nutrient."
+          ],
+          example: "Calcium and phosphorus are important minerals for normal skeletal development.",
+          activity: "List four vitamins or minerals and describe one function of each.",
+          questions: [
+            {
+              question: "Why are vitamins important?",
+              answer: "They support normal metabolism, growth and body functions."
+            },
+            {
+              question: "Name two minerals important in fish nutrition.",
+              answer: "Calcium and phosphorus."
+            }
+          ]
+        },
+
+        {
+          title: "5. Natural and Manufactured Fish Feed",
+          explanation: "Fish obtain food from natural sources such as plankton, algae, insects, small aquatic animals and plant materials. In aquaculture, manufactured feeds are often used to provide more controlled nutrition. Manufactured feeds may be produced as pellets, crumbles or other forms. Feed quality depends on its ingredients, nutrient composition, processing, storage and suitability for the fish species being raised.",
+          keyTerms: [
+            "Natural feed: Food organisms available naturally in aquatic environments.",
+            "Manufactured feed: Feed prepared through a production process.",
+            "Pellet: A small compressed unit of formulated feed.",
+            "Plankton: Small organisms that drift in aquatic environments.",
+            "Feed quality: The nutritional and physical condition of feed."
+          ],
+          example: "Commercial floating pellets are commonly used in some catfish farming systems.",
+          activity: "Compare natural fish food with manufactured fish feed.",
+          questions: [
+            {
+              question: "What is natural fish feed?",
+              answer: "Food organisms that occur naturally in aquatic environments."
+            },
+            {
+              question: "What is a pellet?",
+              answer: "A small compressed unit of formulated feed."
+            }
+          ]
+        },
+
+        {
+          title: "6. Fish Digestion and Nutrient Absorption",
+          explanation: "Fish digestion involves breaking down food into smaller substances that can be absorbed and used by the body. Food passes through parts of the digestive tract, which vary among fish species. Digestive enzymes help break down proteins, fats and carbohydrates. Nutrients are absorbed mainly through the digestive tract and transported to different tissues. Digestive structure and function are influenced by the feeding habits of each species.",
+          keyTerms: [
+            "Digestion: The breakdown of food into absorbable substances.",
+            "Digestive tract: The organs through which food passes.",
+            "Enzyme: A substance that speeds up biological reactions.",
+            "Absorption: Movement of digested nutrients into the body.",
+            "Metabolism: Chemical processes that maintain life."
+          ],
+          example: "After digestion, amino acids from proteins can be absorbed and used to build body tissues.",
+          activity: "Explain the difference between digestion and absorption.",
+          questions: [
+            {
+              question: "What is digestion?",
+              answer: "The breakdown of food into smaller absorbable substances."
+            },
+            {
+              question: "What is absorption?",
+              answer: "The movement of digested nutrients into the body."
+            }
+          ]
+        },
+
+        {
+          title: "7. Feeding Practices and Feed Management",
+          explanation: "Feed management involves choosing suitable feed, storing it properly, observing feeding behaviour and keeping accurate records. Feed should be appropriate for the species and growth stage. Poor storage can reduce feed quality through moisture, heat, contamination or spoilage. Excessive feeding can increase waste and affect water quality, while inadequate nutrition can limit growth. Feeding decisions should be based on reliable guidance and regular observation.",
+          keyTerms: [
+            "Feed management: Planning and monitoring how feed is handled and supplied.",
+            "Feed storage: Keeping feed under suitable conditions.",
+            "Spoilage: Deterioration that makes feed unsuitable.",
+            "Feed waste: Feed that is supplied but not consumed.",
+            "Feeding record: A document showing feed supplied and related observations."
+          ],
+          example: "Keeping daily feeding records helps farmers monitor feed use and identify changes in fish appetite.",
+          activity: "Design a simple weekly feed management record.",
+          questions: [
+            {
+              question: "Why should fish feed be stored properly?",
+              answer: "To protect its quality and reduce spoilage or contamination."
+            },
+            {
+              question: "What can excessive feeding cause?",
+              answer: "Feed waste and deterioration of water quality."
+            }
+          ]
+        },
+
+        {
+          title: "8. Nutrition, Growth and Fish Health",
+          explanation: "Fish nutrition is closely connected to growth, health and productivity. A balanced diet supports tissue development, normal metabolism and immune function. Nutritional imbalance may contribute to poor growth, reduced resistance to disease and abnormal development. However, fish health is also influenced by genetics, water quality, stocking conditions and disease prevention. Good nutrition should therefore be part of a complete fish health and farm management programme.",
+          keyTerms: [
+            "Nutritional balance: Appropriate supply of required nutrients.",
+            "Immune system: The body's defence system.",
+            "Productivity: The amount of useful output produced.",
+            "Nutritional deficiency: Insufficient supply of a required nutrient.",
+            "Fish health: The physical condition and wellbeing of fish."
+          ],
+          example: "Fish receiving suitable feed and living in good water conditions generally have better opportunities for normal growth.",
+          activity: "Write a short explanation of how nutrition and water quality work together to support fish health.",
+          questions: [
+            {
+              question: "How does balanced nutrition support fish?",
+              answer: "It supports growth, tissue development and normal body functions."
+            },
+            {
+              question: "Mention two factors other than nutrition that affect fish health.",
+              answer: "Water quality and disease prevention."
+            }
+          ]
+        }
+      ],
+
+      finalAssessment: [
+        {
+          question: "Define fish nutrition.",
+          answer: "The study of how fish obtain and use nutrients from food."
+        },
+        {
+          question: "What are proteins made of?",
+          answer: "Amino acids."
+        },
+        {
+          question: "Mention two functions of fats.",
+          answer: "Providing energy and supplying essential fatty acids."
+        },
+        {
+          question: "Give one example of a carbohydrate.",
+          answer: "Starch."
+        },
+        {
+          question: "Name two important minerals in fish nutrition.",
+          answer: "Calcium and phosphorus."
+        },
+        {
+          question: "What is natural fish feed?",
+          answer: "Food organisms that occur naturally in aquatic environments."
+        },
+        {
+          question: "What is the function of digestive enzymes?",
+          answer: "They help break down food."
+        },
+        {
+          question: "Why is proper feed storage important?",
+          answer: "It protects feed quality and reduces spoilage."
+        },
+        {
+          question: "What can excessive feeding cause?",
+          answer: "Feed waste and poor water quality."
+        },
+        {
+          question: "Mention two factors that affect fish health.",
+          answer: "Nutrition and water quality."
+        }
+      ],
+
+      summary: "Fish nutrition explains how fish obtain and use nutrients for energy, growth, tissue repair and health. Understanding proteins, fats, carbohydrates, vitamins, minerals, digestion and feed management is essential for responsible aquaculture."
+    },
+
