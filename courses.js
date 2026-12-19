@@ -430,7 +430,7 @@ Digital citizenship means using technology responsibly, respectfully and safely.
       ],
       summary: "Students have studied the meaning and functions of computers, computer history, types of computers, hardware, software, data processing, memory, storage and basic cybersecurity. They should now be able to explain how computer systems work and how to use them responsibly."
     }
-  ],
+  ,
 
     {
       id: "html-and-css",
@@ -2462,7 +2462,7 @@ This project demonstrates your ability to combine HTML and CSS.
       ],
 
       summary: "This course introduces fisheries and its importance to society. Students learn the meaning and types of fisheries, aquatic environments, fish habitats, nutritional and economic benefits, fisheries resources, conservation and career opportunities. The course establishes a foundation for further study in fish biology, aquaculture, fish nutrition and fish processing."
-    
+    },
     {
       id: "fish-biology",
       title: "Fish Biology",
@@ -10116,6 +10116,6 @@ This project demonstrates your ability to combine HTML and CSS.
 
       summary: "Financial literacy provides practical knowledge for managing money responsibly. It covers budgeting, saving, banking, borrowing, investment, financial planning, and fraud prevention. These skills help individuals make informed decisions, protect their financial information, manage obligations, and prepare for future goals."
     }
-    }
+    
   ]
 };
