@@ -24,6 +24,8 @@ table{width:100%;border-collapse:collapse;min-width:550px}
 td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 .table-wrap{overflow-x:auto}
 #message{padding:10px}
+.student-name{cursor:pointer;text-align:left}
+.student-name:hover{background:#145da0}
 </style>
 </head>
 <body>
@@ -81,7 +83,7 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 <div id="paymentsList"></div>
 </div>
 
-<div class="panel">
+<div class="panel" id="detailsPanel">
 <h3>Details</h3>
 <div id="details">Select a student or payment.</div>
 </div>
@@ -133,6 +135,7 @@ async function login(){
  const password=document.getElementById("password").value;
 
  try{
+  document.getElementById("loginError").textContent="";
   await auth.signInWithEmailAndPassword(email,password);
  }catch(e){
   document.getElementById("loginError").textContent=
@@ -217,9 +220,16 @@ function renderStudents(){
  list.length?`<div class="table-wrap"><table>
  <tr><th>Name</th><th>Email</th><th>Phone</th><th>Status</th></tr>
  ${list.map(s=>`<tr>
- <td><button class="gray" onclick="showStudent('${safe(s.id)}')">${safe(s.name||"No name")}</button></td>
- <td>${safe(s.email)}</td><td>${safe(s.phone)}</td>
- <td>${safe(s.accountStatus)}</td></tr>`).join("")}
+ <td>
+ <button type="button" class="gray student-name"
+ data-student-id="${safe(s.id)}">
+ ${safe(s.name||"No name")}
+ </button>
+ </td>
+ <td>${safe(s.email)}</td>
+ <td>${safe(s.phone)}</td>
+ <td>${safe(s.accountStatus)}</td>
+ </tr>`).join("")}
  </table></div>`:"No students found.";
 }
 
@@ -240,24 +250,43 @@ function renderPayments(){
  <td>₦${Number(p.amount||0).toLocaleString()}</td>
  <td>${safe(p.transactionReference)}</td>
  <td>${safe(p.status)}</td>
- <td><button onclick="showPayment('${safe(p.id)}')">Details</button>
+ <td>
+ <button onclick="showPayment('${safe(p.id)}')">Details</button>
  ${p.status==="pending"?`<button class="green" onclick="approvePayment('${safe(p.id)}')">Approve</button>`:""}
- </td></tr>`).join("")}
+ </td>
+ </tr>`).join("")}
  </table></div>`:"No payments found.";
 }
 
 function showStudent(id){
  const s=students.find(x=>x.id===id);
- if(!s)return;
+ if(!s){
+  alert("Student not found.");
+  return;
+ }
 
  document.getElementById("details").innerHTML=`
  <h3>Student Details</h3>
- <p>Name: ${safe(s.name)}</p>
- <p>Email: ${safe(s.email)}</p>
- <p>Phone: ${safe(s.phone)}</p>
- <p>ID: ${safe(s.id)}</p>
- <p>Status: ${safe(s.accountStatus)}</p>`;
+ <p><b>Name:</b> ${safe(s.name)}</p>
+ <p><b>Email:</b> ${safe(s.email)}</p>
+ <p><b>Phone:</b> ${safe(s.phone)}</p>
+ <p><b>ID:</b> ${safe(s.id)}</p>
+ <p><b>Status:</b> ${safe(s.accountStatus)}</p>
+ `;
+
+ document.getElementById("detailsPanel").scrollIntoView({
+  behavior:"smooth",
+  block:"start"
+ });
 }
+
+document.getElementById("studentsList").addEventListener("click",function(e){
+ const btn=e.target.closest(".student-name");
+ if(!btn)return;
+
+ const studentId=btn.getAttribute("data-student-id");
+ showStudent(studentId);
+});
 
 function showPayment(id){
  const p=payments.find(x=>x.id===id);
@@ -272,7 +301,13 @@ function showPayment(id){
  <p>Reference: ${safe(p.transactionReference)}</p>
  <p>Date: ${safe(p.paymentDate)}</p>
  <p>Status: ${safe(p.status)}</p>
- ${p.status==="pending"?`<button class="green" onclick="approvePayment('${safe(p.id)}')">Approve Payment</button>`:""}`;
+ ${p.status==="pending"?`<button class="green" onclick="approvePayment('${safe(p.id)}')">Approve Payment</button>`:""}
+ `;
+
+ document.getElementById("detailsPanel").scrollIntoView({
+  behavior:"smooth",
+  block:"start"
+ });
 }
 
 async function approvePayment(id){
