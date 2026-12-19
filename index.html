@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,175 +10,42 @@
 
 <style>
 *{box-sizing:border-box}
-
-body{
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:#f3f6fa;
-  color:#172033;
-  line-height:1.6;
-}
-
-header{
-  background:#082b24;
-  color:white;
-  padding:25px 16px;
-  text-align:center;
-}
-
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6fa;color:#172033;line-height:1.6}
+header{background:#082b24;color:white;padding:25px 16px;text-align:center}
 header h1{margin:0;font-size:29px}
 header p{margin:7px 0 0;color:#d5e8df}
-
-nav{
-  display:flex;
-  gap:8px;
-  flex-wrap:wrap;
-  justify-content:center;
-  background:#fff;
-  padding:12px;
-  position:sticky;
-  top:0;
-  z-index:5;
-  box-shadow:0 2px 8px #0001;
-}
-
-button{
-  border:0;
-  border-radius:8px;
-  padding:11px 15px;
-  background:#087653;
-  color:white;
-  font-weight:bold;
-  cursor:pointer;
-}
-
-button:disabled{
-  opacity:.6;
-  cursor:not-allowed;
-}
-
-button.secondary{
-  background:#e7eee9;
-  color:#123;
-}
-
+nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;background:white;padding:12px;position:sticky;top:0;z-index:5;box-shadow:0 2px 8px #0001}
+button{border:0;border-radius:8px;padding:11px 15px;background:#087653;color:white;font-weight:bold;cursor:pointer}
+button:disabled{opacity:.6;cursor:not-allowed}
+button.secondary{background:#e7eee9;color:#123}
 button.danger{background:#a83232}
-
-main{
-  max-width:950px;
-  margin:20px auto;
-  padding:0 14px;
-}
-
-.card{
-  background:white;
-  padding:18px;
-  border-radius:12px;
-  margin-bottom:15px;
-  box-shadow:0 2px 9px #0000000b;
-}
-
+main{max-width:950px;margin:20px auto;padding:0 14px}
+.card{background:white;padding:18px;border-radius:12px;margin-bottom:15px;box-shadow:0 2px 9px #0000000b}
 h2{color:#082b24;margin-top:0}
 h3{color:#087653}
-
-input,select{
-  width:100%;
-  padding:12px;
-  margin:7px 0 13px;
-  border:1px solid #ccd5d0;
-  border-radius:7px;
-  font-size:15px;
-}
-
-label{
-  font-weight:bold;
-  font-size:14px;
-}
-
+input,select{width:100%;padding:12px;margin:7px 0 13px;border:1px solid #ccd5d0;border-radius:7px;font-size:15px}
+label{font-weight:bold;font-size:14px}
 .hidden{display:none!important}
-
-.notice{
-  padding:12px;
-  border-radius:8px;
-  background:#fff4d7;
-  color:#604500;
-  margin:10px 0;
-}
-
+.notice{padding:12px;border-radius:8px;background:#fff4d7;color:#604500;margin:10px 0}
 .success{background:#e1f5e9;color:#14552d}
 .error{background:#ffe7e7;color:#8a2020}
-
-.small{
-  font-size:13px;
-  color:#68736d;
-  line-height:1.6;
-}
-
-.item{
-  border:1px solid #e0e7e2;
-  border-radius:9px;
-  padding:13px;
-  margin:10px 0;
-}
-
+.small{font-size:13px;color:#68736d;line-height:1.6}
+.item{border:1px solid #e0e7e2;border-radius:9px;padding:13px;margin:10px 0}
 .status{font-weight:bold;color:#8b5b00}
-
-.course-button{
-  display:block;
-  width:100%;
-  text-align:left;
-  margin:7px 0;
-  background:#edf5f0;
-  color:#082b24;
-  border:1px solid #d6e5dc;
-  padding:14px;
-}
-
+.course-button{display:block;width:100%;text-align:left;margin:7px 0;background:#edf5f0;color:#082b24;border:1px solid #d6e5dc;padding:14px}
 .course-button:hover{background:#dceee3}
-
-.lesson-card{
-  background:#fff;
-  border:1px solid #dce5df;
-  border-radius:10px;
-  padding:15px;
-  margin:13px 0;
-}
-
-.lesson-text{
-  white-space:pre-line;
-  line-height:1.8;
-}
-
-.lesson-card details{
-  margin-top:12px;
-  padding:12px;
-  background:#f3f7f4;
-  border-radius:7px;
-}
-
-.lesson-card summary{
-  cursor:pointer;
-  font-weight:bold;
-  color:#087653;
-}
-
-.objective{
-  padding:7px 0;
-  border-bottom:1px solid #eee;
-}
-
+.lesson-card{background:#fff;border:1px solid #dce5df;border-radius:10px;padding:15px;margin:13px 0}
+.lesson-text{white-space:pre-line;line-height:1.8}
+.lesson-card details{margin-top:12px;padding:12px;background:#f3f7f4;border-radius:7px}
+.lesson-card summary{cursor:pointer;font-weight:bold;color:#087653}
+.objective{padding:7px 0;border-bottom:1px solid #eee}
 .back-button{margin:8px 0}
-
-footer{
-  text-align:center;
-  padding:25px;
-  color:#667;
-}
-
+footer{text-align:center;padding:25px;color:#667}
+hr{border:0;border-top:1px solid #eee;margin:15px 0}
 @media(max-width:600px){
-  nav button{font-size:12px;padding:10px}
-  header h1{font-size:24px}
-  .card{padding:14px}
+nav button{font-size:12px;padding:10px}
+header h1{font-size:24px}
+.card{padding:14px}
 }
 </style>
 </head>
@@ -185,213 +53,177 @@ footer{
 <body>
 
 <header>
-  <h1>HG ACADEMY</h1>
-  <p>Learn Today. Build Tomorrow.</p>
-  <p>Learn • Create • Grow</p>
+<h1>HG ACADEMY</h1>
+<p>Learn Today. Build Tomorrow.</p>
+<p>Learn • Create • Grow</p>
 </header>
 
 <nav>
-  <button class="secondary" onclick="showSection('home')">Home</button>
-  <button class="secondary" onclick="showSection('register')">Register</button>
-  <button class="secondary" onclick="showSection('login')">Login</button>
-  <button class="secondary" onclick="showSection('payment')">Payment</button>
-  <button class="secondary" onclick="showSection('dashboard')">My Learning</button>
-  <button class="secondary hidden" id="adminNav" onclick="showSection('admin')">Admin</button>
-  <button class="danger hidden" id="logoutBtn" onclick="logout()">Logout</button>
+<button class="secondary" onclick="showSection('home')">Home</button>
+<button class="secondary" onclick="showSection('register')">Register</button>
+<button class="secondary" onclick="showSection('login')">Login</button>
+<button class="secondary" onclick="showSection('payment')">Payment</button>
+<button class="secondary" onclick="showSection('dashboard')">My Learning</button>
+<button class="secondary hidden" id="adminNav" onclick="showSection('admin')">Admin</button>
+<button class="danger hidden" id="logoutBtn" onclick="logout()">Logout</button>
 </nav>
 
 <main>
-
 <div id="message" class="hidden"></div>
 
 <!-- HOME -->
 <section id="home" class="section">
-  <div class="card">
-    <h2>Welcome to HG ACADEMY</h2>
+<div class="card">
+<h2>Welcome to HG ACADEMY</h2>
+<p>HG ACADEMY is an online learning platform created to help students develop knowledge and practical skills in different fields.</p>
+<p>Choose a course, study step by step, practise what you learn and test your understanding.</p>
+<div class="notice">
+Registration fee: <strong>₦45,000</strong>.
+Course access is granted only after Admin verifies your payment.
+</div>
+<button onclick="showSection('register')">Register Now</button>
+<button class="secondary" onclick="showSection('login')">Student Login</button>
+</div>
 
-    <p>
-      HG ACADEMY is an online learning platform created to help
-      students develop knowledge and practical skills in different fields.
-    </p>
+<div class="card">
+<h2>Our Faculties</h2>
+<div id="facultyPreview">Loading faculties...</div>
+</div>
 
-    <p>
-      Choose a course, study step by step, practise what you learn
-      and test your understanding.
-    </p>
-
-    <div class="notice">
-      Registration and course access require payment of ₦45,000.
-      Access is granted only after the Admin verifies your payment.
-    </div>
-
-    <button onclick="showSection('register')">Register Now</button>
-    <button class="secondary" onclick="showSection('login')">Student Login</button>
-  </div>
-
-  <div class="card">
-    <h2>Our Faculties</h2>
-    <div id="facultyPreview">
-      Computer Engineering • Fisheries • Agriculture • Nursing •
-      Medicine • Pharmacy • Economics
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>Why Learn With HG ACADEMY?</h2>
-    <p>• Structured learning materials.</p>
-    <p>• Different fields of study.</p>
-    <p>• Practical examples and activities.</p>
-    <p>• Lesson questions and assessments.</p>
-    <p>• Learn at your own pace.</p>
-  </div>
+<div class="card">
+<h2>Why Learn With HG ACADEMY?</h2>
+<p>• Structured learning materials.</p>
+<p>• Different fields of study.</p>
+<p>• Practical examples and activities.</p>
+<p>• Lesson questions and assessments.</p>
+<p>• Learn at your own pace.</p>
+</div>
 </section>
 
-<!-- REGISTRATION -->
+<!-- REGISTER -->
 <section id="register" class="section hidden">
-  <div class="card">
-    <h2>Student Registration</h2>
+<div class="card">
+<h2>Student Registration</h2>
+<form id="registerForm">
+<label>Full Name</label>
+<input id="regName" required placeholder="Enter your full name">
 
-    <form id="registerForm">
-      <label>Full Name</label>
-      <input id="regName" required placeholder="Enter your full name">
+<label>Phone Number</label>
+<input id="regPhone" required type="tel" placeholder="Enter phone number">
 
-      <label>Phone Number</label>
-      <input id="regPhone" required type="tel" placeholder="Enter phone number">
+<label>Email Address</label>
+<input id="regEmail" required type="email" placeholder="Enter email">
 
-      <label>Email Address</label>
-      <input id="regEmail" required type="email" placeholder="Enter email">
+<label>Password</label>
+<input id="regPassword" required type="password" minlength="6" placeholder="At least 6 characters">
 
-      <label>Password</label>
-      <input id="regPassword" required type="password"
-             minlength="6" placeholder="At least 6 characters">
-
-      <button type="submit" id="registerButton">Create Account</button>
-    </form>
-  </div>
+<button type="submit" id="registerButton">Create Account</button>
+</form>
+</div>
 </section>
 
 <!-- LOGIN -->
 <section id="login" class="section hidden">
-  <div class="card">
-    <h2>Student Login</h2>
+<div class="card">
+<h2>Student Login</h2>
+<form id="loginForm">
+<label>Email Address</label>
+<input id="loginEmail" type="email" required>
 
-    <form id="loginForm">
-      <label>Email Address</label>
-      <input id="loginEmail" type="email" required>
+<label>Password</label>
+<input id="loginPassword" type="password" required>
 
-      <label>Password</label>
-      <input id="loginPassword" type="password" required>
-
-      <button type="submit" id="loginButton">Login</button>
-    </form>
-  </div>
+<button type="submit" id="loginButton">Login</button>
+</form>
+</div>
 </section>
 
 <!-- PAYMENT -->
 <section id="payment" class="section hidden">
-  <div class="card">
-    <h2>Registration Payment</h2>
+<div class="card">
+<h2>Registration Payment</h2>
 
-    <p><strong>Amount:</strong> ₦25,000</p>
-    <p><strong>Payment method:</strong> OPay transfer</p>
-    <p><strong>Account number:</strong> 7038682870</p>
+<p><strong>Amount:</strong> ₦45,000</p>
+<p><strong>Payment method:</strong> OPay transfer</p>
+<p><strong>Account number:</strong> 7038682870</p>
 
-    <div class="notice">
-      Ka tabbatar da sunan wanda zai karɓi kuɗin da ya bayyana
-      a OPay kafin ka tura kuɗi. Kada ka tura kuɗi idan sunan
-      bai yi daidai da wanda aka tabbatar maka ba.
-    </div>
+<div class="notice">
+Ka tabbatar da sunan wanda zai karɓi kuɗin da ya bayyana a OPay kafin ka tura kuɗi. Kada ka tura kuɗi idan ba ka tabbatar da sunan mai karɓa ba.
+</div>
 
-    <p class="small">
-      Bayan ka biya, ka shigar da transaction reference da ranar
-      biyan kuɗin. Admin zai duba shaidar a OPay kafin ya amince.
-      Shigar da reference kaɗai ba ya buɗe courses.
-    </p>
+<p class="small">
+Bayan ka biya, shigar da transaction reference da ranar biyan kuɗin. Admin zai tantance kuɗin kafin ya amince.
+</p>
 
-    <form id="paymentForm">
-      <label>Transaction Reference</label>
-      <input id="paymentReference" required
-             placeholder="Enter transaction reference">
+<form id="paymentForm">
+<label>Transaction Reference</label>
+<input id="paymentReference" required placeholder="Enter transaction reference">
 
-      <label>Payment Date</label>
-      <input id="paymentDate" required type="date">
+<label>Payment Date</label>
+<input id="paymentDate" required type="date">
 
-      <button type="submit" id="paymentButton">
-        Submit Payment Details
-      </button>
-    </form>
+<button type="submit" id="paymentButton">Submit Payment Details</button>
+</form>
 
-    <p class="small">
-      Kada ka taɓa shigar da OPay PIN ko password a wannan shafin.
-    </p>
-  </div>
+<p class="small">Kada ka taɓa shigar da OPay PIN ko password a wannan shafin.</p>
+</div>
 </section>
 
 <!-- STUDENT DASHBOARD -->
 <section id="dashboard" class="section hidden">
 
-  <div class="card">
-    <h2>My Learning Dashboard</h2>
-    <div id="studentInfo">Please login to view your dashboard.</div>
-    <div id="learningStatus"></div>
-  </div>
+<div class="card">
+<h2>My Learning Dashboard</h2>
+<div id="studentInfo">Please login to view your dashboard.</div>
+<div id="learningStatus"></div>
+</div>
 
-  <div class="card">
-    <h2>Available Faculties</h2>
-    <div id="facultyList"></div>
-  </div>
+<div class="card">
+<h2>Available Faculties</h2>
+<div id="facultyList"></div>
+</div>
 
-  <div class="card">
-    <h2>My Courses</h2>
-    <div id="courseList"></div>
-  </div>
+<div class="card">
+<h2>My Courses</h2>
+<div id="courseList"></div>
+</div>
 
-  <div class="card hidden" id="courseContentCard">
-    <button class="secondary back-button"
-            onclick="backToCourses()">← Back to Courses</button>
-
-    <div id="courseViewer"></div>
-  </div>
+<div class="card hidden" id="courseContentCard">
+<button class="secondary back-button" onclick="backToCourses()">← Back to Courses</button>
+<div id="courseViewer"></div>
+</div>
 
 </section>
 
 <!-- ADMIN -->
 <section id="admin" class="section hidden">
-  <div class="card">
-    <h2>Admin Dashboard</h2>
-
-    <p class="small">
-      Wannan sashe na Admin ne kawai.
-      Ka tabbatar an saita Admin UID da Firestore Rules yadda ya kamata.
-    </p>
-
-    <button onclick="loadPendingPayments()">Refresh Payment Requests</button>
-
-    <div id="pendingPayments"></div>
-  </div>
+<div class="card">
+<h2>Admin Dashboard</h2>
+<p class="small">Admin ne kawai zai iya tantance payment.</p>
+<button onclick="loadPendingPayments()">Refresh Payment Requests</button>
+<div id="pendingPayments"></div>
+</div>
 </section>
 
 </main>
 
-<footer>
-  © 2026 HG ACADEMY. Learn Today. Build Tomorrow.
-</footer>
+<footer>© 2026 HG ACADEMY. Learn Today. Build Tomorrow.</footer>
 
-<!-- FIREBASE SDK -->
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
-
-<!-- EMAILJS SDK -->
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
-<!-- COURSES DATA -->
-<script src="courses.js"></script>
+<!-- courses.js MUST be in the same folder as index.html -->
+<script src="courses.js"
+onerror="window.HG_COURSES_LOAD_ERROR=true;"></script>
 
 <script>
 "use strict";
 
-/* FIREBASE CONFIGURATION */
+/* CONFIGURATION */
+
+const REGISTRATION_FEE = 45000;
 
 const firebaseConfig = {
   apiKey: "AIzaSyBm0ROr9cdTdlfpIeB459fZVVGNbwkGBd4",
@@ -405,37 +237,32 @@ const firebaseConfig = {
 
 firebase.initializeApp(firebaseConfig);
 
-/* EMAILJS INITIALIZATION */
-
-emailjs.init({
-  publicKey: "C8nwphKlw_h-nf8-2"
-});
-
 const auth = firebase.auth();
 const db = firebase.firestore();
+
+emailjs.init({publicKey:"C8nwphKlw_h-nf8-2"});
 
 let currentUser = null;
 let isAdmin = false;
 let authReady = false;
 let selectedCourse = null;
+let dashboardRequest = 0;
 
 
 /* GENERAL FUNCTIONS */
 
-function showMessage(text, type="notice"){
-  const box = document.getElementById("message");
-
-  box.className = type;
-  box.textContent = text;
+function showMessage(text,type="notice"){
+  const box=document.getElementById("message");
+  box.className="notice "+type;
+  box.textContent=text;
   box.classList.remove("hidden");
-
-  window.scrollTo({top:0, behavior:"smooth"});
+  window.scrollTo({top:0,behavior:"smooth"});
 }
 
 function clearMessage(){
-  const box = document.getElementById("message");
-  box.textContent = "";
-  box.className = "hidden";
+  const box=document.getElementById("message");
+  box.textContent="";
+  box.className="hidden";
 }
 
 function showSection(id){
@@ -443,21 +270,17 @@ function showSection(id){
     section.classList.add("hidden");
   });
 
-  const selected = document.getElementById(id);
-
-  if(!selected) return;
+  const selected=document.getElementById(id);
+  if(!selected)return;
 
   selected.classList.remove("hidden");
   clearMessage();
 
-  if(id === "dashboard"){
-    loadDashboard();
-  }
+  if(id==="dashboard")loadDashboard();
 
-  if(id === "admin"){
-    if(isAdmin){
-      loadPendingPayments();
-    }else{
+  if(id==="admin"){
+    if(isAdmin)loadPendingPayments();
+    else{
       showMessage("Admin access required.","error");
       showSection("home");
     }
@@ -465,270 +288,199 @@ function showSection(id){
 }
 
 function safeText(value){
-  return String(value ?? "").replace(/[&<>"']/g, char=>({
-    "&":"&amp;",
-    "<":"&lt;",
-    ">":"&gt;",
-    '"':"&quot;",
-    "'":"&#39;"
+  return String(value??"").replace(/[&<>"']/g,char=>({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
   }[char]));
 }
 
-function setButtonLoading(buttonId, loading, normalText){
-  const button = document.getElementById(buttonId);
-  button.disabled = loading;
-  button.textContent = loading ? "Please wait..." : normalText;
+function setButtonLoading(id,loading,text){
+  const button=document.getElementById(id);
+  button.disabled=loading;
+  button.textContent=loading?"Please wait...":text;
 }
 
 
 /* COURSE DATA */
 
 function getCourseData(){
-  return window.HG_COURSES || {};
+  if(window.HG_COURSES_LOAD_ERROR)return {};
+  if(!window.HG_COURSES || typeof window.HG_COURSES!=="object")return {};
+  return window.HG_COURSES;
 }
 
 function getTotalCourses(){
-  return Object.values(getCourseData())
-    .reduce((total, courses)=>total + courses.length, 0);
+  return Object.values(getCourseData()).reduce((total,courses)=>{
+    return total+(Array.isArray(courses)?courses.length:0);
+  },0);
 }
 
 function showFacultyPreview(){
-  const catalog = getCourseData();
-  const preview = document.getElementById("facultyPreview");
-
-  const names = Object.keys(catalog);
-
-  if(names.length){
-    preview.textContent = names.join(" • ");
-  }
+  const names=Object.keys(getCourseData());
+  document.getElementById("facultyPreview").textContent=
+    names.length?names.join(" • "):"Courses are not loaded. Check courses.js.";
 }
 
 
-/* DISPLAY FACULTIES AND COURSES */
+/* CATALOG */
 
 function renderCourseCatalog(){
-  const catalog = getCourseData();
+  const catalog=getCourseData();
+  const facultyList=document.getElementById("facultyList");
+  const courseList=document.getElementById("courseList");
 
-  const facultyList = document.getElementById("facultyList");
-  const courseList = document.getElementById("courseList");
+  facultyList.innerHTML="";
+  courseList.innerHTML="";
 
-  facultyList.innerHTML = "";
-  courseList.innerHTML = "";
-
-  const faculties = Object.entries(catalog);
+  const faculties=Object.entries(catalog).filter(entry=>Array.isArray(entry[1]));
 
   if(!faculties.length){
-    courseList.textContent =
-      "Courses have not loaded. Please check courses.js.";
+    courseList.textContent=
+      "Courses have not loaded. Make sure courses.js is in the same folder as index.html.";
     return;
   }
 
-  faculties.forEach(([faculty, courses])=>{
+  faculties.forEach(([faculty,courses])=>{
+    const facultyCard=document.createElement("div");
+    facultyCard.className="item";
 
-    const facultyCard = document.createElement("div");
-    facultyCard.className = "item";
+    const heading=document.createElement("strong");
+    heading.textContent=faculty;
 
-    const heading = document.createElement("strong");
-    heading.textContent = faculty;
+    const count=document.createElement("p");
+    count.className="small";
+    count.textContent=courses.length+" courses";
 
-    const count = document.createElement("p");
-    count.className = "small";
-    count.textContent = courses.length + " courses";
-
-    facultyCard.append(heading, count);
+    facultyCard.append(heading,count);
     facultyList.appendChild(facultyCard);
 
-    const facultyHeading = document.createElement("h3");
-    facultyHeading.textContent = faculty;
-
+    const facultyHeading=document.createElement("h3");
+    facultyHeading.textContent=faculty;
     courseList.appendChild(facultyHeading);
 
-    courses.forEach((course, index)=>{
-
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = "course-button";
-
-      button.textContent =
-        course.title || "Untitled Course";
-
-      button.addEventListener("click", ()=>{
-        openCourse(faculty, index);
-      });
-
+    courses.forEach((course,index)=>{
+      const button=document.createElement("button");
+      button.type="button";
+      button.className="course-button";
+      button.textContent=course.title||"Untitled Course";
+      button.addEventListener("click",()=>openCourse(faculty,index));
       courseList.appendChild(button);
     });
   });
 
-  const total = document.createElement("p");
-  total.className = "small";
-  total.textContent =
-    "Total Faculties: " + faculties.length +
-    " | Total Courses: " + getTotalCourses();
+  const total=document.createElement("p");
+  total.className="small";
+  total.textContent="Total Faculties: "+faculties.length+
+    " | Total Courses: "+getTotalCourses();
 
   courseList.appendChild(total);
 }
 
 
-/* DISPLAY ONE COURSE */
+/* OPEN COURSE */
 
-function openCourse(faculty, courseIndex){
-
-  const catalog = getCourseData();
-  const course = catalog[faculty]?.[courseIndex];
+function openCourse(faculty,courseIndex){
+  const catalog=getCourseData();
+  const course=catalog[faculty]?.[courseIndex];
 
   if(!course){
     showMessage("An kasa samun wannan course.","error");
     return;
   }
 
-  selectedCourse = {faculty, courseIndex};
+  selectedCourse={faculty,courseIndex};
 
-  const viewer = document.getElementById("courseViewer");
-  const contentCard = document.getElementById("courseContentCard");
+  const viewer=document.getElementById("courseViewer");
+  const contentCard=document.getElementById("courseContentCard");
 
-  viewer.innerHTML = "";
+  viewer.innerHTML="";
   contentCard.classList.remove("hidden");
 
-  const title = document.createElement("h2");
-  title.textContent = course.title || "Course";
+  function addText(parent,tag,text,className){
+    const element=document.createElement(tag);
+    element.textContent=text||"";
+    if(className)element.className=className;
+    parent.appendChild(element);
+    return element;
+  }
 
-  const description = document.createElement("p");
-  description.textContent = course.description || "";
-
-  const information = document.createElement("p");
-  information.className = "small";
-  information.textContent =
-    faculty + " | " +
-    (course.level || "General") + " | " +
-    (course.duration || "");
-
-  viewer.append(title, information, description);
-
+  addText(viewer,"h2",course.title||"Course");
+  addText(viewer,"p",
+    faculty+" | "+(course.level||"General")+" | "+(course.duration||""),
+    "small");
+  addText(viewer,"p",course.description||"");
 
   /* OBJECTIVES */
 
-  if(Array.isArray(course.objectives) && course.objectives.length){
-
-    const heading = document.createElement("h3");
-    heading.textContent = "Learning Objectives";
-
-    viewer.appendChild(heading);
-
+  if(Array.isArray(course.objectives)&&course.objectives.length){
+    addText(viewer,"h3","Learning Objectives");
     course.objectives.forEach(objective=>{
-      const p = document.createElement("p");
-      p.className = "objective";
-      p.textContent = "• " + objective;
-      viewer.appendChild(p);
+      addText(viewer,"p","• "+objective,"objective");
     });
   }
 
-
   /* LESSONS */
 
-  const lessonsHeading = document.createElement("h2");
-  lessonsHeading.textContent = "Course Lessons";
+  addText(viewer,"h2","Course Lessons");
 
-  viewer.appendChild(lessonsHeading);
-
-  const lessons = Array.isArray(course.lessons)
-    ? course.lessons : [];
+  const lessons=Array.isArray(course.lessons)?course.lessons:[];
 
   if(!lessons.length){
-    const p = document.createElement("p");
-    p.textContent = "No lessons are available in this course yet.";
-    viewer.appendChild(p);
+    addText(viewer,"p","No lessons are available in this course yet.");
   }
 
-  lessons.forEach((lesson, index)=>{
+  lessons.forEach((lesson,index)=>{
+    const card=document.createElement("div");
+    card.className="lesson-card";
 
-    const card = document.createElement("div");
-    card.className = "lesson-card";
-
-    const lessonTitle = document.createElement("h3");
-    lessonTitle.textContent =
-      lesson.title || "Lesson " + (index + 1);
-
-    card.appendChild(lessonTitle);
-
-
-    /* EXPLANATION */
+    addText(card,"h3",lesson.title||"Lesson "+(index+1));
 
     if(lesson.explanation){
-      const explanation = document.createElement("p");
-      explanation.className = "lesson-text";
-      explanation.textContent = lesson.explanation;
-      card.appendChild(explanation);
+      addText(card,"p",lesson.explanation,"lesson-text");
     }
-
 
     /* KEY TERMS */
 
-    if(Array.isArray(lesson.keyTerms) && lesson.keyTerms.length){
-
-      const termsHeading = document.createElement("strong");
-      termsHeading.textContent = "Key Terms";
-
-      card.appendChild(termsHeading);
+    if(Array.isArray(lesson.keyTerms)&&lesson.keyTerms.length){
+      addText(card,"strong","Key Terms");
 
       lesson.keyTerms.forEach(term=>{
+        let text="";
 
-        const p = document.createElement("p");
-
-        if(typeof term === "string"){
-          p.textContent = term;
+        if(typeof term==="string"){
+          text=term;
         }else{
-          p.textContent =
-            (term.term || "") + ": " +
-            (term.definition || "");
+          text=(term.term||"")+" : "+
+            (term.meaning||term.definition||"");
         }
 
-        card.appendChild(p);
+        addText(card,"p",text);
       });
     }
-
 
     /* EXAMPLE */
 
     if(lesson.example){
-      const example = document.createElement("p");
-      example.textContent = "Example: " + lesson.example;
-      card.appendChild(example);
+      addText(card,"p","Example: "+lesson.example);
     }
-
 
     /* ACTIVITY */
 
     if(lesson.activity){
-      const activity = document.createElement("p");
-      activity.textContent =
-        "Practical Activity: " + lesson.activity;
-      card.appendChild(activity);
+      addText(card,"p","Practical Activity: "+lesson.activity);
     }
-
 
     /* LESSON QUESTIONS */
 
-    if(Array.isArray(lesson.questions) && lesson.questions.length){
-
-      const details = document.createElement("details");
-
-      const summary = document.createElement("summary");
-      summary.textContent = "Lesson Questions and Answers";
-
+    if(Array.isArray(lesson.questions)&&lesson.questions.length){
+      const details=document.createElement("details");
+      const summary=document.createElement("summary");
+      summary.textContent="Lesson Questions and Answers";
       details.appendChild(summary);
 
-      lesson.questions.forEach((question, i)=>{
-
-        const p = document.createElement("p");
-
-        p.textContent =
-          (i + 1) + ". " +
-          question.question +
-          " Answer: " +
-          question.answer;
-
-        details.appendChild(p);
+      lesson.questions.forEach((question,i)=>{
+        addText(details,"p",
+          (i+1)+". "+(question.question||"")+
+          " Answer: "+(question.answer||""));
       });
 
       card.appendChild(details);
@@ -737,305 +489,197 @@ function openCourse(faculty, courseIndex){
     viewer.appendChild(card);
   });
 
-
   /* FINAL ASSESSMENT */
 
-  if(Array.isArray(course.finalAssessment) &&
-     course.finalAssessment.length){
+  if(Array.isArray(course.finalAssessment)&&course.finalAssessment.length){
+    const assessment=document.createElement("div");
+    assessment.className="lesson-card";
 
-    const assessment = document.createElement("div");
-    assessment.className = "lesson-card";
+    addText(assessment,"h2","Final Assessment");
+    addText(assessment,"p",
+      "Review the questions and check the answers to test your understanding.");
 
-    const heading = document.createElement("h2");
-    heading.textContent = "Final Assessment";
-
-    const instruction = document.createElement("p");
-    instruction.textContent =
-      "Answer these questions to review what you have learned. " +
-      "Open the section below to check the answers.";
-
-    assessment.append(heading, instruction);
-
-    const details = document.createElement("details");
-
-    const summary = document.createElement("summary");
-    summary.textContent = "Show Questions and Answers";
-
+    const details=document.createElement("details");
+    const summary=document.createElement("summary");
+    summary.textContent="Show Questions and Answers";
     details.appendChild(summary);
 
-    course.finalAssessment.forEach((question, index)=>{
-
-      const p = document.createElement("p");
-
-      p.textContent =
-        (index + 1) + ". " +
-        question.question +
-        " Answer: " +
-        question.answer;
-
-      details.appendChild(p);
+    course.finalAssessment.forEach((question,index)=>{
+      addText(details,"p",
+        (index+1)+". "+(question.question||"")+
+        " Answer: "+(question.answer||""));
     });
 
     assessment.appendChild(details);
     viewer.appendChild(assessment);
   }
 
-
-  /* COURSE SUMMARY */
+  /* SUMMARY */
 
   if(course.summary){
+    const summaryCard=document.createElement("div");
+    summaryCard.className="lesson-card";
 
-    const summaryCard = document.createElement("div");
-    summaryCard.className = "lesson-card";
+    addText(summaryCard,"h3","Course Summary");
+    addText(summaryCard,"p",course.summary);
 
-    const heading = document.createElement("h3");
-    heading.textContent = "Course Summary";
-
-    const paragraph = document.createElement("p");
-    paragraph.textContent = course.summary;
-
-    summaryCard.append(heading, paragraph);
     viewer.appendChild(summaryCard);
   }
 
   contentCard.scrollIntoView({behavior:"smooth"});
 }
 
-
 function backToCourses(){
-  document.getElementById("courseContentCard")
-    .classList.add("hidden");
-
-  selectedCourse = null;
-
-  document.getElementById("courseList")
-    .scrollIntoView({behavior:"smooth"});
+  document.getElementById("courseContentCard").classList.add("hidden");
+  selectedCourse=null;
+  document.getElementById("courseList").scrollIntoView({behavior:"smooth"});
 }
 
 
-/* STUDENT REGISTRATION */
+/* REGISTRATION */
 
-document.getElementById("registerForm")
-.addEventListener("submit", async event=>{
-
+document.getElementById("registerForm").addEventListener("submit",async event=>{
   event.preventDefault();
 
-  const name = document.getElementById("regName").value.trim();
-  const phone = document.getElementById("regPhone").value.trim();
-  const email = document.getElementById("regEmail").value.trim();
-  const password = document.getElementById("regPassword").value;
+  const name=document.getElementById("regName").value.trim();
+  const phone=document.getElementById("regPhone").value.trim();
+  const email=document.getElementById("regEmail").value.trim();
+  const password=document.getElementById("regPassword").value;
 
-  setButtonLoading("registerButton", true, "Create Account");
+  setButtonLoading("registerButton",true,"Create Account");
 
   try{
+    const result=await auth.createUserWithEmailAndPassword(email,password);
+    currentUser=result.user;
 
-    const result =
-      await auth.createUserWithEmailAndPassword(email, password);
-
-    currentUser = result.user;
-
-    await db.collection("students")
-      .doc(result.user.uid)
-      .set({
-        name,
-        phone,
-        email,
-        accountStatus:"unpaid",
-        createdAt:firebase.firestore.FieldValue.serverTimestamp()
-      });
+    await db.collection("students").doc(result.user.uid).set({
+      name:name,
+      phone:phone,
+      email:email,
+      accountStatus:"unpaid",
+      createdAt:firebase.firestore.FieldValue.serverTimestamp()
+    });
 
     document.getElementById("registerForm").reset();
-
     showSection("payment");
 
     showMessage(
-      "An ƙirƙiri account ɗinka cikin nasara. Yanzu ka biya kuɗin rajista.",
+      "An ƙirƙiri account ɗinka cikin nasara. Kuɗin rajista ₦45,000 ne. Ka biya sannan ka tura bayanan payment.",
       "success"
     );
 
   }catch(error){
-
-    showMessage(
-      "Registration error: " + error.message,
-      "error"
-    );
-
+    showMessage("Registration error: "+error.message,"error");
   }finally{
-
-    setButtonLoading("registerButton", false, "Create Account");
+    setButtonLoading("registerButton",false,"Create Account");
   }
 });
 
 
-/* STUDENT LOGIN */
+/* LOGIN */
 
-document.getElementById("loginForm")
-.addEventListener("submit", async event=>{
-
+document.getElementById("loginForm").addEventListener("submit",async event=>{
   event.preventDefault();
 
-  const email =
-    document.getElementById("loginEmail").value.trim();
+  const email=document.getElementById("loginEmail").value.trim();
+  const password=document.getElementById("loginPassword").value;
 
-  const password =
-    document.getElementById("loginPassword").value;
-
-  setButtonLoading("loginButton", true, "Login");
+  setButtonLoading("loginButton",true,"Login");
 
   try{
-
-    await auth.signInWithEmailAndPassword(email, password);
-
+    await auth.signInWithEmailAndPassword(email,password);
     document.getElementById("loginForm").reset();
-
     showSection("dashboard");
-
-    showMessage(
-      "Ka shiga account ɗinka cikin nasara.",
-      "success"
-    );
-
+    showMessage("Ka shiga account ɗinka cikin nasara.","success");
   }catch(error){
-
-    showMessage(
-      "Login error: " + error.message,
-      "error"
-    );
-
+    showMessage("Login error: "+error.message,"error");
   }finally{
-
-    setButtonLoading("loginButton", false, "Login");
+    setButtonLoading("loginButton",false,"Login");
   }
 });
 
 
-/* PAYMENT SUBMISSION */
+/* PAYMENT */
 
-document.getElementById("paymentForm")
-.addEventListener("submit", async event=>{
-
+document.getElementById("paymentForm").addEventListener("submit",async event=>{
   event.preventDefault();
 
   if(!currentUser){
-    showMessage(
-      "Da farko ka yi login kafin ka tura bayanan biyan kuɗi.",
-      "error"
-    );
-
+    showMessage("Da farko ka yi login kafin ka tura bayanan payment.","error");
     showSection("login");
     return;
   }
 
-  const reference =
-    document.getElementById("paymentReference").value.trim();
+  const reference=document.getElementById("paymentReference").value.trim();
+  const paymentDate=document.getElementById("paymentDate").value;
 
-  const paymentDate =
-    document.getElementById("paymentDate").value;
-
-  if(!reference || !paymentDate){
-    showMessage("Ka cika dukkan bayanan biyan kuɗi.","error");
+  if(!reference||!paymentDate){
+    showMessage("Ka cika dukkan bayanan payment.","error");
     return;
   }
 
-  setButtonLoading(
-    "paymentButton",
-    true,
-    "Submit Payment Details"
-  );
+  setButtonLoading("paymentButton",true,"Submit Payment Details");
 
   try{
-
-    const existing = await db.collection("payments")
+    const existing=await db.collection("payments")
       .where("studentId","==",currentUser.uid)
       .where("status","==","pending")
-      .limit(1)
-      .get();
+      .limit(1).get();
 
     if(!existing.empty){
-
       showMessage(
         "Kana da payment request da ke jiran tantancewa. Ka jira Admin ya duba shi.",
         "notice"
       );
-
       return;
     }
 
-    /* SAVE PAYMENT REQUEST IN FIRESTORE */
-
     await db.collection("payments").add({
-
       studentId:currentUser.uid,
       studentEmail:currentUser.email,
-
-      amount:25000,
+      amount:REGISTRATION_FEE,
       method:"OPay",
-      accountNumber:"7038682870",
-
       transactionReference:reference,
       paymentDate:paymentDate,
-
       status:"pending",
-
-      submittedAt:
-        firebase.firestore.FieldValue.serverTimestamp()
+      submittedAt:firebase.firestore.FieldValue.serverTimestamp()
     });
 
-    /* SEND EMAIL NOTIFICATION TO ADMIN */
-
-    let emailNoticeSent = false;
+    let emailSent=false;
 
     try{
-
       await emailjs.send(
         "service_386hlmi",
         "template_xk9lxem",
         {
-          student_email: currentUser.email || "Not provided",
-          amount: "NGN 25,000",
-          payment_method: "OPay",
-          reference: reference,
-          payment_date: paymentDate
+          student_email:currentUser.email||"Not provided",
+          amount:"NGN 45,000",
+          payment_method:"OPay",
+          reference:reference,
+          payment_date:paymentDate
         }
       );
-
-      emailNoticeSent = true;
-
+      emailSent=true;
     }catch(emailError){
-
-      console.error(
-        "Admin email notification failed:",
-        emailError
-      );
+      console.error("Email notification failed:",emailError);
     }
 
     document.getElementById("paymentForm").reset();
-
     showSection("dashboard");
 
     showMessage(
-      emailNoticeSent
-        ? "An karɓi payment request ɗinka. An kuma aika email notification ga Admin. Za a tantance kuɗin kafin approval."
-        : "An karɓi payment request ɗinka kuma yana pending. Amma email notification bai tafi ba; Admin zai iya duba request ɗin a dashboard.",
-      emailNoticeSent ? "success" : "notice"
+      emailSent
+        ?"An karɓi payment request ɗinka. An aika sanarwa ga Admin. Za a buɗe courses bayan tantancewa."
+        :"An karɓi payment request ɗinka kuma yana pending. Admin zai iya duba shi a dashboard.",
+      emailSent?"success":"notice"
     );
 
     loadDashboard();
 
   }catch(error){
-
-    showMessage(
-      "Payment submission error: " + error.message,
-      "error"
-    );
-
+    showMessage("Payment submission error: "+error.message,"error");
   }finally{
-
-    setButtonLoading(
-      "paymentButton",
-      false,
-      "Submit Payment Details"
-    );
+    setButtonLoading("paymentButton",false,"Submit Payment Details");
   }
 });
 
@@ -1043,79 +687,46 @@ document.getElementById("paymentForm")
 /* LOGOUT */
 
 async function logout(){
-
   try{
-
     await auth.signOut();
-
-    currentUser = null;
-    isAdmin = false;
-
+    currentUser=null;
+    isAdmin=false;
     showSection("home");
-
-    showMessage(
-      "Ka fita daga account ɗinka.",
-      "success"
-    );
-
+    showMessage("Ka fita daga account ɗinka.","success");
   }catch(error){
-
-    showMessage(
-      "Logout error: " + error.message,
-      "error"
-    );
+    showMessage("Logout error: "+error.message,"error");
   }
 }
 
 
-/* AUTHENTICATION STATE */
+/* AUTHENTICATION */
 
 auth.onAuthStateChanged(async user=>{
+  currentUser=user;
+  isAdmin=false;
+  authReady=true;
 
-  currentUser = user;
-  isAdmin = false;
-  authReady = true;
-
-  document.getElementById("logoutBtn")
-    .classList.toggle("hidden", !user);
-
-  document.getElementById("adminNav")
-    .classList.add("hidden");
+  document.getElementById("logoutBtn").classList.toggle("hidden",!user);
+  document.getElementById("adminNav").classList.add("hidden");
 
   if(user){
-
     try{
+      const adminDoc=await db.collection("admins").doc(user.uid).get();
 
-      const adminDoc = await db.collection("admins")
-        .doc(user.uid)
-        .get();
-
-      isAdmin =
-        adminDoc.exists &&
-        adminDoc.data().role === "admin";
+      isAdmin=adminDoc.exists&&adminDoc.data().role==="admin";
 
       if(isAdmin){
-        document.getElementById("adminNav")
-          .classList.remove("hidden");
+        document.getElementById("adminNav").classList.remove("hidden");
       }
-
     }catch(error){
-
-  console.error("Admin check:", error);
-
-  showMessage(
-    "Admin Error: " + error.code + " - " + error.message,
-    "error"
-  );
-}
+      console.error("Admin check:",error);
+    }
 
     if(!document.getElementById("dashboard").classList.contains("hidden")){
       loadDashboard();
     }
-
   }else{
-
-    isAdmin = false;
+    isAdmin=false;
   }
 });
 
@@ -1123,222 +734,183 @@ auth.onAuthStateChanged(async user=>{
 /* STUDENT DASHBOARD */
 
 async function loadDashboard(){
+  const requestId=++dashboardRequest;
 
-  const info = document.getElementById("studentInfo");
-  const status = document.getElementById("learningStatus");
-  const courseList = document.getElementById("courseList");
-  const facultyList = document.getElementById("facultyList");
-  const viewer = document.getElementById("courseContentCard");
+  const info=document.getElementById("studentInfo");
+  const status=document.getElementById("learningStatus");
+  const courseList=document.getElementById("courseList");
+  const facultyList=document.getElementById("facultyList");
+  const viewer=document.getElementById("courseContentCard");
 
   if(!authReady){
-    info.textContent = "Checking your account...";
+    info.textContent="Checking your account...";
     return;
   }
 
   if(!currentUser){
-
-    info.textContent = "Please login to view your dashboard.";
-    status.innerHTML = "";
-    courseList.innerHTML = "";
-    facultyList.innerHTML = "";
+    info.textContent="Please login to view your dashboard.";
+    status.innerHTML="";
+    courseList.innerHTML="";
+    facultyList.innerHTML="";
     viewer.classList.add("hidden");
-
     return;
   }
 
-  try{
+  info.textContent="Loading student information...";
+  status.innerHTML="";
+  courseList.innerHTML="";
+  facultyList.innerHTML="";
+  viewer.classList.add("hidden");
 
-    const studentDoc = await db.collection("students")
-      .doc(currentUser.uid)
-      .get();
+  try{
+    const studentDoc=await db.collection("students").doc(currentUser.uid).get();
+
+    if(requestId!==dashboardRequest)return;
 
     if(!studentDoc.exists){
-
-      info.textContent = "Student account information was not found.";
-      status.innerHTML = "";
-      courseList.innerHTML = "";
-      facultyList.innerHTML = "";
-
+      info.textContent="Student account information was not found.";
       return;
     }
 
-    const student = studentDoc.data();
+    const student=studentDoc.data();
 
-    info.innerHTML =
-      "<p><strong>Name:</strong> " +
-      safeText(student.name || "Student") +
-      "</p><p><strong>Email:</strong> " +
-      safeText(currentUser.email) +
-      "</p>";
+    info.innerHTML=
+      "<p><strong>Name:</strong> "+safeText(student.name||"Student")+"</p>"+
+      "<p><strong>Email:</strong> "+safeText(currentUser.email||"")+"</p>";
 
-    const accountStatus = student.accountStatus || "unpaid";
+    const accountStatus=String(student.accountStatus||"unpaid").toLowerCase();
 
-    viewer.classList.add("hidden");
-
-    if(accountStatus === "approved"){
-
-      status.innerHTML =
-        '<div class="notice success">' +
-        'Your payment has been approved. Your learning access is active.' +
-        '</div>';
+    if(accountStatus==="approved"||accountStatus==="paid"){
+      status.innerHTML=
+        '<div class="notice success">Your payment has been approved. Your learning access is active.</div>';
 
       renderCourseCatalog();
 
     }else{
+      status.innerHTML=
+        '<div class="notice">Account status: <strong>'+
+        safeText(accountStatus)+
+        '</strong>. Courses will unlock after Admin verifies your payment.</div>';
 
-      status.innerHTML =
-        '<div class="notice">' +
-        'Account status: <strong>' +
-        safeText(accountStatus) +
-        '</strong>. Courses will unlock after Admin verifies your payment.' +
-        '</div>';
+      const faculties=Object.entries(getCourseData())
+        .filter(entry=>Array.isArray(entry[1]));
 
-      facultyList.innerHTML = "";
-      courseList.innerHTML =
-        "<p>Ka fara da biyan kuɗin rajista. Bayan Admin ya tantance kuɗinka, za a buɗe maka damar koyon courses.</p>";
+      faculties.forEach(([faculty,courses])=>{
+        const item=document.createElement("div");
+        item.className="item";
 
-      const faculties = Object.entries(getCourseData());
+        const heading=document.createElement("strong");
+        heading.textContent=faculty;
 
-      faculties.forEach(([faculty, courses])=>{
+        const count=document.createElement("p");
+        count.className="small";
+        count.textContent=courses.length+" courses — Locked";
 
-        const item = document.createElement("div");
-        item.className = "item";
-
-        const heading = document.createElement("strong");
-        heading.textContent = faculty;
-
-        const count = document.createElement("p");
-        count.className = "small";
-        count.textContent = courses.length + " courses — Locked";
-
-        item.append(heading, count);
+        item.append(heading,count);
         facultyList.appendChild(item);
       });
+
+      courseList.textContent=
+        "Ka fara da biyan kuɗin rajista na ₦45,000. Bayan Admin ya tantance kuɗinka, za a buɗe maka courses.";
     }
 
   }catch(error){
-
-    showMessage(
-      "Dashboard error: " + error.message,
-      "error"
-    );
+    if(requestId===dashboardRequest){
+      showMessage("Dashboard error: "+error.message,"error");
+    }
   }
 }
 
 
-/* ADMIN: LOAD PENDING PAYMENTS */
+/* ADMIN: PENDING PAYMENTS */
 
 async function loadPendingPayments(){
+  const target=document.getElementById("pendingPayments");
 
-  const target = document.getElementById("pendingPayments");
-
-  if(!currentUser || !isAdmin){
-
-    target.textContent = "Admin access required.";
+  if(!currentUser||!isAdmin){
+    target.textContent="Admin access required.";
     return;
   }
 
-  target.textContent = "Loading payment requests...";
+  target.textContent="Loading payment requests...";
 
   try{
-
-    const snapshot = await db.collection("payments")
-      .where("status","==","pending")
-      .get();
+    const snapshot=await db.collection("payments")
+      .where("status","==","pending").get();
 
     if(snapshot.empty){
-
-      target.textContent = "No pending payment requests.";
+      target.textContent="No pending payment requests.";
       return;
     }
 
-    target.innerHTML = "";
+    target.innerHTML="";
 
     snapshot.forEach(docSnap=>{
+      const payment=docSnap.data();
 
-      const payment = docSnap.data();
+      const item=document.createElement("div");
+      item.className="item";
 
-      const item = document.createElement("div");
-      item.className = "item";
+      const details=document.createElement("div");
 
-      const details = document.createElement("div");
-
-      details.innerHTML =
-        "<p><strong>Student:</strong> " +
-        safeText(payment.studentEmail) +
-        "</p>" +
-
-        "<p><strong>Amount:</strong> ₦" +
-        safeText(payment.amount) +
-        "</p>" +
-
-        "<p><strong>Method:</strong> " +
-        safeText(payment.method) +
-        "</p>" +
-
-        "<p><strong>Reference:</strong> " +
-        safeText(payment.transactionReference) +
-        "</p>" +
-
-        "<p><strong>Date:</strong> " +
-        safeText(payment.paymentDate) +
-        "</p>" +
-
+      details.innerHTML=
+        "<p><strong>Student:</strong> "+safeText(payment.studentEmail)+"</p>"+
+        "<p><strong>Amount:</strong> ₦"+safeText(payment.amount)+"</p>"+
+        "<p><strong>Method:</strong> "+safeText(payment.method)+"</p>"+
+        "<p><strong>Reference:</strong> "+safeText(payment.transactionReference)+"</p>"+
+        "<p><strong>Date:</strong> "+safeText(payment.paymentDate)+"</p>"+
         '<p class="status">Pending verification</p>';
 
-      const approveButton = document.createElement("button");
+      const approveButton=document.createElement("button");
+      approveButton.type="button";
+      approveButton.textContent="Approve after checking OPay";
 
-      approveButton.type = "button";
-      approveButton.textContent = "Approve after checking OPay";
-
-      approveButton.addEventListener("click", ()=>{
-        approvePayment(docSnap.id, payment.studentId);
+      approveButton.addEventListener("click",()=>{
+        approvePayment(docSnap.id,payment.studentId);
       });
 
-      item.append(details, approveButton);
+      item.append(details,approveButton);
       target.appendChild(item);
     });
 
   }catch(error){
-
-    target.textContent =
-      "Could not load payments: " + error.message;
+    target.textContent="Could not load payments: "+error.message;
   }
 }
 
 
 /* ADMIN: APPROVE PAYMENT */
 
-async function approvePayment(paymentId, studentId){
-
-  if(!currentUser || !isAdmin){
-
+async function approvePayment(paymentId,studentId){
+  if(!currentUser||!isAdmin){
     showMessage("Admin access required.","error");
     return;
   }
 
-  const confirmed = confirm(
-    "Ka tabbatar ka duba wannan kuɗin a OPay kuma ya shigo? " +
-    "Idan ba ka tabbatar ba, danna Cancel."
+  const confirmed=confirm(
+    "Ka tabbatar ka duba wannan kuɗin a OPay kuma ya shigo? Idan ba ka tabbatar ba, danna Cancel."
   );
 
-  if(!confirmed) return;
+  if(!confirmed)return;
 
   try{
+    const paymentRef=db.collection("payments").doc(paymentId);
+    const studentRef=db.collection("students").doc(studentId);
 
-    const batch = db.batch();
+    const paymentDoc=await paymentRef.get();
 
-    const paymentRef =
-      db.collection("payments").doc(paymentId);
+    if(!paymentDoc.exists||paymentDoc.data().status!=="pending"){
+      showMessage("Wannan payment ba ya pending yanzu.","error");
+      loadPendingPayments();
+      return;
+    }
 
-    const studentRef =
-      db.collection("students").doc(studentId);
+    const batch=db.batch();
 
     batch.update(paymentRef,{
       status:"approved",
       verifiedBy:currentUser.uid,
-      verifiedAt:
-        firebase.firestore.FieldValue.serverTimestamp()
+      verifiedAt:firebase.firestore.FieldValue.serverTimestamp()
     });
 
     batch.update(studentRef,{
@@ -1347,19 +919,11 @@ async function approvePayment(paymentId, studentId){
 
     await batch.commit();
 
-    showMessage(
-      "An amince da payment. Ka tabbatar da cewa ka yi tantancewa a OPay kafin wannan matakin.",
-      "success"
-    );
-
+    showMessage("An amince da payment. Courses sun buɗe wa ɗalibin.","success");
     loadPendingPayments();
 
   }catch(error){
-
-    showMessage(
-      "Approval failed: " + error.message,
-      "error"
-    );
+    showMessage("Approval failed: "+error.message,"error");
   }
 }
 
@@ -1368,11 +932,11 @@ async function approvePayment(paymentId, studentId){
 
 showFacultyPreview();
 
-document.getElementById("facultyPreview").textContent =
-  Object.keys(getCourseData()).join(" • ") ||
-  "Courses are loading...";
+if(!Object.keys(getCourseData()).length){
+  document.getElementById("facultyPreview").textContent=
+    "Courses have not loaded. Check courses.js and its file location.";
+}
 
 </script>
-
 </body>
 </html>
