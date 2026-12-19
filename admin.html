@@ -24,8 +24,13 @@ table{width:100%;border-collapse:collapse;min-width:550px}
 td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 .table-wrap{overflow-x:auto}
 #message{padding:10px}
-.student-name{cursor:pointer;text-align:left}
-.student-name:hover{background:#145da0}
+.student-link{
+ background:#145da0;color:white;border:0;border-radius:7px;
+ padding:12px 16px;cursor:pointer;text-align:left;
+ display:inline-block;min-width:100px;
+}
+.student-link:active{background:#102c4e}
+#detailsPanel{scroll-margin-top:15px}
 </style>
 </head>
 <body>
@@ -219,10 +224,10 @@ function renderStudents(){
  document.getElementById("studentsList").innerHTML=
  list.length?`<div class="table-wrap"><table>
  <tr><th>Name</th><th>Email</th><th>Phone</th><th>Status</th></tr>
- ${list.map(s=>`<tr>
+ ${list.map((s,i)=>`<tr>
  <td>
- <button type="button" class="gray student-name"
- data-student-id="${safe(s.id)}">
+ <button type="button" class="student-link"
+ onclick="showStudentByIndex(${students.indexOf(s)})">
  ${safe(s.name||"No name")}
  </button>
  </td>
@@ -231,6 +236,47 @@ function renderStudents(){
  <td>${safe(s.accountStatus)}</td>
  </tr>`).join("")}
  </table></div>`:"No students found.";
+}
+
+function showStudentByIndex(index){
+ const s=students[index];
+ if(!s)return;
+
+ document.getElementById("details").innerHTML=`
+ <h3>Student Details</h3>
+ <p><b>Name:</b> ${safe(s.name)}</p>
+ <p><b>Email:</b> ${safe(s.email)}</p>
+ <p><b>Phone:</b> ${safe(s.phone)}</p>
+ <p><b>ID:</b> ${safe(s.id)}</p>
+ <p><b>Status:</b> ${safe(s.accountStatus)}</p>
+ `;
+
+ document.getElementById("detailsPanel").scrollIntoView({
+  behavior:"smooth",
+  block:"start"
+ });
+}
+
+function showPayment(id){
+ const p=payments.find(x=>x.id===id);
+ if(!p)return;
+
+ document.getElementById("details").innerHTML=`
+ <h3>Payment Details</h3>
+ <p>Student: ${safe(p.studentEmail)}</p>
+ <p>Amount: ₦${Number(p.amount||0).toLocaleString()}</p>
+ <p>Method: ${safe(p.method)}</p>
+ <p>Account: ${safe(p.accountNumber)}</p>
+ <p>Reference: ${safe(p.transactionReference)}</p>
+ <p>Date: ${safe(p.paymentDate)}</p>
+ <p>Status: ${safe(p.status)}</p>
+ ${p.status==="pending"?`<button class="green" onclick="approvePayment('${safe(p.id)}')">Approve Payment</button>`:""}
+ `;
+
+ document.getElementById("detailsPanel").scrollIntoView({
+  behavior:"smooth",
+  block:"start"
+ });
 }
 
 function renderPayments(){
@@ -256,58 +302,6 @@ function renderPayments(){
  </td>
  </tr>`).join("")}
  </table></div>`:"No payments found.";
-}
-
-function showStudent(id){
- const s=students.find(x=>x.id===id);
- if(!s){
-  alert("Student not found.");
-  return;
- }
-
- document.getElementById("details").innerHTML=`
- <h3>Student Details</h3>
- <p><b>Name:</b> ${safe(s.name)}</p>
- <p><b>Email:</b> ${safe(s.email)}</p>
- <p><b>Phone:</b> ${safe(s.phone)}</p>
- <p><b>ID:</b> ${safe(s.id)}</p>
- <p><b>Status:</b> ${safe(s.accountStatus)}</p>
- `;
-
- document.getElementById("detailsPanel").scrollIntoView({
-  behavior:"smooth",
-  block:"start"
- });
-}
-
-document.getElementById("studentsList").addEventListener("click",function(e){
- const btn=e.target.closest(".student-name");
- if(!btn)return;
-
- const studentId=btn.getAttribute("data-student-id");
- showStudent(studentId);
-});
-
-function showPayment(id){
- const p=payments.find(x=>x.id===id);
- if(!p)return;
-
- document.getElementById("details").innerHTML=`
- <h3>Payment Details</h3>
- <p>Student: ${safe(p.studentEmail)}</p>
- <p>Amount: ₦${Number(p.amount||0).toLocaleString()}</p>
- <p>Method: ${safe(p.method)}</p>
- <p>Account: ${safe(p.accountNumber)}</p>
- <p>Reference: ${safe(p.transactionReference)}</p>
- <p>Date: ${safe(p.paymentDate)}</p>
- <p>Status: ${safe(p.status)}</p>
- ${p.status==="pending"?`<button class="green" onclick="approvePayment('${safe(p.id)}')">Approve Payment</button>`:""}
- `;
-
- document.getElementById("detailsPanel").scrollIntoView({
-  behavior:"smooth",
-  block:"start"
- });
 }
 
 async function approvePayment(id){
