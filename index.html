@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -383,6 +382,9 @@ footer{
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
 
+<!-- EMAILJS SDK -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
 <!-- COURSES DATA -->
 <script src="courses.js"></script>
 
@@ -402,6 +404,12 @@ const firebaseConfig = {
 };
 
 firebase.initializeApp(firebaseConfig);
+
+/* EMAILJS INITIALIZATION */
+
+emailjs.init({
+  publicKey: "C8nwphKlw_h-nf8-2"
+});
 
 const auth = firebase.auth();
 const db = firebase.firestore();
@@ -953,6 +961,8 @@ document.getElementById("paymentForm")
       return;
     }
 
+    /* SAVE PAYMENT REQUEST IN FIRESTORE */
+
     await db.collection("payments").add({
 
       studentId:currentUser.uid,
@@ -971,13 +981,43 @@ document.getElementById("paymentForm")
         firebase.firestore.FieldValue.serverTimestamp()
     });
 
+    /* SEND EMAIL NOTIFICATION TO ADMIN */
+
+    let emailNoticeSent = false;
+
+    try{
+
+      await emailjs.send(
+        "service_386hlmi",
+        "template_xk9lxem",
+        {
+          student_email: currentUser.email || "Not provided",
+          amount: "NGN 25,000",
+          payment_method: "OPay",
+          reference: reference,
+          payment_date: paymentDate
+        }
+      );
+
+      emailNoticeSent = true;
+
+    }catch(emailError){
+
+      console.error(
+        "Admin email notification failed:",
+        emailError
+      );
+    }
+
     document.getElementById("paymentForm").reset();
 
     showSection("dashboard");
 
     showMessage(
-      "An karɓi bayanan biyan kuɗinka. Za su kasance pending har sai Admin ya tantance kuɗin a OPay.",
-      "success"
+      emailNoticeSent
+        ? "An karɓi payment request ɗinka. An kuma aika email notification ga Admin. Za a tantance kuɗin kafin approval."
+        : "An karɓi payment request ɗinka kuma yana pending. Amma email notification bai tafi ba; Admin zai iya duba request ɗin a dashboard.",
+      emailNoticeSent ? "success" : "notice"
     );
 
     loadDashboard();
