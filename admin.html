@@ -1,1 +1,231 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HG ACADEMY | Admin Dashboard</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f5f9;color:#172033}
+header{background:#102b50;color:white;padding:20px}
+header h2{margin:0}
+header p{margin:7px 0 0;color:#dce7f5}
+main{max-width:1100px;margin:25px auto;padding:15px}
+.card{background:white;padding:20px;border-radius:12px;margin-bottom:18px;box-shadow:0 3px 12px #0000000d}
+input,button{width:100%;padding:13px;margin:7px 0;border-radius:7px;border:1px solid #ccd3df;font-size:15px}
+button{background:#102b50;color:white;border:0;font-weight:bold;cursor:pointer}
+button.secondary{background:#64748b}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
+.stat strong{display:block;font-size:27px;margin-top:10px;color:#102b50}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th,td{padding:12px;border-bottom:1px solid #e5e7eb;text-align:left;font-size:14px}
+th{background:#edf2f8}
+.table-wrap{overflow-x:auto}
+#dashboard,#loginBox{display:none}
+#error{color:#b42318;white-space:pre-wrap}
+#message{color:#176b3a;white-space:pre-wrap}
+.small{font-size:13px;color:#64748b}
+</style>
+</head>
+<body>
+
+<header>
+<h2>HG ACADEMY</h2>
+<p>Administration Dashboard</p>
+</header>
+
+<main>
+<section id="loginBox" class="card">
+<h2>Admin Login</h2>
+<p>Shigar da bayanan shiga na Admin.</p>
+<input id="email" type="email" placeholder="Admin email">
+<input id="password" type="password" placeholder="Password">
+<button id="loginBtn">Login</button>
+<p id="loginError"></p>
+</section>
+
+<section id="dashboard">
+<div class="card">
+<h2>Welcome, Admin</h2>
+<p class="small">HG ACADEMY management panel</p>
+<button id="refreshBtn">Refresh Dashboard</button>
+<button id="logoutBtn" class="secondary">Logout</button>
+</div>
+
+<div class="stats">
+<div class="card stat">
+Pending Payments
+<strong id="pendingCount">0</strong>
+</div>
+<div class="card stat">
+Dashboard Status
+<strong style="font-size:18px">Active</strong>
+</div>
+</div>
+
+<div class="card">
+<h2>Pending Payment Requests</h2>
+<p class="small">Waɗannan buƙatu ne da suke jiran dubawa. Ka tabbatar da karɓar kuɗi ta hanyar sahihin bayanin asusu kafin ɗaukar mataki.</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Student</th>
+<th>Amount</th>
+<th>Method</th>
+<th>Reference</th>
+<th>Date</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="paymentsTable">
+<tr><td colspan="6">Loading...</td></tr>
+</tbody>
+</table>
+</div>
+<p id="dashboardMessage"></p>
+</div>
+</section>
+
+<p id="error"></p>
+<p id="message"></p>
+</main>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+
+<script>
+const firebaseConfig = {
+apiKey: "AIzaSyBm0ROr9cdTdlfpIeB459fZVVGNbwkGBd4",
+authDomain: "hg-academy-49add.firebaseapp.com",
+projectId: "hg-academy-49add",
+storageBucket: "hg-academy-49add.firebasestorage.app",
+messagingSenderId: "831617686785",
+appId: "1:831617686785:web:4c629bf2e0f8be9ca44f00",
+measurementId: "G-1GX28ZDL7R"
+};
+
+firebase.initializeApp(firebaseConfig);
+const auth = firebase.auth();
+const db = firebase.firestore();
+
+const loginBox = document.getElementById("loginBox");
+const dashboard = document.getElementById("dashboard");
+const loginError = document.getElementById("loginError");
+const errorBox = document.getElementById("error");
+const messageBox = document.getElementById("message");
+
+function showError(message) {
+errorBox.textContent = message;
+}
+
+async function checkAdmin(user) {
+const adminDoc = await db.collection("admins").doc(user.uid).get();
+return adminDoc.exists &&
+adminDoc.data().role === "admin";
+}
+
+auth.onAuthStateChanged(async user => {
+loginBox.style.display = "none";
+dashboard.style.display = "none";
+showError("");
+
+if (!user) {
+loginBox.style.display = "block";
+return;
+}
+
+try {
+const allowed = await checkAdmin(user);
+
+if (!allowed) {
+showError("Ba a ba wannan account izinin Admin ba.");
+await auth.signOut();
+return;
+}
+
+dashboard.style.display = "block";
+await loadPayments();
+
+} catch (error) {
+showError("An samu matsala wajen tabbatar da Admin: " + error.message);
+}
+});
+
+document.getElementById("loginBtn").addEventListener("click", async () => {
+loginError.textContent = "";
+const email = document.getElementById("email").value.trim();
+const password = document.getElementById("password").value;
+
+if (!email || !password) {
+loginError.textContent = "Cika Email da Password.";
+return;
+}
+
+try {
+await auth.signInWithEmailAndPassword(email, password);
+} catch (error) {
+loginError.textContent = "Login bai yi nasara ba: " + error.message;
+}
+});
+
+async function loadPayments() {
+const table = document.getElementById("paymentsTable");
+const count = document.getElementById("pendingCount");
+
+table.innerHTML = "<tr><td colspan='6'>Loading...</td></tr>";
+document.getElementById("dashboardMessage").textContent = "";
+
+try {
+const snapshot = await db.collection("payments")
+.where("status", "==", "pending")
+.get();
+
+count.textContent = snapshot.size;
+
+if (snapshot.empty) {
+table.innerHTML = "<tr><td colspan='6'>Babu pending payment a yanzu.</td></tr>";
+return;
+}
+
+table.innerHTML = "";
+
+snapshot.forEach(doc => {
+const data = doc.data();
+const row = document.createElement("tr");
+
+function cell(value) {
+const td = document.createElement("td");
+td.textContent = value == null ? "—" : String(value);
+row.appendChild(td);
+}
+
+cell(data.studentEmail || data.email || data.studentId || "—");
+cell(data.amount == null ? "—" : "₦" + data.amount);
+cell(data.method || "—");
+cell(data.reference || "—");
+cell(data.paymentDate || "—");
+cell(data.status || "pending");
+
+table.appendChild(row);
+});
+
+} catch (error) {
+table.innerHTML = "<tr><td colspan='6'>An kasa loda bayanai.</td></tr>";
+document.getElementById("dashboardMessage").textContent =
+"Firebase error: " + error.message;
+}
+}
+
+document.getElementById("refreshBtn").addEventListener("click", loadPayments);
+
+document.getElementById("logoutBtn").addEventListener("click", async () => {
+await auth.signOut();
+});
+
+</script>
+</body>
+</html>
+
