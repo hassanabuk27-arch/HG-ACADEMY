@@ -1101,8 +1101,13 @@ auth.onAuthStateChanged(async user=>{
 
     }catch(error){
 
-      console.error("Admin check:", error);
-    }
+  console.error("Admin check:", error);
+
+  showMessage(
+    "Admin Error: " + error.code + " - " + error.message,
+    "error"
+  );
+}
 
     if(!document.getElementById("dashboard").classList.contains("hidden")){
       loadDashboard();
