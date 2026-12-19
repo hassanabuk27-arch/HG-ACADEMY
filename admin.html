@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HG ACADEMY | Admin</title>
+<title>HG ACADEMY | Admin Dashboard</title>
+
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial;background:#f3f5f9;color:#172033}
@@ -13,6 +14,7 @@ header{background:#102c4e;color:white;padding:20px}
 .panel{background:white;padding:18px;border-radius:12px;margin-bottom:16px}
 input{width:100%;padding:13px;margin:8px 0;border:1px solid #ccc;border-radius:7px}
 button{padding:11px 15px;border:0;border-radius:7px;background:#145da0;color:white;margin:4px;cursor:pointer}
+button:active{opacity:.7}
 .green{background:#16834a}
 .red{background:#bd3434}
 .gray{background:#586579}
@@ -20,19 +22,29 @@ button{padding:11px 15px;border:0;border-radius:7px;background:#145da0;color:whi
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
 .stat{background:#eaf2fb;padding:16px;border-radius:9px}
 .stat strong{display:block;font-size:25px;margin-top:8px}
+.table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;min-width:550px}
 td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
-.table-wrap{overflow-x:auto}
 #message{padding:10px}
-.student-link{
+.student-button{
  background:#145da0;color:white;border:0;border-radius:7px;
- padding:12px 16px;cursor:pointer;text-align:left;
- display:inline-block;min-width:100px;
+ padding:12px;cursor:pointer;text-align:left;
 }
-.student-link:active{background:#102c4e}
+.student-button:hover{background:#102c4e}
+.student-card{
+ padding:12px;border-bottom:1px solid #ddd;
+ display:flex;justify-content:space-between;
+ align-items:center;gap:10px;flex-wrap:wrap;
+}
+.student-card button{margin:0}
 #detailsPanel{scroll-margin-top:15px}
+.detail-box{
+ background:#f3f7fc;padding:15px;border-radius:9px;
+ margin-top:12px;line-height:1.8;overflow-wrap:anywhere;
+}
 </style>
 </head>
+
 <body>
 
 <header>
@@ -46,7 +58,7 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 <h3>Admin Login</h3>
 <input id="email" type="email" placeholder="Admin Email">
 <input id="password" type="password" placeholder="Password">
-<button onclick="login()">Login</button>
+<button id="loginButton">Login</button>
 <p id="loginError"></p>
 </div>
 
@@ -55,8 +67,8 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 <div class="panel">
 <h3>Welcome Admin</h3>
 <p id="adminEmail"></p>
-<button class="red" onclick="logout()">Logout</button>
-<button onclick="loadData()">Refresh</button>
+<button class="red" id="logoutButton">Logout</button>
+<button id="refreshButton">Refresh</button>
 <div id="message"></div>
 </div>
 
@@ -68,29 +80,40 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 </div>
 
 <div class="panel">
-<h3>Search</h3>
-<input id="search" placeholder="Search..." oninput="renderAll()">
+<h3>Search Students</h3>
+<input id="search" placeholder="Search by name, email or phone...">
 </div>
 
 <div class="panel">
 <h3>Students</h3>
-<button onclick="studentFilter='all';renderAll()">All</button>
-<button onclick="studentFilter='pending';renderAll()">Pending</button>
-<button onclick="studentFilter='approved';renderAll()">Approved</button>
+<button data-student-filter="all">All</button>
+<button data-student-filter="pending">Pending</button>
+<button data-student-filter="approved">Approved</button>
 <div id="studentsList"></div>
 </div>
 
 <div class="panel">
 <h3>Payments</h3>
-<button onclick="paymentFilter='all';renderAll()">All</button>
-<button onclick="paymentFilter='pending';renderAll()">Pending</button>
-<button onclick="paymentFilter='approved';renderAll()">Approved</button>
+<button data-payment-filter="all">All</button>
+<button data-payment-filter="pending">Pending</button>
+<button data-payment-filter="approved">Approved</button>
 <div id="paymentsList"></div>
 </div>
 
 <div class="panel" id="detailsPanel">
-<h3>Details</h3>
-<div id="details">Select a student or payment.</div>
+<h3>Student Details</h3>
+<p>All registered students</p>
+
+<div id="registeredStudents">
+Loading students...
+</div>
+
+<hr>
+
+<h3>Selected Student Information</h3>
+<div id="details">
+Select a student name above to view full details.
+</div>
 </div>
 
 </div>
@@ -116,6 +139,7 @@ firebase.initializeApp(firebaseConfig);
 
 const auth=firebase.auth();
 const db=firebase.firestore();
+
 const ADMIN_UID="x5hgCmByt5MMLFIG8qVTBhaP0ex2";
 
 let currentUser=null;
@@ -124,53 +148,75 @@ let payments=[];
 let studentFilter="all";
 let paymentFilter="all";
 
+const el=id=>document.getElementById(id);
+
 function safe(v){
- return String(v??"").replace(/[&<>"']/g,c=>({
- "&":"&amp;","<":"&lt;",">":"&gt;",
- '"':"&quot;","'":"&#39;"
- })[c]);
+ return String(v??"");
 }
 
 function message(t){
- document.getElementById("message").textContent=t;
+ el("message").textContent=t;
 }
 
-async function login(){
- const email=document.getElementById("email").value.trim();
- const password=document.getElementById("password").value;
+function makeButton(text,className,callback){
+ const b=document.createElement("button");
+ b.type="button";
+ b.textContent=text;
+ if(className)b.className=className;
+ b.addEventListener("click",callback);
+ return b;
+}
+
+el("loginButton").addEventListener("click",async()=>{
+ const email=el("email").value.trim();
+ const password=el("password").value;
 
  try{
-  document.getElementById("loginError").textContent="";
+  el("loginError").textContent="";
   await auth.signInWithEmailAndPassword(email,password);
  }catch(e){
-  document.getElementById("loginError").textContent=
-   e.code+" : "+e.message;
+  el("loginError").textContent=e.code+" : "+e.message;
  }
-}
+});
 
-async function logout(){
- await auth.signOut();
-}
+el("logoutButton").addEventListener("click",()=>auth.signOut());
+el("refreshButton").addEventListener("click",loadData);
+
+el("search").addEventListener("input",renderAll);
+
+document.querySelectorAll("[data-student-filter]").forEach(button=>{
+ button.addEventListener("click",()=>{
+  studentFilter=button.dataset.studentFilter;
+  renderAll();
+ });
+});
+
+document.querySelectorAll("[data-payment-filter]").forEach(button=>{
+ button.addEventListener("click",()=>{
+  paymentFilter=button.dataset.paymentFilter;
+  renderAll();
+ });
+});
 
 auth.onAuthStateChanged(async user=>{
  if(!user){
   currentUser=null;
-  document.getElementById("loginPanel").classList.remove("hidden");
-  document.getElementById("dashboard").classList.add("hidden");
+  el("loginPanel").classList.remove("hidden");
+  el("dashboard").classList.add("hidden");
   return;
  }
 
  if(user.uid!==ADMIN_UID){
   await auth.signOut();
-  document.getElementById("loginError").textContent=
-   "This account is not authorized as admin.";
+  el("loginError").textContent="This account is not authorized as admin.";
   return;
  }
 
  currentUser=user;
- document.getElementById("loginPanel").classList.add("hidden");
- document.getElementById("dashboard").classList.remove("hidden");
- document.getElementById("adminEmail").textContent=user.email||"";
+ el("loginPanel").classList.add("hidden");
+ el("dashboard").classList.remove("hidden");
+ el("adminEmail").textContent=user.email||"";
+
  await loadData();
 });
 
@@ -185,127 +231,322 @@ async function loadData(){
    db.collection("payments").get()
   ]);
 
-  students=results[0].docs.map(d=>({id:d.id,...d.data()}));
-  payments=results[1].docs.map(d=>({id:d.id,...d.data()}));
+  students=results[0].docs.map(d=>({
+   id:d.id,...d.data()
+  }));
+
+  payments=results[1].docs.map(d=>({
+   id:d.id,...d.data()
+  }));
 
   renderAll();
   message("Data loaded successfully.");
+
  }catch(e){
   message("Firebase Error: "+e.code+" - "+e.message);
  }
 }
 
 function renderAll(){
- document.getElementById("totalStudents").textContent=students.length;
- document.getElementById("pendingStudents").textContent=
- students.filter(s=>s.accountStatus==="pending"||s.accountStatus==="unpaid").length;
- document.getElementById("approvedStudents").textContent=
+ el("totalStudents").textContent=students.length;
+
+ el("pendingStudents").textContent=
+ students.filter(s=>
+  s.accountStatus==="pending"||
+  s.accountStatus==="unpaid"
+ ).length;
+
+ el("approvedStudents").textContent=
  students.filter(s=>s.accountStatus==="approved").length;
- document.getElementById("pendingPayments").textContent=
+
+ el("pendingPayments").textContent=
  payments.filter(p=>p.status==="pending").length;
 
  renderStudents();
+ renderRegisteredStudents();
  renderPayments();
 }
 
-function renderStudents(){
- const q=document.getElementById("search").value.toLowerCase();
+function filteredStudents(){
+ const q=el("search").value.trim().toLowerCase();
 
- const list=students.filter(s=>{
+ return students.filter(s=>{
   const status=s.accountStatus||"";
-  const match=studentFilter==="all"||
-   (studentFilter==="pending"&&(status==="pending"||status==="unpaid"))||
+
+  const matchStatus=
+   studentFilter==="all"||
+   (studentFilter==="pending"&&
+    (status==="pending"||status==="unpaid"))||
    (studentFilter==="approved"&&status==="approved");
 
-  return match&&[s.name,s.email,s.phone,s.id]
-   .join(" ").toLowerCase().includes(q);
- });
+  const searchText=[
+   s.name,s.email,s.phone,s.id
+  ].map(x=>safe(x).toLowerCase()).join(" ");
 
- document.getElementById("studentsList").innerHTML=
- list.length?`<div class="table-wrap"><table>
- <tr><th>Name</th><th>Email</th><th>Phone</th><th>Status</th></tr>
- ${list.map((s,i)=>`<tr>
- <td>
- <button type="button" class="student-link"
- onclick="showStudentByIndex(${students.indexOf(s)})">
- ${safe(s.name||"No name")}
- </button>
- </td>
- <td>${safe(s.email)}</td>
- <td>${safe(s.phone)}</td>
- <td>${safe(s.accountStatus)}</td>
- </tr>`).join("")}
- </table></div>`:"No students found.";
-}
-
-function showStudentByIndex(index){
- const s=students[index];
- if(!s)return;
-
- document.getElementById("details").innerHTML=`
- <h3>Student Details</h3>
- <p><b>Name:</b> ${safe(s.name)}</p>
- <p><b>Email:</b> ${safe(s.email)}</p>
- <p><b>Phone:</b> ${safe(s.phone)}</p>
- <p><b>ID:</b> ${safe(s.id)}</p>
- <p><b>Status:</b> ${safe(s.accountStatus)}</p>
- `;
-
- document.getElementById("detailsPanel").scrollIntoView({
-  behavior:"smooth",
-  block:"start"
+  return matchStatus&&searchText.includes(q);
  });
 }
 
-function showPayment(id){
- const p=payments.find(x=>x.id===id);
- if(!p)return;
+function renderStudents(){
+ const container=el("studentsList");
+ container.innerHTML="";
 
- document.getElementById("details").innerHTML=`
- <h3>Payment Details</h3>
- <p>Student: ${safe(p.studentEmail)}</p>
- <p>Amount: ₦${Number(p.amount||0).toLocaleString()}</p>
- <p>Method: ${safe(p.method)}</p>
- <p>Account: ${safe(p.accountNumber)}</p>
- <p>Reference: ${safe(p.transactionReference)}</p>
- <p>Date: ${safe(p.paymentDate)}</p>
- <p>Status: ${safe(p.status)}</p>
- ${p.status==="pending"?`<button class="green" onclick="approvePayment('${safe(p.id)}')">Approve Payment</button>`:""}
- `;
+ const list=filteredStudents();
 
- document.getElementById("detailsPanel").scrollIntoView({
+ if(!list.length){
+  container.textContent="No students found.";
+  return;
+ }
+
+ const wrap=document.createElement("div");
+ wrap.className="table-wrap";
+
+ const table=document.createElement("table");
+ const head=document.createElement("tr");
+
+ ["Name","Email","Phone","Status"].forEach(t=>{
+  const th=document.createElement("th");
+  th.textContent=t;
+  head.appendChild(th);
+ });
+
+ table.appendChild(head);
+
+ list.forEach(s=>{
+  const tr=document.createElement("tr");
+
+  const nameCell=document.createElement("td");
+  nameCell.appendChild(makeButton(
+   s.name||"No name",
+   "student-button",
+   ()=>showStudent(s.id)
+  ));
+
+  const emailCell=document.createElement("td");
+  emailCell.textContent=s.email||"";
+
+  const phoneCell=document.createElement("td");
+  phoneCell.textContent=s.phone||"";
+
+  const statusCell=document.createElement("td");
+  statusCell.textContent=s.accountStatus||"";
+
+  tr.append(nameCell,emailCell,phoneCell,statusCell);
+  table.appendChild(tr);
+ });
+
+ wrap.appendChild(table);
+ container.appendChild(wrap);
+}
+
+function renderRegisteredStudents(){
+ const container=el("registeredStudents");
+ container.innerHTML="";
+
+ if(!students.length){
+  container.textContent="No registered students found.";
+  return;
+ }
+
+ const q=el("search").value.trim().toLowerCase();
+
+ const list=students.filter(s=>{
+  return [
+   s.name,s.email,s.phone,s.id
+  ].map(x=>safe(x).toLowerCase()).join(" ").includes(q);
+ });
+
+ if(!list.length){
+  container.textContent="No matching students found.";
+  return;
+ }
+
+ list.forEach((s,index)=>{
+  const card=document.createElement("div");
+  card.className="student-card";
+
+  const info=document.createElement("div");
+
+  const name=document.createElement("strong");
+  name.textContent=(index+1)+". "+(s.name||"No name");
+
+  const email=document.createElement("p");
+  email.textContent=s.email||"No email";
+
+  const status=document.createElement("small");
+  status.textContent="Status: "+(s.accountStatus||"Not set");
+
+  info.append(name,email,status);
+
+  const button=makeButton(
+   "View Details",
+   "",
+   ()=>showStudent(s.id)
+  );
+
+  card.append(info,button);
+  container.appendChild(card);
+ });
+}
+
+function showStudent(id){
+ const s=students.find(x=>x.id===id);
+
+ if(!s){
+  el("details").textContent="Student record not found.";
+  return;
+ }
+
+ const box=document.createElement("div");
+ box.className="detail-box";
+
+ const fields=[
+  ["Full Name",s.name],
+  ["Email Address",s.email],
+  ["Phone Number",s.phone],
+  ["Student ID",s.id],
+  ["Account Status",s.accountStatus],
+  ["Registration Date",s.registrationDate]
+ ];
+
+ const heading=document.createElement("h3");
+ heading.textContent=s.name||"Student Information";
+ box.appendChild(heading);
+
+ fields.forEach(([label,value])=>{
+  if(value===undefined||value===null||value==="")return;
+
+  const p=document.createElement("p");
+  const strong=document.createElement("strong");
+  strong.textContent=label+": ";
+  p.append(strong,document.createTextNode(String(value)));
+  box.appendChild(p);
+ });
+
+ el("details").replaceChildren(box);
+
+ el("detailsPanel").scrollIntoView({
   behavior:"smooth",
   block:"start"
  });
 }
 
 function renderPayments(){
- const q=document.getElementById("search").value.toLowerCase();
+ const container=el("paymentsList");
+ container.innerHTML="";
+
+ const q=el("search").value.trim().toLowerCase();
 
  const list=payments.filter(p=>{
-  const match=paymentFilter==="all"||p.status===paymentFilter;
-  return match&&[p.studentEmail,p.studentId,p.transactionReference,p.method]
-   .join(" ").toLowerCase().includes(q);
+  const matchStatus=
+   paymentFilter==="all"||p.status===paymentFilter;
+
+  const searchText=[
+   p.studentEmail,p.studentId,
+   p.transactionReference,p.method
+  ].map(x=>safe(x).toLowerCase()).join(" ");
+
+  return matchStatus&&searchText.includes(q);
  });
 
- document.getElementById("paymentsList").innerHTML=
- list.length?`<div class="table-wrap"><table>
- <tr><th>Student</th><th>Amount</th><th>Reference</th><th>Status</th><th>Action</th></tr>
- ${list.map(p=>`<tr>
- <td>${safe(p.studentEmail||p.studentId)}</td>
- <td>₦${Number(p.amount||0).toLocaleString()}</td>
- <td>${safe(p.transactionReference)}</td>
- <td>${safe(p.status)}</td>
- <td>
- <button onclick="showPayment('${safe(p.id)}')">Details</button>
- ${p.status==="pending"?`<button class="green" onclick="approvePayment('${safe(p.id)}')">Approve</button>`:""}
- </td>
- </tr>`).join("")}
- </table></div>`:"No payments found.";
+ if(!list.length){
+  container.textContent="No payments found.";
+  return;
+ }
+
+ const wrap=document.createElement("div");
+ wrap.className="table-wrap";
+
+ const table=document.createElement("table");
+ const head=document.createElement("tr");
+
+ ["Student","Amount","Reference","Status","Action"].forEach(t=>{
+  const th=document.createElement("th");
+  th.textContent=t;
+  head.appendChild(th);
+ });
+
+ table.appendChild(head);
+
+ list.forEach(p=>{
+  const tr=document.createElement("tr");
+
+  const student=document.createElement("td");
+  student.textContent=p.studentEmail||p.studentId||"";
+
+  const amount=document.createElement("td");
+  amount.textContent="₦"+Number(p.amount||0).toLocaleString();
+
+  const reference=document.createElement("td");
+  reference.textContent=p.transactionReference||"";
+
+  const status=document.createElement("td");
+  status.textContent=p.status||"";
+
+  const action=document.createElement("td");
+  action.appendChild(makeButton("Details","",()=>showPayment(p.id)));
+
+  if(p.status==="pending"){
+   action.appendChild(makeButton(
+    "Approve","green",()=>approvePayment(p.id)
+   ));
+  }
+
+  tr.append(student,amount,reference,status,action);
+  table.appendChild(tr);
+ });
+
+ wrap.appendChild(table);
+ container.appendChild(wrap);
+}
+
+function showPayment(id){
+ const p=payments.find(x=>x.id===id);
+ if(!p)return;
+
+ const box=document.createElement("div");
+ box.className="detail-box";
+
+ const heading=document.createElement("h3");
+ heading.textContent="Payment Details";
+ box.appendChild(heading);
+
+ const fields=[
+  ["Student",p.studentEmail],
+  ["Student ID",p.studentId],
+  ["Amount","₦"+Number(p.amount||0).toLocaleString()],
+  ["Method",p.method],
+  ["Account Number",p.accountNumber],
+  ["Reference",p.transactionReference],
+  ["Payment Date",p.paymentDate],
+  ["Status",p.status]
+ ];
+
+ fields.forEach(([label,value])=>{
+  const line=document.createElement("p");
+  line.textContent=label+": "+safe(value);
+  box.appendChild(line);
+ });
+
+ if(p.status==="pending"){
+  box.appendChild(makeButton(
+   "Approve Payment",
+   "green",
+   ()=>approvePayment(p.id)
+  ));
+ }
+
+ el("details").replaceChildren(box);
+
+ el("detailsPanel").scrollIntoView({
+  behavior:"smooth",
+  block:"start"
+ });
 }
 
 async function approvePayment(id){
  const p=payments.find(x=>x.id===id);
+
  if(!p||p.status!=="pending")return;
 
  if(!p.studentId||!students.some(s=>s.id===p.studentId)){
@@ -329,6 +570,7 @@ async function approvePayment(id){
   });
 
   await batch.commit();
+
   alert("Approval completed.");
   await loadData();
 
