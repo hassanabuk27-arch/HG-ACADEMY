@@ -4,75 +4,58 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HG ACADEMY | Admin Dashboard</title>
-
+<title>HG ACADEMY Admin</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f3f5f9;color:#172033}
-header{background:#102c4e;color:white;padding:18px}
-header h2{margin:0}
-header p{margin:7px 0 0;color:#d5e4f5}
-.container{max-width:1100px;margin:auto;padding:18px}
-.panel{background:white;padding:18px;border-radius:12px;margin-bottom:16px;box-shadow:0 2px 10px #0000000c}
-input,button,select{font:inherit;padding:12px;border-radius:7px;border:1px solid #ccd3dd}
-input{width:100%;margin:7px 0}
-button{border:0;background:#145da0;color:white;cursor:pointer;margin:4px}
-button:disabled{opacity:.5;cursor:not-allowed}
+body{margin:0;background:#f3f5f9;font-family:Arial;color:#172033}
+header{background:#102c4e;color:white;padding:20px}
+.container{max-width:1100px;margin:auto;padding:16px}
+.panel{background:white;padding:18px;border-radius:12px;margin-bottom:16px}
+input{width:100%;padding:13px;margin:8px 0;border:1px solid #ccc;border-radius:7px}
+button{padding:11px 15px;border:0;border-radius:7px;background:#145da0;color:white;margin:4px;cursor:pointer}
 .green{background:#16834a}
 .red{background:#bd3434}
 .gray{background:#586579}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.stat{background:#eaf2fb;padding:17px;border-radius:10px}
-.stat strong{font-size:25px;display:block;margin-top:8px}
-table{width:100%;border-collapse:collapse;min-width:600px}
-th,td{text-align:left;padding:12px;border-bottom:1px solid #e5e8ed}
-th{background:#f0f4f8}
+.hidden{display:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.stat{background:#eaf2fb;padding:16px;border-radius:9px}
+.stat strong{display:block;font-size:25px;margin-top:8px}
+.item{padding:13px;border-bottom:1px solid #ddd}
 .table-wrap{overflow-x:auto}
-.item{padding:13px;border-bottom:1px solid #eee;cursor:pointer}
-.item:hover{background:#f5f8fc}
-.hidden{display:none!important}
-.status{font-weight:bold}
-.pending{color:#c47a00}
-.approved{color:#16834a}
-.error{color:#bd3434}
-.small{font-size:13px;color:#687386}
-#message{padding:12px;border-radius:7px;margin:10px 0}
+table{width:100%;border-collapse:collapse;min-width:550px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
+#message{padding:10px}
 </style>
 </head>
-
 <body>
 
 <header>
 <h2>HG ACADEMY</h2>
-<p>Admin Management Dashboard</p>
+<p>Admin Dashboard</p>
 </header>
 
 <div class="container">
 
-<div id="loginPanel" class="panel">
+<div class="panel" id="loginPanel">
 <h3>Admin Login</h3>
-<p class="small">Shiga da admin account ɗinka.</p>
 <input id="email" type="email" placeholder="Admin Email">
 <input id="password" type="password" placeholder="Password">
 <button id="loginBtn" onclick="login()">Login</button>
-<p id="loginMessage" class="error"></p>
+<p id="loginError"></p>
 </div>
 
 <div id="dashboard" class="hidden">
 
 <div class="panel">
-<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
-<div>
-<h3>Welcome, Admin</h3>
-<p id="adminEmail" class="small"></p>
-</div>
+<h3>Welcome Admin</h3>
+<p id="adminEmail"></p>
 <button class="red" onclick="logout()">Logout</button>
-</div>
+<button onclick="loadData()">Refresh</button>
 <div id="message"></div>
 </div>
 
 <div class="stats">
-<div class="stat">Total Students<strong id="totalStudents">0</strong></div>
+<div class="stat">Students<strong id="totalStudents">0</strong></div>
 <div class="stat">Pending Students<strong id="pendingStudents">0</strong></div>
 <div class="stat">Approved Students<strong id="approvedStudents">0</strong></div>
 <div class="stat">Pending Payments<strong id="pendingPayments">0</strong></div>
@@ -80,29 +63,28 @@ th{background:#f0f4f8}
 
 <div class="panel">
 <h3>Search</h3>
-<input id="search" placeholder="Search student name, email or payment reference..." oninput="renderAll()">
-<button onclick="loadData()">Refresh Dashboard</button>
+<input id="search" placeholder="Search students or payments..." oninput="renderAll()">
 </div>
 
 <div class="panel">
 <h3>Students</h3>
-<button onclick="setStudentFilter('all')">All Students</button>
-<button onclick="setStudentFilter('pending')">Pending</button>
-<button onclick="setStudentFilter('approved')">Approved</button>
+<button onclick="studentFilter='all';renderAll()">All</button>
+<button onclick="studentFilter='pending';renderAll()">Pending</button>
+<button onclick="studentFilter='approved';renderAll()">Approved</button>
 <div id="studentsList"></div>
 </div>
 
 <div class="panel">
 <h3>Payments</h3>
-<button onclick="setPaymentFilter('all')">All Payments</button>
-<button onclick="setPaymentFilter('pending')">Pending</button>
-<button onclick="setPaymentFilter('approved')">Approved</button>
+<button onclick="paymentFilter='all';renderAll()">All</button>
+<button onclick="paymentFilter='pending';renderAll()">Pending</button>
+<button onclick="paymentFilter='approved';renderAll()">Approved</button>
 <div id="paymentsList"></div>
 </div>
 
 <div class="panel">
 <h3>Details</h3>
-<div id="details">Danna sunan student ko payment domin ganin cikakken bayani.</div>
+<div id="details">Select a student or payment.</div>
 </div>
 
 </div>
@@ -114,8 +96,9 @@ th{background:#f0f4f8}
 
 <script>
 const firebaseConfig = {
- apiKey: "AIzaSyBm0ROr9cdTdlfpIeB459fZVVGNbwkGB4",
+ apiKey: "YOUR_VALID_API_KEY",
  authDomain: "hg-academy-49add.firebaseapp.com",
+ databaseURL: "https://hg-academy-49add-default-rtdb.firebaseio.com",
  projectId: "hg-academy-49add",
  storageBucket: "hg-academy-49add.firebasestorage.app",
  messagingSenderId: "831617686785",
@@ -124,61 +107,38 @@ const firebaseConfig = {
 };
 
 firebase.initializeApp(firebaseConfig);
+const auth=firebase.auth();
+const db=firebase.firestore();
 
-const auth = firebase.auth();
-const db = firebase.firestore();
+const ADMIN_UID="x5hgCmByt5MMLFIG8qVTBhaP0ex2";
 
-const ADMIN_UID = "x5hgCmByt5MMLFIG8qVTBhaP0ex2";
+let students=[];
+let payments=[];
+let currentUser=null;
+let studentFilter="all";
+let paymentFilter="all";
 
-let students = [];
-let payments = [];
-let studentFilter = "all";
-let paymentFilter = "all";
-let currentUser = null;
-
-function el(id){
- return document.getElementById(id);
-}
-
-function safe(value){
- return String(value ?? "").replace(/[&<>"']/g, c => ({
- "&":"&amp;",
- "<":"&lt;",
- ">":"&gt;",
- '"':"&quot;",
- "'":"&#39;"
+function safe(v){
+ return String(v??"").replace(/[&<>"']/g,c=>({
+ "&":"&amp;","<":"&lt;",">":"&gt;",
+ '"':"&quot;","'":"&#39;"
  })[c]);
 }
 
-function showMessage(message,error=false){
- el("message").textContent = message;
- el("message").className = error ? "error" : "";
-}
-
-function formatDate(value){
- if(!value) return "Not available";
- let date = value.toDate ? value.toDate() : new Date(value);
- return isNaN(date.getTime()) ? "Not available" : date.toLocaleString();
+function msg(t){
+ document.getElementById("message").textContent=t;
 }
 
 async function login(){
- const email = el("email").value.trim();
- const password = el("password").value;
+ const email=document.getElementById("email").value.trim();
+ const password=document.getElementById("password").value;
+ const error=document.getElementById("loginError");
 
- el("loginMessage").textContent = "";
-
- if(!email || !password){
-  el("loginMessage").textContent = "Shigar da email da password.";
-  return;
- }
-
- el("loginBtn").disabled = true;
-
+ error.textContent="";
  try{
   await auth.signInWithEmailAndPassword(email,password);
- }catch(error){
-  el("loginMessage").textContent = error.message;
-  el("loginBtn").disabled = false;
+ }catch(e){
+  error.textContent=e.code+" : "+e.message;
  }
 }
 
@@ -187,256 +147,162 @@ async function logout(){
 }
 
 auth.onAuthStateChanged(async user=>{
- el("loginBtn").disabled = false;
-
  if(!user){
-  currentUser = null;
-  el("loginPanel").classList.remove("hidden");
-  el("dashboard").classList.add("hidden");
+  currentUser=null;
+  document.getElementById("loginPanel").classList.remove("hidden");
+  document.getElementById("dashboard").classList.add("hidden");
   return;
  }
 
- if(user.uid !== ADMIN_UID){
+ if(user.uid!==ADMIN_UID){
   await auth.signOut();
-  el("loginMessage").textContent = "Wannan account ba shi da izinin admin.";
+  document.getElementById("loginError").textContent=
+   "This account is not authorized as admin.";
   return;
  }
 
- currentUser = user;
- el("loginPanel").classList.add("hidden");
- el("dashboard").classList.remove("hidden");
- el("adminEmail").textContent = user.email || "";
-
+ currentUser=user;
+ document.getElementById("loginPanel").classList.add("hidden");
+ document.getElementById("dashboard").classList.remove("hidden");
+ document.getElementById("adminEmail").textContent=user.email||"";
  await loadData();
 });
 
 async function loadData(){
- if(!currentUser || currentUser.uid !== ADMIN_UID) return;
+ if(!currentUser||currentUser.uid!==ADMIN_UID)return;
 
- showMessage("Ana ɗauko bayanai...");
+ msg("Loading...");
 
  try{
-  const results = await Promise.all([
+  const [s,p]=await Promise.all([
    db.collection("students").get(),
    db.collection("payments").get()
   ]);
 
-  students = results[0].docs.map(doc=>({
-   id:doc.id,
-   ...doc.data()
-  }));
-
-  payments = results[1].docs.map(doc=>({
-   id:doc.id,
-   ...doc.data()
-  }));
+  students=s.docs.map(d=>({id:d.id,...d.data()}));
+  payments=p.docs.map(d=>({id:d.id,...d.data()}));
 
   renderAll();
-  showMessage("An ɗauko bayanan dashboard.");
-
- }catch(error){
-  showMessage("Firebase Error: " + error.message,true);
+  msg("Data loaded.");
+ }catch(e){
+  msg("Firebase Error: "+e.code+" - "+e.message);
  }
 }
 
-function setStudentFilter(value){
- studentFilter = value;
- renderAll();
-}
-
-function setPaymentFilter(value){
- paymentFilter = value;
- renderAll();
-}
-
 function renderAll(){
- el("totalStudents").textContent = students.length;
-
- el("pendingStudents").textContent =
- students.filter(s=>s.accountStatus==="unpaid" || s.accountStatus==="pending").length;
-
- el("approvedStudents").textContent =
+ document.getElementById("totalStudents").textContent=students.length;
+ document.getElementById("pendingStudents").textContent=
+ students.filter(s=>s.accountStatus==="pending"||s.accountStatus==="unpaid").length;
+ document.getElementById("approvedStudents").textContent=
  students.filter(s=>s.accountStatus==="approved").length;
-
- el("pendingPayments").textContent =
+ document.getElementById("pendingPayments").textContent=
  payments.filter(p=>p.status==="pending").length;
 
  renderStudents();
  renderPayments();
 }
 
-function getSearch(){
- return el("search").value.trim().toLowerCase();
-}
-
 function renderStudents(){
- const search = getSearch();
+ const q=document.getElementById("search").value.toLowerCase();
 
- let list = students.filter(s=>{
-  const status = s.accountStatus || "unknown";
+ const list=students.filter(s=>{
+  const status=s.accountStatus||"";
+  const filter=studentFilter==="all"||
+   (studentFilter==="pending"&&(status==="pending"||status==="unpaid"))||
+   (studentFilter==="approved"&&status==="approved");
 
-  const matchesFilter =
-   studentFilter==="all" ||
-   (studentFilter==="pending" && (status==="pending" || status==="unpaid")) ||
-   (studentFilter==="approved" && status==="approved");
-
-  const text = [
-   s.name,s.email,s.phone,s.id
-  ].join(" ").toLowerCase();
-
-  return matchesFilter && text.includes(search);
+  return filter&&[s.name,s.email,s.phone,s.id]
+   .join(" ").toLowerCase().includes(q);
  });
 
- if(!list.length){
-  el("studentsList").innerHTML = "<p>No students found.</p>";
-  return;
- }
-
- el("studentsList").innerHTML = `
- <div class="table-wrap">
- <table>
- <thead><tr>
- <th>Name</th><th>Email</th><th>Phone</th><th>Status</th>
- </tr></thead><tbody>
- ${list.map(s=>`
- <tr>
- <td><button class="gray" onclick="showStudent('${safe(s.id)}')">${safe(s.name || "No name")}</button></td>
- <td>${safe(s.email || "")}</td>
- <td>${safe(s.phone || "")}</td>
- <td class="status">${safe(s.accountStatus || "unknown")}</td>
- </tr>
- `).join("")}
- </tbody></table></div>`;
+ document.getElementById("studentsList").innerHTML=
+ list.length?`<div class="table-wrap"><table>
+ <tr><th>Name</th><th>Email</th><th>Phone</th><th>Status</th></tr>
+ ${list.map(s=>`<tr>
+ <td><button class="gray" onclick="showStudent('${safe(s.id)}')">${safe(s.name||"No name")}</button></td>
+ <td>${safe(s.email)}</td><td>${safe(s.phone)}</td>
+ <td>${safe(s.accountStatus)}</td></tr>`).join("")}
+ </table></div>`:"No students found.";
 }
 
 function renderPayments(){
- const search = getSearch();
+ const q=document.getElementById("search").value.toLowerCase();
 
- let list = payments.filter(p=>{
-  const matchesFilter =
-   paymentFilter==="all" || p.status===paymentFilter;
-
-  const text = [
-   p.studentEmail,p.studentId,p.transactionReference,
-   p.method,p.accountNumber
-  ].join(" ").toLowerCase();
-
-  return matchesFilter && text.includes(search);
+ const list=payments.filter(p=>{
+  const filter=paymentFilter==="all"||p.status===paymentFilter;
+  return filter&&[p.studentEmail,p.studentId,p.transactionReference,p.method]
+   .join(" ").toLowerCase().includes(q);
  });
 
- if(!list.length){
-  el("paymentsList").innerHTML = "<p>No payments found.</p>";
-  return;
- }
-
- el("paymentsList").innerHTML = `
- <div class="table-wrap">
- <table>
- <thead><tr>
- <th>Student</th><th>Amount</th><th>Reference</th><th>Status</th><th>Action</th>
- </tr></thead><tbody>
- ${list.map(p=>`
- <tr>
- <td><button class="gray" onclick="showPayment('${safe(p.id)}')">${safe(p.studentEmail || p.studentId || "Student")}</button></td>
- <td>₦${Number(p.amount || 0).toLocaleString()}</td>
- <td>${safe(p.transactionReference || "")}</td>
- <td class="status">${safe(p.status || "unknown")}</td>
- <td>
- <button onclick="showPayment('${safe(p.id)}')">Details</button>
- ${p.status==="pending" ? `<button class="green" onclick="approvePayment('${safe(p.id)}')">Approve</button>` : ""}
- </td>
- </tr>
- `).join("")}
- </tbody></table></div>`;
+ document.getElementById("paymentsList").innerHTML=
+ list.length?`<div class="table-wrap"><table>
+ <tr><th>Student</th><th>Amount</th><th>Reference</th><th>Status</th><th>Action</th></tr>
+ ${list.map(p=>`<tr>
+ <td>${safe(p.studentEmail||p.studentId)}</td>
+ <td>₦${Number(p.amount||0).toLocaleString()}</td>
+ <td>${safe(p.transactionReference)}</td>
+ <td>${safe(p.status)}</td>
+ <td><button onclick="showPayment('${safe(p.id)}')">Details</button>
+ ${p.status==="pending"?`<button class="green" onclick="approvePayment('${safe(p.id)}')">Approve</button>`:""}
+ </td></tr>`).join("")}
+ </table></div>`:"No payments found.";
 }
 
 function showStudent(id){
- const s = students.find(x=>x.id===id);
- if(!s) return;
-
- el("details").innerHTML = `
+ const s=students.find(x=>x.id===id);
+ if(!s)return;
+ document.getElementById("details").innerHTML=`
  <h3>Student Details</h3>
- <p><b>Name:</b> ${safe(s.name)}</p>
- <p><b>Email:</b> ${safe(s.email)}</p>
- <p><b>Phone:</b> ${safe(s.phone)}</p>
- <p><b>Student ID:</b> ${safe(s.id)}</p>
- <p><b>Account Status:</b> ${safe(s.accountStatus)}</p>
- <p><b>Registered:</b> ${safe(formatDate(s.createdAt))}</p>
- `;
+ <p>Name: ${safe(s.name)}</p>
+ <p>Email: ${safe(s.email)}</p>
+ <p>Phone: ${safe(s.phone)}</p>
+ <p>ID: ${safe(s.id)}</p>
+ <p>Status: ${safe(s.accountStatus)}</p>`;
 }
 
 function showPayment(id){
- const p = payments.find(x=>x.id===id);
- if(!p) return;
-
- el("details").innerHTML = `
+ const p=payments.find(x=>x.id===id);
+ if(!p)return;
+ document.getElementById("details").innerHTML=`
  <h3>Payment Details</h3>
- <p><b>Student Email:</b> ${safe(p.studentEmail)}</p>
- <p><b>Student ID:</b> ${safe(p.studentId)}</p>
- <p><b>Amount:</b> ₦${Number(p.amount || 0).toLocaleString()}</p>
- <p><b>Method:</b> ${safe(p.method)}</p>
- <p><b>Account Number:</b> ${safe(p.accountNumber)}</p>
- <p><b>Transaction Reference:</b> ${safe(p.transactionReference)}</p>
- <p><b>Payment Date:</b> ${safe(p.paymentDate)}</p>
- <p><b>Submitted:</b> ${safe(formatDate(p.submittedAt))}</p>
- <p><b>Status:</b> ${safe(p.status)}</p>
- ${p.status==="pending" ? `<button class="green" onclick="approvePayment('${safe(p.id)}')">Approve Payment</button>` : ""}
- `;
+ <p>Student: ${safe(p.studentEmail)}</p>
+ <p>Amount: ₦${Number(p.amount||0).toLocaleString()}</p>
+ <p>Method: ${safe(p.method)}</p>
+ <p>Account: ${safe(p.accountNumber)}</p>
+ <p>Reference: ${safe(p.transactionReference)}</p>
+ <p>Date: ${safe(p.paymentDate)}</p>
+ <p>Status: ${safe(p.status)}</p>
+ ${p.status==="pending"?`<button class="green" onclick="approvePayment('${safe(p.id)}')">Approve Payment</button>`:""}`;
 }
 
 async function approvePayment(id){
- const p = payments.find(x=>x.id===id);
+ const p=payments.find(x=>x.id===id);
 
- if(!p || p.status!=="pending"){
-  alert("Wannan payment ba pending ba ne.");
-  return;
+ if(!p||p.status!=="pending")return;
+ if(!p.studentId){alert("Student ID missing.");return;}
+ if(!students.some(s=>s.id===p.studentId)){
+  alert("Student record not found.");return;
  }
 
- if(!p.studentId){
-  alert("Ba a samu Student ID a payment ɗin ba.");
-  return;
- }
-
- const student = students.find(s=>s.id===p.studentId);
-
- if(!student){
-  alert("Ba a samu student document ɗin ba.");
-  return;
- }
-
- const confirmed = confirm(
-  "Ka tabbatar an tantance wannan payment daga ainihin shaidar biyan kuɗi? Idan ba a tabbatar ba, danna Cancel."
- );
-
- if(!confirmed) return;
+ if(!confirm("Ka tabbatar da ainihin karɓar kuɗin?"))return;
 
  try{
-  const batch = db.batch();
-
-  const paymentRef = db.collection("payments").doc(id);
-  const studentRef = db.collection("students").doc(p.studentId);
-
-  batch.update(paymentRef,{
+  const batch=db.batch();
+  batch.update(db.collection("payments").doc(id),{
    status:"approved",
    verifiedBy:currentUser.uid,
    verifiedAt:firebase.firestore.FieldValue.serverTimestamp()
   });
-
-  batch.update(studentRef,{
+  batch.update(db.collection("students").doc(p.studentId),{
    accountStatus:"approved"
   });
-
   await batch.commit();
-
-  alert("An kammala approval.");
+  alert("Approval completed.");
   await loadData();
-  showPayment(id);
-
- }catch(error){
-  alert("Approval Error: " + error.message);
+ }catch(e){
+  alert("Approval Error: "+e.code+" - "+e.message);
  }
 }
 </script>
-
 </body>
 </html>
