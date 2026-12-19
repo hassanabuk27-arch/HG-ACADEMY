@@ -8,40 +8,32 @@
 
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial;background:#f3f5f9;color:#172033}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f5f9;color:#172033}
 header{background:#102c4e;color:white;padding:20px}
 .container{max-width:1100px;margin:auto;padding:16px}
 .panel{background:white;padding:18px;border-radius:12px;margin-bottom:16px}
 input{width:100%;padding:13px;margin:8px 0;border:1px solid #ccc;border-radius:7px}
 button{padding:11px 15px;border:0;border-radius:7px;background:#145da0;color:white;margin:4px;cursor:pointer}
 button:active{opacity:.7}
+button:disabled{opacity:.5;cursor:not-allowed}
 .green{background:#16834a}
 .red{background:#bd3434}
 .gray{background:#586579}
-.hidden{display:none}
+.hidden{display:none!important}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
 .stat{background:#eaf2fb;padding:16px;border-radius:9px}
 .stat strong{display:block;font-size:25px;margin-top:8px}
 .table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;min-width:550px}
 td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
-#message{padding:10px}
-.student-button{
- background:#145da0;color:white;border:0;border-radius:7px;
- padding:12px;cursor:pointer;text-align:left;
-}
-.student-button:hover{background:#102c4e}
-.student-card{
- padding:12px;border-bottom:1px solid #ddd;
- display:flex;justify-content:space-between;
- align-items:center;gap:10px;flex-wrap:wrap;
-}
+#message,#loginError{padding:10px;overflow-wrap:anywhere}
+.student-button{background:#145da0;color:white;border:0;border-radius:7px;padding:12px;cursor:pointer;text-align:left}
+.student-card{padding:12px;border-bottom:1px solid #ddd;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .student-card button{margin:0}
 #detailsPanel{scroll-margin-top:15px}
-.detail-box{
- background:#f3f7fc;padding:15px;border-radius:9px;
- margin-top:12px;line-height:1.8;overflow-wrap:anywhere;
-}
+.detail-box{background:#f3f7fc;padding:15px;border-radius:9px;margin-top:12px;line-height:1.8;overflow-wrap:anywhere}
+.filter-active{background:#102c4e;outline:2px solid #80b9f0}
+small{color:#536174}
 </style>
 </head>
 
@@ -58,7 +50,7 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 <h3>Admin Login</h3>
 <input id="email" type="email" placeholder="Admin Email">
 <input id="password" type="password" placeholder="Password">
-<button id="loginButton">Login</button>
+<button type="button" id="loginButton">Login</button>
 <p id="loginError"></p>
 </div>
 
@@ -67,9 +59,9 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 <div class="panel">
 <h3>Welcome Admin</h3>
 <p id="adminEmail"></p>
-<button class="red" id="logoutButton">Logout</button>
-<button id="refreshButton">Refresh</button>
-<div id="message"></div>
+<button type="button" class="red" id="logoutButton">Logout</button>
+<button type="button" id="refreshButton">Refresh</button>
+<div id="message">Ready.</div>
 </div>
 
 <div class="stats">
@@ -86,34 +78,27 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 
 <div class="panel">
 <h3>Students</h3>
-<button data-student-filter="all">All</button>
-<button data-student-filter="pending">Pending</button>
-<button data-student-filter="approved">Approved</button>
+<button type="button" data-student-filter="all">All</button>
+<button type="button" data-student-filter="pending">Pending</button>
+<button type="button" data-student-filter="approved">Approved</button>
 <div id="studentsList"></div>
 </div>
 
 <div class="panel">
 <h3>Payments</h3>
-<button data-payment-filter="all">All</button>
-<button data-payment-filter="pending">Pending</button>
-<button data-payment-filter="approved">Approved</button>
+<button type="button" data-payment-filter="all">All</button>
+<button type="button" data-payment-filter="pending">Pending</button>
+<button type="button" data-payment-filter="approved">Approved</button>
 <div id="paymentsList"></div>
 </div>
 
 <div class="panel" id="detailsPanel">
 <h3>Student Details</h3>
 <p>All registered students</p>
-
-<div id="registeredStudents">
-Loading students...
-</div>
-
+<div id="registeredStudents">Loading students...</div>
 <hr>
-
 <h3>Selected Student Information</h3>
-<div id="details">
-Select a student name above to view full details.
-</div>
+<div id="details">Select a student to view details.</div>
 </div>
 
 </div>
@@ -135,7 +120,9 @@ const firebaseConfig = {
  measurementId: "G-1GX28ZDL7R"
 };
 
-firebase.initializeApp(firebaseConfig);
+if(!firebase.apps.length){
+ firebase.initializeApp(firebaseConfig);
+}
 
 const auth=firebase.auth();
 const db=firebase.firestore();
@@ -149,13 +136,12 @@ let studentFilter="all";
 let paymentFilter="all";
 
 const el=id=>document.getElementById(id);
+const safe=v=>String(v??"");
+const statusOf=s=>safe(s.accountStatus).trim().toLowerCase();
+const paymentStatus=p=>safe(p.status).trim().toLowerCase();
 
-function safe(v){
- return String(v??"");
-}
-
-function message(t){
- el("message").textContent=t;
+function message(text){
+ el("message").textContent=text;
 }
 
 function makeButton(text,className,callback){
@@ -167,36 +153,64 @@ function makeButton(text,className,callback){
  return b;
 }
 
+/* LOGIN */
+
 el("loginButton").addEventListener("click",async()=>{
  const email=el("email").value.trim();
  const password=el("password").value;
+
+ if(!email||!password){
+  el("loginError").textContent="Enter your email and password.";
+  return;
+ }
+
+ el("loginButton").disabled=true;
 
  try{
   el("loginError").textContent="";
   await auth.signInWithEmailAndPassword(email,password);
  }catch(e){
   el("loginError").textContent=e.code+" : "+e.message;
+ }finally{
+  el("loginButton").disabled=false;
  }
 });
 
 el("logoutButton").addEventListener("click",()=>auth.signOut());
 el("refreshButton").addEventListener("click",loadData);
-
 el("search").addEventListener("input",renderAll);
+
+/* FILTER BUTTONS */
 
 document.querySelectorAll("[data-student-filter]").forEach(button=>{
  button.addEventListener("click",()=>{
-  studentFilter=button.dataset.studentFilter;
+  studentFilter=button.getAttribute("data-student-filter");
+  updateFilterButtons();
   renderAll();
  });
 });
 
 document.querySelectorAll("[data-payment-filter]").forEach(button=>{
  button.addEventListener("click",()=>{
-  paymentFilter=button.dataset.paymentFilter;
+  paymentFilter=button.getAttribute("data-payment-filter");
+  updateFilterButtons();
   renderAll();
  });
 });
+
+function updateFilterButtons(){
+ document.querySelectorAll("[data-student-filter]").forEach(b=>{
+  b.classList.toggle("filter-active",
+   b.dataset.studentFilter===studentFilter);
+ });
+
+ document.querySelectorAll("[data-payment-filter]").forEach(b=>{
+  b.classList.toggle("filter-active",
+   b.dataset.paymentFilter===paymentFilter);
+ });
+}
+
+/* AUTHORIZATION */
 
 auth.onAuthStateChanged(async user=>{
  if(!user){
@@ -216,9 +230,11 @@ auth.onAuthStateChanged(async user=>{
  el("loginPanel").classList.add("hidden");
  el("dashboard").classList.remove("hidden");
  el("adminEmail").textContent=user.email||"";
-
+ updateFilterButtons();
  await loadData();
 });
+
+/* LOAD DATA */
 
 async function loadData(){
  if(!currentUser||currentUser.uid!==ADMIN_UID)return;
@@ -240,52 +256,58 @@ async function loadData(){
   }));
 
   renderAll();
-  message("Data loaded successfully.");
+  message("Data loaded successfully. Students: "+students.length);
 
  }catch(e){
   message("Firebase Error: "+e.code+" - "+e.message);
  }
 }
 
+/* DASHBOARD */
+
 function renderAll(){
  el("totalStudents").textContent=students.length;
 
  el("pendingStudents").textContent=
- students.filter(s=>
-  s.accountStatus==="pending"||
-  s.accountStatus==="unpaid"
- ).length;
+ students.filter(s=>statusOf(s)!=="approved").length;
 
  el("approvedStudents").textContent=
- students.filter(s=>s.accountStatus==="approved").length;
+ students.filter(s=>statusOf(s)==="approved").length;
 
  el("pendingPayments").textContent=
- payments.filter(p=>p.status==="pending").length;
+ payments.filter(p=>paymentStatus(p)==="pending").length;
 
  renderStudents();
  renderRegisteredStudents();
  renderPayments();
 }
 
-function filteredStudents(){
+function searchMatches(s){
  const q=el("search").value.trim().toLowerCase();
 
+ const text=[
+  s.name,s.email,s.phone,s.id
+ ].map(x=>safe(x).toLowerCase()).join(" ");
+
+ return text.includes(q);
+}
+
+/* STUDENT FILTER */
+
+function filteredStudents(){
  return students.filter(s=>{
-  const status=s.accountStatus||"";
+  const approved=statusOf(s)==="approved";
 
   const matchStatus=
    studentFilter==="all"||
-   (studentFilter==="pending"&&
-    (status==="pending"||status==="unpaid"))||
-   (studentFilter==="approved"&&status==="approved");
+   (studentFilter==="pending"&&!approved)||
+   (studentFilter==="approved"&&approved);
 
-  const searchText=[
-   s.name,s.email,s.phone,s.id
-  ].map(x=>safe(x).toLowerCase()).join(" ");
-
-  return matchStatus&&searchText.includes(q);
+  return matchStatus&&searchMatches(s);
  });
 }
+
+/* STUDENT TABLE */
 
 function renderStudents(){
  const container=el("studentsList");
@@ -294,7 +316,7 @@ function renderStudents(){
  const list=filteredStudents();
 
  if(!list.length){
-  container.textContent="No students found.";
+  container.textContent="No students found in this category.";
   return;
  }
 
@@ -304,7 +326,7 @@ function renderStudents(){
  const table=document.createElement("table");
  const head=document.createElement("tr");
 
- ["Name","Email","Phone","Status"].forEach(t=>{
+ ["Name","Email","Phone","Status","Action"].forEach(t=>{
   const th=document.createElement("th");
   th.textContent=t;
   head.appendChild(th);
@@ -329,9 +351,14 @@ function renderStudents(){
   phoneCell.textContent=s.phone||"";
 
   const statusCell=document.createElement("td");
-  statusCell.textContent=s.accountStatus||"";
+  statusCell.textContent=s.accountStatus||"Not set";
 
-  tr.append(nameCell,emailCell,phoneCell,statusCell);
+  const actionCell=document.createElement("td");
+  actionCell.appendChild(makeButton(
+   "View Details","",()=>showStudent(s.id)
+  ));
+
+  tr.append(nameCell,emailCell,phoneCell,statusCell,actionCell);
   table.appendChild(tr);
  });
 
@@ -339,25 +366,16 @@ function renderStudents(){
  container.appendChild(wrap);
 }
 
+/* ALL REGISTERED STUDENTS */
+
 function renderRegisteredStudents(){
  const container=el("registeredStudents");
  container.innerHTML="";
 
- if(!students.length){
-  container.textContent="No registered students found.";
-  return;
- }
-
- const q=el("search").value.trim().toLowerCase();
-
- const list=students.filter(s=>{
-  return [
-   s.name,s.email,s.phone,s.id
-  ].map(x=>safe(x).toLowerCase()).join(" ").includes(q);
- });
+ const list=students.filter(searchMatches);
 
  if(!list.length){
-  container.textContent="No matching students found.";
+  container.textContent="No registered students found.";
   return;
  }
 
@@ -379,15 +397,15 @@ function renderRegisteredStudents(){
   info.append(name,email,status);
 
   const button=makeButton(
-   "View Details",
-   "",
-   ()=>showStudent(s.id)
+   "View Details","",()=>showStudent(s.id)
   );
 
   card.append(info,button);
   container.appendChild(card);
  });
 }
+
+/* STUDENT DETAILS */
 
 function showStudent(id){
  const s=students.find(x=>x.id===id);
@@ -400,6 +418,10 @@ function showStudent(id){
  const box=document.createElement("div");
  box.className="detail-box";
 
+ const heading=document.createElement("h3");
+ heading.textContent=s.name||"Student Information";
+ box.appendChild(heading);
+
  const fields=[
   ["Full Name",s.name],
   ["Email Address",s.email],
@@ -408,10 +430,6 @@ function showStudent(id){
   ["Account Status",s.accountStatus],
   ["Registration Date",s.registrationDate]
  ];
-
- const heading=document.createElement("h3");
- heading.textContent=s.name||"Student Information";
- box.appendChild(heading);
 
  fields.forEach(([label,value])=>{
   if(value===undefined||value===null||value==="")return;
@@ -423,6 +441,22 @@ function showStudent(id){
   box.appendChild(p);
  });
 
+ if(statusOf(s)!=="approved"){
+  const note=document.createElement("p");
+  note.textContent="Only approve this student after confirming that the required payment has been received.";
+  box.appendChild(note);
+
+  box.appendChild(makeButton(
+   "Approve Student",
+   "green",
+   ()=>approveStudent(s.id)
+  ));
+ }else{
+  const approved=document.createElement("p");
+  approved.textContent="This student is already approved.";
+  box.appendChild(approved);
+ }
+
  el("details").replaceChildren(box);
 
  el("detailsPanel").scrollIntoView({
@@ -430,6 +464,35 @@ function showStudent(id){
   block:"start"
  });
 }
+
+/* MANUAL STUDENT APPROVAL */
+
+async function approveStudent(id){
+ const s=students.find(x=>x.id===id);
+
+ if(!s||statusOf(s)==="approved")return;
+
+ if(!confirm("Ka tabbatar an karɓi kuɗin makarantar wannan ɗalibi?"))return;
+
+ try{
+  message("Approving student...");
+
+  await db.collection("students").doc(id).update({
+   accountStatus:"approved",
+   verifiedBy:currentUser.uid,
+   verifiedAt:firebase.firestore.FieldValue.serverTimestamp()
+  });
+
+  alert("Student approved successfully.");
+  await loadData();
+  showStudent(id);
+
+ }catch(e){
+  alert("Approval Error: "+e.code+" - "+e.message);
+ }
+}
+
+/* PAYMENTS */
 
 function renderPayments(){
  const container=el("paymentsList");
@@ -439,14 +502,15 @@ function renderPayments(){
 
  const list=payments.filter(p=>{
   const matchStatus=
-   paymentFilter==="all"||p.status===paymentFilter;
+   paymentFilter==="all"||
+   paymentStatus(p)===paymentFilter;
 
-  const searchText=[
+  const text=[
    p.studentEmail,p.studentId,
    p.transactionReference,p.method
   ].map(x=>safe(x).toLowerCase()).join(" ");
 
-  return matchStatus&&searchText.includes(q);
+  return matchStatus&&text.includes(q);
  });
 
  if(!list.length){
@@ -484,9 +548,12 @@ function renderPayments(){
   status.textContent=p.status||"";
 
   const action=document.createElement("td");
-  action.appendChild(makeButton("Details","",()=>showPayment(p.id)));
 
-  if(p.status==="pending"){
+  action.appendChild(makeButton(
+   "Details","",()=>showPayment(p.id)
+  ));
+
+  if(paymentStatus(p)==="pending"){
    action.appendChild(makeButton(
     "Approve","green",()=>approvePayment(p.id)
    ));
@@ -499,6 +566,8 @@ function renderPayments(){
  wrap.appendChild(table);
  container.appendChild(wrap);
 }
+
+/* PAYMENT DETAILS */
 
 function showPayment(id){
  const p=payments.find(x=>x.id===id);
@@ -528,7 +597,7 @@ function showPayment(id){
   box.appendChild(line);
  });
 
- if(p.status==="pending"){
+ if(paymentStatus(p)==="pending"){
   box.appendChild(makeButton(
    "Approve Payment",
    "green",
@@ -544,19 +613,23 @@ function showPayment(id){
  });
 }
 
+/* PAYMENT APPROVAL */
+
 async function approvePayment(id){
  const p=payments.find(x=>x.id===id);
 
- if(!p||p.status!=="pending")return;
+ if(!p||paymentStatus(p)!=="pending")return;
 
  if(!p.studentId||!students.some(s=>s.id===p.studentId)){
   alert("Student record not found.");
   return;
  }
 
- if(!confirm("Ka tabbatar an tabbatar da karɓar kuɗin?"))return;
+ if(!confirm("Ka tabbatar an karɓi kuɗin kuma bayanan payment sun yi daidai?"))return;
 
  try{
+  message("Approving payment...");
+
   const batch=db.batch();
 
   batch.update(db.collection("payments").doc(id),{
@@ -566,12 +639,14 @@ async function approvePayment(id){
   });
 
   batch.update(db.collection("students").doc(p.studentId),{
-   accountStatus:"approved"
+   accountStatus:"approved",
+   verifiedBy:currentUser.uid,
+   verifiedAt:firebase.firestore.FieldValue.serverTimestamp()
   });
 
   await batch.commit();
 
-  alert("Approval completed.");
+  alert("Payment and student approval completed.");
   await loadData();
 
  }catch(e){
