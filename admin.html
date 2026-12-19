@@ -6,188 +6,202 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HG ACADEMY | Admin Dashboard</title>
 
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+
 <style>
-*{box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
 body{
- margin:0;
  font-family:Arial,sans-serif;
  background:#f3f5f9;
  color:#172033;
 }
 header{
- background:#102b50;
+ background:#102b46;
  color:white;
- padding:24px;
+ padding:20px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:10px;
 }
-header h1{margin:0;font-size:28px}
-header p{margin:8px 0 0;color:#dce7f5}
-main{max-width:1100px;margin:30px auto;padding:15px}
-.card{
- background:white;
- padding:24px;
- border-radius:15px;
- margin-bottom:20px;
- box-shadow:0 4px 18px #0000000c;
-}
-h2{margin-top:0}
-input,button{
- width:100%;
- padding:15px;
- margin:9px 0;
- border-radius:9px;
- font-size:16px;
-}
-input{border:1px solid #cbd5e1}
+header h2{font-size:20px}
 button{
  border:0;
- background:#102b50;
- color:white;
- font-weight:bold;
+ padding:12px 16px;
+ border-radius:7px;
  cursor:pointer;
+ font-weight:bold;
 }
-button:disabled{opacity:.6}
-.secondary{background:#64748b}
-.error{
- color:#b42318;
- background:#fff1f0;
- padding:12px;
- border-radius:8px;
- white-space:pre-wrap;
- overflow-wrap:anywhere;
+.logout{background:#e74c3c;color:white}
+.container{max-width:1150px;margin:auto;padding:20px}
+.card{
+ background:white;
+ padding:20px;
+ border-radius:12px;
+ box-shadow:0 3px 12px #0000000c;
+ margin-bottom:20px;
 }
-.success{color:#16703b}
-.hidden{display:none!important}
+.login{
+ max-width:420px;
+ margin:70px auto;
+}
+input{
+ width:100%;
+ padding:13px;
+ border:1px solid #ddd;
+ border-radius:7px;
+ margin:10px 0;
+}
+.primary{background:#123c5a;color:white;width:100%}
 .stats{
  display:grid;
- grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+ grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
  gap:15px;
+ margin-bottom:20px;
 }
-.stat strong{
- display:block;
- font-size:27px;
- color:#102b50;
- margin-top:12px;
+.stat{
+ background:white;
+ padding:20px;
+ border-radius:12px;
+ border-left:4px solid #176b87;
 }
+.stat h3{font-size:27px;margin-top:10px}
+h2.section{margin-bottom:15px}
 .table-wrap{overflow-x:auto}
-table{
- width:100%;
- min-width:650px;
- border-collapse:collapse;
-}
+table{width:100%;border-collapse:collapse;min-width:650px}
 th,td{
  padding:13px;
- border-bottom:1px solid #e5e7eb;
+ border-bottom:1px solid #eee;
  text-align:left;
- font-size:14px;
+ font-size:13px;
 }
-th{background:#edf2f8}
-.small{font-size:13px;color:#64748b}
+th{background:#f5f7fa}
+.approve{background:#16834a;color:white}
+.refresh{background:#e8edf3;color:#17334b}
+.status{font-weight:bold}
+.message{padding:12px;margin:12px 0;border-radius:7px}
+.error{background:#ffe8e8;color:#a52222}
+.success{background:#e4f8eb;color:#176b36}
+.hidden{display:none}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.tabs button{background:#e5eaf0;color:#17334b}
+.tabs button.active{background:#123c5a;color:white}
+@media(max-width:600px){
+ header{padding:15px}
+ .container{padding:12px}
+ .card{padding:14px}
+}
 </style>
 </head>
 
 <body>
 
 <header>
-<h1>HG ACADEMY</h1>
-<p>Administration Dashboard</p>
+ <h2>HG ACADEMY ADMIN</h2>
+ <button class="logout hidden" id="logoutBtn">Logout</button>
 </header>
 
-<main>
-
-<section id="loginBox" class="card">
-<h2>Admin Login</h2>
-<p>Shigar da bayanan shiga na Admin.</p>
-
-<form id="loginForm">
-<input
- id="email"
- type="email"
- placeholder="Admin Email"
- autocomplete="username"
- required>
-
-<input
- id="password"
- type="password"
- placeholder="Password"
- autocomplete="current-password"
- required>
-
-<button id="loginBtn" type="submit">Login</button>
-</form>
-
-<div id="loginError" class="error hidden"></div>
+<section id="loginSection" class="container">
+ <div class="card login">
+  <h2>Admin Login</h2>
+  <p style="margin-top:10px;color:#666">Login with your authorized administrator account.</p>
+  <input type="email" id="email" placeholder="Admin email">
+  <input type="password" id="password" placeholder="Password">
+  <button class="primary" id="loginBtn">Login</button>
+  <div id="loginMessage"></div>
+ </div>
 </section>
 
-<section id="checkingBox" class="card hidden">
-<h2>Checking Admin Access...</h2>
-<p>Ana tabbatar da matsayin Admin ɗinka. Jira kaɗan.</p>
+<section id="checkingSection" class="container hidden">
+ <div class="card">
+  <h2>Checking administrator access...</h2>
+  <p>Please wait.</p>
+ </div>
 </section>
 
-<section id="accessBox" class="card hidden">
-<h2>Admin Access Check</h2>
-<div id="accessError" class="error"></div>
-<p id="accountInfo" class="small"></p>
-<button id="retryBtn">Check Again</button>
-<button id="accessLogout" class="secondary">Logout</button>
-</section>
+<main id="dashboard" class="container hidden">
 
-<section id="dashboard" class="hidden">
+ <div class="card">
+  <h2>Welcome to HG ACADEMY</h2>
+  <p id="adminEmail" style="margin-top:8px;color:#666"></p>
+  <p id="adminStatus" style="margin-top:8px;color:green;font-weight:bold">
+   Admin verification successful
+  </p>
+ </div>
 
-<div class="card">
-<h2>Welcome to HG ACADEMY</h2>
-<p id="adminEmail" class="small"></p>
-<button id="refreshBtn">Refresh Dashboard</button>
-<button id="logoutBtn" class="secondary">Logout</button>
-</div>
+ <div class="stats">
+  <div class="stat">
+   <p>Total Students</p>
+   <h3 id="totalStudents">0</h3>
+  </div>
+  <div class="stat">
+   <p>Approved Students</p>
+   <h3 id="approvedStudents">0</h3>
+  </div>
+  <div class="stat">
+   <p>Pending Payments</p>
+   <h3 id="pendingPayments">0</h3>
+  </div>
+  <div class="stat">
+   <p>Approved Payments</p>
+   <h3 id="approvedPayments">0</h3>
+  </div>
+ </div>
 
-<div class="stats">
-<div class="card stat">
-Pending Payments
-<strong id="pendingCount">0</strong>
-</div>
-<div class="card stat">
-Admin Status
-<strong style="font-size:20px">Verified</strong>
-</div>
-</div>
+ <div class="tabs">
+  <button class="active" id="paymentsTab">Payments</button>
+  <button id="studentsTab">Students</button>
+ </div>
 
-<div class="card">
-<h2>Pending Payment Requests</h2>
-<p class="small">
-Wannan dashboard yana nuna buƙatun biyan kuɗi.
-Dole ne a tabbatar da karɓar kuɗi ta hanyar da ta dace.
-</p>
+ <section id="paymentsSection" class="card">
+  <h2 class="section">Payment Verification</h2>
+  <input id="paymentSearch" placeholder="Search payment by email or reference...">
+  <button class="refresh" id="refreshPayments">Refresh Payments</button>
+  <div id="paymentMessage"></div>
+  <div class="table-wrap">
+   <table>
+    <thead>
+     <tr>
+      <th>Student Email</th>
+      <th>Amount</th>
+      <th>Reference</th>
+      <th>Date</th>
+      <th>Status</th>
+      <th>Action</th>
+     </tr>
+    </thead>
+    <tbody id="paymentsTable">
+     <tr><td colspan="6">Loading...</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </section>
 
-<div class="table-wrap">
-<table>
-<thead>
-<tr>
-<th>Student</th>
-<th>Amount</th>
-<th>Method</th>
-<th>Reference</th>
-<th>Date</th>
-<th>Status</th>
-</tr>
-</thead>
-<tbody id="paymentsTable">
-<tr><td colspan="6">Loading...</td></tr>
-</tbody>
-</table>
-</div>
-
-<div id="paymentError" class="error hidden"></div>
-<div id="paymentMessage" class="success"></div>
-</div>
-
-</section>
+ <section id="studentsSection" class="card hidden">
+  <h2 class="section">Registered Students</h2>
+  <input id="studentSearch" placeholder="Search students...">
+  <button class="refresh" id="refreshStudents">Refresh Students</button>
+  <div id="studentMessage"></div>
+  <div class="table-wrap">
+   <table>
+    <thead>
+     <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Phone</th>
+      <th>Status</th>
+     </tr>
+    </thead>
+    <tbody id="studentsTable">
+     <tr><td colspan="4">Loading...</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </section>
 
 </main>
-
-<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
 
 <script>
 const firebaseConfig = {
@@ -205,262 +219,321 @@ firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth();
 const db = firebase.firestore();
 
-const loginBox = document.getElementById("loginBox");
-const checkingBox = document.getElementById("checkingBox");
-const accessBox = document.getElementById("accessBox");
-const dashboard = document.getElementById("dashboard");
+const $ = id => document.getElementById(id);
 
-function showSection(section){
- [loginBox,checkingBox,accessBox,dashboard]
- .forEach(box=>box.classList.add("hidden"));
+let currentUser = null;
+let allPayments = [];
+let allStudents = [];
 
- section.classList.remove("hidden");
+function showMessage(id,text,type="error"){
+ const box=$(id);
+ box.className="message "+type;
+ box.textContent=text;
 }
 
-function showLoginError(message){
- const box=document.getElementById("loginError");
- box.textContent=message;
- box.classList.remove("hidden");
+function clearMessage(id){
+ $(id).textContent="";
+ $(id).className="";
 }
 
-function showAccessError(message,user){
- showSection(accessBox);
+function safe(value){
+ return String(value ?? "").replace(/[&<>"']/g,c=>({
+  "&":"&amp;",
+  "<":"&lt;",
+  ">":"&gt;",
+  '"':"&quot;",
+  "'":"&#039;"
+ }[c]));
+}
 
- document.getElementById("accessError").textContent=message;
-
- document.getElementById("accountInfo").textContent=
- "Email: "+(user.email||"Unknown")+
- "\nUID: "+user.uid+
- "\nProject: "+firebaseConfig.projectId;
+function formatDate(value){
+ if(!value) return "-";
+ if(value.toDate) return value.toDate().toLocaleDateString();
+ const date=new Date(value);
+ return isNaN(date) ? safe(value) : date.toLocaleDateString();
 }
 
 async function verifyAdmin(user){
-
  const adminDoc=await db
- .collection("admins")
- .doc(user.uid)
- .get();
-
- if(!adminDoc.exists){
-  return {
-   allowed:false,
-   message:"Ba a sami document ɗin admins da wannan UID ba."
-  };
- }
-
- const data=adminDoc.data();
-
- const role=String(data.role||"")
- .trim()
- .toLowerCase();
-
- if(role!=="admin"){
-  return {
-   allowed:false,
-   message:"An sami document amma role ɗinsa ba admin ba ne. Role da aka karanta: "+JSON.stringify(data.role)
-  };
- }
-
- return {allowed:true};
-}
-
-async function openDashboard(user){
-
- showSection(checkingBox);
-
- try{
-
-  const result=await verifyAdmin(user);
-
-  if(!result.allowed){
-   showAccessError(result.message,user);
-   return;
-  }
-
-  showSection(dashboard);
-
-  document.getElementById("adminEmail").textContent=
-  "Logged in as: "+user.email;
-
-  await loadPayments();
-
- }catch(error){
-
-  showAccessError(
-   "Firebase verification error:\n"+
-   error.code+"\n"+
-   error.message,
-   user
-  );
-
- }
-}
-
-auth.onAuthStateChanged(user=>{
-
- if(user){
-  openDashboard(user);
- }else{
-  showSection(loginBox);
- }
-
-});
-
-document.getElementById("loginForm")
-.addEventListener("submit",async function(event){
-
- event.preventDefault();
-
- const email=document.getElementById("email").value.trim();
- const password=document.getElementById("password").value;
- const button=document.getElementById("loginBtn");
-
- document.getElementById("loginError").classList.add("hidden");
-
- button.disabled=true;
- button.textContent="Signing in...";
-
- try{
-
-  await auth.signInWithEmailAndPassword(email,password);
-
- }catch(error){
-
-  showLoginError(
-   "Login failed:\n"+
-   error.code+"\n"+
-   error.message
-  );
-
- }finally{
-
-  button.disabled=false;
-  button.textContent="Login";
-
- }
-
-});
-
-async function loadPayments(){
-
- const table=document.getElementById("paymentsTable");
- const errorBox=document.getElementById("paymentError");
-
- table.innerHTML="<tr><td colspan='6'>Loading...</td></tr>";
-
- errorBox.classList.add("hidden");
- document.getElementById("paymentMessage").textContent="";
-
- try{
-
-  const snapshot=await db
-  .collection("payments")
-  .where("status","==","pending")
+  .collection("admins")
+  .doc(user.uid)
   .get();
 
-  document.getElementById("pendingCount").textContent=
-  snapshot.size;
+ if(!adminDoc.exists){
+  return false;
+ }
 
-  if(snapshot.empty){
+ const data=adminDoc.data() || {};
+ return String(data.role || "").trim().toLowerCase()==="admin";
+}
 
-   table.innerHTML=
-   "<tr><td colspan='6'>Babu pending payment a yanzu.</td></tr>";
+async function startDashboard(user){
+ currentUser=user;
 
+ $("loginSection").classList.add("hidden");
+ $("checkingSection").classList.remove("hidden");
+
+ try{
+  const allowed=await verifyAdmin(user);
+
+  if(!allowed){
+   await auth.signOut();
+   alert("Access denied. This account is not an administrator.");
    return;
   }
 
-  table.innerHTML="";
+  $("checkingSection").classList.add("hidden");
+  $("dashboard").classList.remove("hidden");
+  $("logoutBtn").classList.remove("hidden");
+  $("adminEmail").textContent="Logged in: "+user.email;
 
-  snapshot.forEach(doc=>{
+  await Promise.all([
+   loadPayments(),
+   loadStudents()
+  ]);
 
-   const data=doc.data();
-   const row=document.createElement("tr");
+ }catch(error){
+  console.error("Admin verification:",error);
+  $("checkingSection").classList.add("hidden");
+  $("loginSection").classList.remove("hidden");
+  showMessage("loginMessage","Access error: "+error.code);
+ }
+}
 
-   const values=[
-    data.studentEmail||data.email||data.studentId||"—",
-    data.amount==null?"—":"₦"+data.amount,
-    data.method||"—",
-    data.reference||"—",
-    data.paymentDate||"—",
-    data.status||"pending"
-   ];
+async function loadPayments(){
+ const table=$("paymentsTable");
+ table.innerHTML='<tr><td colspan="6">Loading payments...</td></tr>';
 
-   values.forEach(value=>{
-    const cell=document.createElement("td");
-    cell.textContent=String(value);
-    row.appendChild(cell);
-   });
+ try{
+  const snapshot=await db.collection("payments").get();
 
-   table.appendChild(row);
+  allPayments=snapshot.docs.map(doc=>({
+   id:doc.id,
+   ...doc.data()
+  }));
 
+  updateStats();
+  renderPayments();
+
+ }catch(error){
+  console.error("Payment loading error:",error);
+  table.innerHTML='<tr><td colspan="6">Could not load payments.</td></tr>';
+  showMessage(
+   "paymentMessage",
+   "Error: "+error.code+" — "+error.message
+  );
+ }
+}
+
+function renderPayments(){
+ const search=$("paymentSearch").value.toLowerCase();
+
+ const filtered=allPayments.filter(p=>
+  String(p.studentEmail||"").toLowerCase().includes(search) ||
+  String(p.transactionReference||"").toLowerCase().includes(search)
+ );
+
+ const table=$("paymentsTable");
+
+ if(!filtered.length){
+  table.innerHTML='<tr><td colspan="6">No payment records found.</td></tr>';
+  return;
+ }
+
+ table.innerHTML=filtered.map(p=>{
+  const pending=p.status==="pending";
+
+  return `
+   <tr>
+    <td>${safe(p.studentEmail)}</td>
+    <td>₦${Number(p.amount||0).toLocaleString()}</td>
+    <td>${safe(p.transactionReference)}</td>
+    <td>${formatDate(p.paymentDate)}</td>
+    <td class="status">${safe(p.status)}</td>
+    <td>
+     ${pending
+      ? `<button class="approve" data-payment="${safe(p.id)}">Approve</button>`
+      : "Completed"}
+    </td>
+   </tr>
+  `;
+ }).join("");
+}
+
+async function approvePayment(paymentId){
+ const confirmed=confirm(
+  "Have you independently verified this payment using a trusted payment record? Only approve a confirmed payment."
+ );
+
+ if(!confirmed) return;
+
+ try{
+  const paymentRef=db.collection("payments").doc(paymentId);
+  const paymentDoc=await paymentRef.get();
+
+  if(!paymentDoc.exists) throw new Error("Payment record not found.");
+
+  const payment=paymentDoc.data();
+
+  if(payment.status!=="pending"){
+   throw new Error("This payment is no longer pending.");
+  }
+
+  const batch=db.batch();
+
+  batch.update(paymentRef,{
+   status:"approved",
+   verifiedBy:currentUser.uid,
+   verifiedAt:firebase.firestore.FieldValue.serverTimestamp()
   });
 
-  document.getElementById("paymentMessage").textContent=
-  "An loda bayanan payments.";
+  if(payment.studentId){
+   const studentRef=db.collection("students").doc(payment.studentId);
+   const studentDoc=await studentRef.get();
 
- }catch(error){
-
-  table.innerHTML=
-  "<tr><td colspan='6'>Ba a iya loda bayanan ba.</td></tr>";
-
-  errorBox.textContent=
-  "Payment error:\n"+error.code+"\n"+error.message;
-
-  errorBox.classList.remove("hidden");
-
- }
-
-}
-
-async function refreshDashboard(){
-
- const user=auth.currentUser;
- if(!user)return;
-
- try{
-
-  const result=await verifyAdmin(user);
-
-  if(!result.allowed){
-   showAccessError(result.message,user);
-   return;
+   if(studentDoc.exists){
+    batch.update(studentRef,{
+     accountStatus:"approved"
+    });
+   }
   }
 
-  await loadPayments();
+  await batch.commit();
+
+  showMessage("paymentMessage","Payment approved successfully.","success");
+  await Promise.all([loadPayments(),loadStudents()]);
 
  }catch(error){
-
-  showAccessError(
-   error.code+"\n"+error.message,
-   user
+  console.error("Approval error:",error);
+  showMessage(
+   "paymentMessage",
+   "Approval failed: "+error.code+" "+error.message
   );
-
  }
-
 }
 
-document.getElementById("refreshBtn")
-.addEventListener("click",refreshDashboard);
-
-document.getElementById("retryBtn")
-.addEventListener("click",refreshDashboard);
-
-async function logout(){
+async function loadStudents(){
+ const table=$("studentsTable");
+ table.innerHTML='<tr><td colspan="4">Loading students...</td></tr>';
 
  try{
-  await auth.signOut();
- }catch(error){
-  alert("Logout error: "+error.message);
- }
+  const snapshot=await db.collection("students").get();
 
+  allStudents=snapshot.docs.map(doc=>({
+   id:doc.id,
+   ...doc.data()
+  }));
+
+  updateStats();
+  renderStudents();
+
+ }catch(error){
+  console.error("Student loading error:",error);
+  table.innerHTML='<tr><td colspan="4">Could not load students.</td></tr>';
+  showMessage("studentMessage","Error: "+error.code+" — "+error.message);
+ }
 }
 
-document.getElementById("logoutBtn")
-.addEventListener("click",logout);
+function renderStudents(){
+ const search=$("studentSearch").value.toLowerCase();
 
-document.getElementById("accessLogout")
-.addEventListener("click",logout);
+ const filtered=allStudents.filter(s=>
+  String(s.name||"").toLowerCase().includes(search) ||
+  String(s.email||"").toLowerCase().includes(search)
+ );
 
+ if(!filtered.length){
+  $("studentsTable").innerHTML=
+   '<tr><td colspan="4">No students found.</td></tr>';
+  return;
+ }
+
+ $("studentsTable").innerHTML=filtered.map(s=>`
+  <tr>
+   <td>${safe(s.name)}</td>
+   <td>${safe(s.email)}</td>
+   <td>${safe(s.phone)}</td>
+   <td>${safe(s.accountStatus)}</td>
+  </tr>
+ `).join("");
+}
+
+function updateStats(){
+ $("totalStudents").textContent=allStudents.length;
+
+ $("approvedStudents").textContent=
+  allStudents.filter(s=>s.accountStatus==="approved").length;
+
+ $("pendingPayments").textContent=
+  allPayments.filter(p=>p.status==="pending").length;
+
+ $("approvedPayments").textContent=
+  allPayments.filter(p=>p.status==="approved").length;
+}
+
+$("loginBtn").addEventListener("click",async()=>{
+ clearMessage("loginMessage");
+
+ const email=$("email").value.trim();
+ const password=$("password").value;
+
+ if(!email||!password){
+  showMessage("loginMessage","Enter your email and password.");
+  return;
+ }
+
+ $("loginBtn").disabled=true;
+ $("loginBtn").textContent="Logging in...";
+
+ try{
+  await auth.signInWithEmailAndPassword(email,password);
+ }catch(error){
+  showMessage("loginMessage","Login failed: "+error.code);
+ }finally{
+  $("loginBtn").disabled=false;
+  $("loginBtn").textContent="Login";
+ }
+});
+
+$("logoutBtn").addEventListener("click",()=>auth.signOut());
+
+$("paymentsTab").addEventListener("click",()=>{
+ $("paymentsSection").classList.remove("hidden");
+ $("studentsSection").classList.add("hidden");
+ $("paymentsTab").classList.add("active");
+ $("studentsTab").classList.remove("active");
+});
+
+$("studentsTab").addEventListener("click",()=>{
+ $("studentsSection").classList.remove("hidden");
+ $("paymentsSection").classList.add("hidden");
+ $("studentsTab").classList.add("active");
+ $("paymentsTab").classList.remove("active");
+});
+
+$("paymentSearch").addEventListener("input",renderPayments);
+$("studentSearch").addEventListener("input",renderStudents);
+
+$("refreshPayments").addEventListener("click",loadPayments);
+$("refreshStudents").addEventListener("click",loadStudents);
+
+$("paymentsTable").addEventListener("click",event=>{
+ const button=event.target.closest("[data-payment]");
+ if(button) approvePayment(button.dataset.payment);
+});
+
+auth.onAuthStateChanged(user=>{
+ if(user){
+  startDashboard(user);
+ }else{
+  currentUser=null;
+  $("dashboard").classList.add("hidden");
+  $("checkingSection").classList.add("hidden");
+  $("loginSection").classList.remove("hidden");
+  $("logoutBtn").classList.add("hidden");
+ }
+});
 </script>
+
 </body>
 </html>
