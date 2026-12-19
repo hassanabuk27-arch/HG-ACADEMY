@@ -3,11 +3,11 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HG ACADEMY Admin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HG ACADEMY | Admin</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f3f5f9;font-family:Arial;color:#172033}
+body{margin:0;font-family:Arial;background:#f3f5f9;color:#172033}
 header{background:#102c4e;color:white;padding:20px}
 .container{max-width:1100px;margin:auto;padding:16px}
 .panel{background:white;padding:18px;border-radius:12px;margin-bottom:16px}
@@ -20,10 +20,9 @@ button{padding:11px 15px;border:0;border-radius:7px;background:#145da0;color:whi
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
 .stat{background:#eaf2fb;padding:16px;border-radius:9px}
 .stat strong{display:block;font-size:25px;margin-top:8px}
-.item{padding:13px;border-bottom:1px solid #ddd}
-.table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;min-width:550px}
 td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
+.table-wrap{overflow-x:auto}
 #message{padding:10px}
 </style>
 </head>
@@ -31,7 +30,7 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 
 <header>
 <h2>HG ACADEMY</h2>
-<p>Admin Dashboard</p>
+<p>Admin Management Dashboard</p>
 </header>
 
 <div class="container">
@@ -40,7 +39,7 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 <h3>Admin Login</h3>
 <input id="email" type="email" placeholder="Admin Email">
 <input id="password" type="password" placeholder="Password">
-<button id="loginBtn" onclick="login()">Login</button>
+<button onclick="login()">Login</button>
 <p id="loginError"></p>
 </div>
 
@@ -55,7 +54,7 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 </div>
 
 <div class="stats">
-<div class="stat">Students<strong id="totalStudents">0</strong></div>
+<div class="stat">Total Students<strong id="totalStudents">0</strong></div>
 <div class="stat">Pending Students<strong id="pendingStudents">0</strong></div>
 <div class="stat">Approved Students<strong id="approvedStudents">0</strong></div>
 <div class="stat">Pending Payments<strong id="pendingPayments">0</strong></div>
@@ -63,7 +62,7 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 
 <div class="panel">
 <h3>Search</h3>
-<input id="search" placeholder="Search students or payments..." oninput="renderAll()">
+<input id="search" placeholder="Search..." oninput="renderAll()">
 </div>
 
 <div class="panel">
@@ -96,7 +95,7 @@ td,th{text-align:left;padding:12px;border-bottom:1px solid #ddd}
 
 <script>
 const firebaseConfig = {
- apiKey: "YOUR_VALID_API_KEY",
+ apiKey: "AIzaSyBm0ROr9cdTdlfpIeB459fZVVGNbwkGBd4",
  authDomain: "hg-academy-49add.firebaseapp.com",
  databaseURL: "https://hg-academy-49add-default-rtdb.firebaseio.com",
  projectId: "hg-academy-49add",
@@ -107,14 +106,14 @@ const firebaseConfig = {
 };
 
 firebase.initializeApp(firebaseConfig);
+
 const auth=firebase.auth();
 const db=firebase.firestore();
-
 const ADMIN_UID="x5hgCmByt5MMLFIG8qVTBhaP0ex2";
 
+let currentUser=null;
 let students=[];
 let payments=[];
-let currentUser=null;
 let studentFilter="all";
 let paymentFilter="all";
 
@@ -125,20 +124,19 @@ function safe(v){
  })[c]);
 }
 
-function msg(t){
+function message(t){
  document.getElementById("message").textContent=t;
 }
 
 async function login(){
  const email=document.getElementById("email").value.trim();
  const password=document.getElementById("password").value;
- const error=document.getElementById("loginError");
 
- error.textContent="";
  try{
   await auth.signInWithEmailAndPassword(email,password);
  }catch(e){
-  error.textContent=e.code+" : "+e.message;
+  document.getElementById("loginError").textContent=
+   e.code+" : "+e.message;
  }
 }
 
@@ -171,21 +169,21 @@ auth.onAuthStateChanged(async user=>{
 async function loadData(){
  if(!currentUser||currentUser.uid!==ADMIN_UID)return;
 
- msg("Loading...");
+ message("Loading data...");
 
  try{
-  const [s,p]=await Promise.all([
+  const results=await Promise.all([
    db.collection("students").get(),
    db.collection("payments").get()
   ]);
 
-  students=s.docs.map(d=>({id:d.id,...d.data()}));
-  payments=p.docs.map(d=>({id:d.id,...d.data()}));
+  students=results[0].docs.map(d=>({id:d.id,...d.data()}));
+  payments=results[1].docs.map(d=>({id:d.id,...d.data()}));
 
   renderAll();
-  msg("Data loaded.");
+  message("Data loaded successfully.");
  }catch(e){
-  msg("Firebase Error: "+e.code+" - "+e.message);
+  message("Firebase Error: "+e.code+" - "+e.message);
  }
 }
 
@@ -207,11 +205,11 @@ function renderStudents(){
 
  const list=students.filter(s=>{
   const status=s.accountStatus||"";
-  const filter=studentFilter==="all"||
+  const match=studentFilter==="all"||
    (studentFilter==="pending"&&(status==="pending"||status==="unpaid"))||
    (studentFilter==="approved"&&status==="approved");
 
-  return filter&&[s.name,s.email,s.phone,s.id]
+  return match&&[s.name,s.email,s.phone,s.id]
    .join(" ").toLowerCase().includes(q);
  });
 
@@ -229,8 +227,8 @@ function renderPayments(){
  const q=document.getElementById("search").value.toLowerCase();
 
  const list=payments.filter(p=>{
-  const filter=paymentFilter==="all"||p.status===paymentFilter;
-  return filter&&[p.studentEmail,p.studentId,p.transactionReference,p.method]
+  const match=paymentFilter==="all"||p.status===paymentFilter;
+  return match&&[p.studentEmail,p.studentId,p.transactionReference,p.method]
    .join(" ").toLowerCase().includes(q);
  });
 
@@ -251,6 +249,7 @@ function renderPayments(){
 function showStudent(id){
  const s=students.find(x=>x.id===id);
  if(!s)return;
+
  document.getElementById("details").innerHTML=`
  <h3>Student Details</h3>
  <p>Name: ${safe(s.name)}</p>
@@ -263,6 +262,7 @@ function showStudent(id){
 function showPayment(id){
  const p=payments.find(x=>x.id===id);
  if(!p)return;
+
  document.getElementById("details").innerHTML=`
  <h3>Payment Details</h3>
  <p>Student: ${safe(p.studentEmail)}</p>
@@ -277,32 +277,37 @@ function showPayment(id){
 
 async function approvePayment(id){
  const p=payments.find(x=>x.id===id);
-
  if(!p||p.status!=="pending")return;
- if(!p.studentId){alert("Student ID missing.");return;}
- if(!students.some(s=>s.id===p.studentId)){
-  alert("Student record not found.");return;
+
+ if(!p.studentId||!students.some(s=>s.id===p.studentId)){
+  alert("Student record not found.");
+  return;
  }
 
- if(!confirm("Ka tabbatar da ainihin karɓar kuɗin?"))return;
+ if(!confirm("Ka tabbatar an tabbatar da karɓar kuɗin?"))return;
 
  try{
   const batch=db.batch();
+
   batch.update(db.collection("payments").doc(id),{
    status:"approved",
    verifiedBy:currentUser.uid,
    verifiedAt:firebase.firestore.FieldValue.serverTimestamp()
   });
+
   batch.update(db.collection("students").doc(p.studentId),{
    accountStatus:"approved"
   });
+
   await batch.commit();
   alert("Approval completed.");
   await loadData();
+
  }catch(e){
   alert("Approval Error: "+e.code+" - "+e.message);
  }
 }
 </script>
+
 </body>
 </html>
