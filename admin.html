@@ -4,51 +4,69 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HG ACADEMY | Admin Dashboard</title>
+<title>HG ACADEMY Admin</title>
+
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,sans-serif;background:#f3f5f9;color:#172033}
-header{background:#102b50;color:white;padding:20px}
-header h2{margin:0}
-header p{margin:7px 0 0;color:#dce7f5}
+header{background:#102b50;color:white;padding:22px}
+header h1{margin:0;font-size:27px}
+header p{margin:8px 0 0;color:#dce7f5}
 main{max-width:1100px;margin:25px auto;padding:15px}
-.card{background:white;padding:20px;border-radius:12px;margin-bottom:18px;box-shadow:0 3px 12px #0000000d}
-input,button{width:100%;padding:13px;margin:7px 0;border-radius:7px;border:1px solid #ccd3df;font-size:15px}
-button{background:#102b50;color:white;border:0;font-weight:bold;cursor:pointer}
-button.secondary{background:#64748b}
+.card{background:white;padding:22px;border-radius:14px;margin-bottom:18px;box-shadow:0 3px 15px #0000000d}
+input,button{width:100%;padding:14px;margin:8px 0;border-radius:8px;font-size:16px}
+input{border:1px solid #cbd5e1}
+button{border:0;background:#102b50;color:white;font-weight:bold;cursor:pointer}
+button:disabled{opacity:.6}
+.secondary{background:#64748b}
+.error{color:#b42318;white-space:pre-wrap;font-size:14px}
+.success{color:#16703b;white-space:pre-wrap}
+.hidden{display:none}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
-.stat strong{display:block;font-size:27px;margin-top:10px;color:#102b50}
-table{width:100%;border-collapse:collapse;min-width:650px}
+.stat strong{display:block;font-size:28px;margin-top:12px;color:#102b50}
+.table-wrap{overflow-x:auto}
+table{width:100%;min-width:650px;border-collapse:collapse}
 th,td{padding:12px;border-bottom:1px solid #e5e7eb;text-align:left;font-size:14px}
 th{background:#edf2f8}
-.table-wrap{overflow-x:auto}
-#dashboard,#loginBox{display:none}
-#error{color:#b42318;white-space:pre-wrap}
-#message{color:#176b3a;white-space:pre-wrap}
 .small{font-size:13px;color:#64748b}
 </style>
 </head>
+
 <body>
 
 <header>
-<h2>HG ACADEMY</h2>
+<h1>HG ACADEMY</h1>
 <p>Administration Dashboard</p>
 </header>
 
 <main>
+
 <section id="loginBox" class="card">
 <h2>Admin Login</h2>
-<p>Shigar da bayanan shiga na Admin.</p>
-<input id="email" type="email" placeholder="Admin email">
-<input id="password" type="password" placeholder="Password">
-<button id="loginBtn">Login</button>
-<p id="loginError"></p>
+<p>Shigar da Email da Password ɗinka.</p>
+
+<form id="loginForm">
+<input id="email" type="email" placeholder="Admin Email" required autocomplete="username">
+<input id="password" type="password" placeholder="Password" required autocomplete="current-password">
+<button id="loginBtn" type="submit">Login</button>
+</form>
+
+<p id="loginError" class="error"></p>
 </section>
 
-<section id="dashboard">
+<section id="accessBox" class="card hidden">
+<h2>Admin Access Check</h2>
+<p id="accessMessage" class="error"></p>
+<p id="accountInfo" class="small"></p>
+<button id="retryBtn">Check Again</button>
+<button id="accessLogout" class="secondary">Logout</button>
+</section>
+
+<section id="dashboard" class="hidden">
+
 <div class="card">
-<h2>Welcome, Admin</h2>
-<p class="small">HG ACADEMY management panel</p>
+<h2>Welcome to HG ACADEMY</h2>
+<p id="adminEmail" class="small"></p>
 <button id="refreshBtn">Refresh Dashboard</button>
 <button id="logoutBtn" class="secondary">Logout</button>
 </div>
@@ -59,14 +77,15 @@ Pending Payments
 <strong id="pendingCount">0</strong>
 </div>
 <div class="card stat">
-Dashboard Status
-<strong style="font-size:18px">Active</strong>
+Admin Status
+<strong style="font-size:18px">Verified</strong>
 </div>
 </div>
 
 <div class="card">
 <h2>Pending Payment Requests</h2>
-<p class="small">Waɗannan buƙatu ne da suke jiran dubawa. Ka tabbatar da karɓar kuɗi ta hanyar sahihin bayanin asusu kafin ɗaukar mataki.</p>
+<p class="small">Duba bayanan buƙatun biyan kuɗi. Kada a ɗauki reference a matsayin tabbacin karɓar kuɗi sai an tabbatar da shi.</p>
+
 <div class="table-wrap">
 <table>
 <thead>
@@ -84,12 +103,13 @@ Dashboard Status
 </tbody>
 </table>
 </div>
-<p id="dashboardMessage"></p>
+
+<p id="paymentError" class="error"></p>
+<p id="paymentMessage" class="success"></p>
 </div>
+
 </section>
 
-<p id="error"></p>
-<p id="message"></p>
 </main>
 
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
@@ -108,124 +128,197 @@ measurementId: "G-1GX28ZDL7R"
 };
 
 firebase.initializeApp(firebaseConfig);
+
 const auth = firebase.auth();
 const db = firebase.firestore();
 
 const loginBox = document.getElementById("loginBox");
 const dashboard = document.getElementById("dashboard");
-const loginError = document.getElementById("loginError");
-const errorBox = document.getElementById("error");
-const messageBox = document.getElementById("message");
+const accessBox = document.getElementById("accessBox");
 
-function showError(message) {
-errorBox.textContent = message;
+let checking = false;
+
+function showOnly(section){
+loginBox.classList.add("hidden");
+dashboard.classList.add("hidden");
+accessBox.classList.add("hidden");
+section.classList.remove("hidden");
 }
 
-async function checkAdmin(user) {
-const adminDoc = await db.collection("admins").doc(user.uid).get();
-return adminDoc.exists &&
-adminDoc.data().role === "admin";
+function showAccessError(message,user){
+showOnly(accessBox);
+document.getElementById("accessMessage").textContent = message;
+document.getElementById("accountInfo").textContent =
+"Email: " + (user.email || "Unknown") +
+"\nUID: " + user.uid;
 }
 
-auth.onAuthStateChanged(async user => {
-loginBox.style.display = "none";
-dashboard.style.display = "none";
-showError("");
+async function verifyAdmin(user){
+const adminRef = db.collection("admins").doc(user.uid);
+const adminDoc = await adminRef.get();
 
-if (!user) {
-loginBox.style.display = "block";
+if(!adminDoc.exists){
+return {
+allowed:false,
+message:"Ba a sami admins document na wannan UID ba. A duba UID ɗin account ɗin a Firebase."
+};
+}
+
+const data = adminDoc.data();
+
+if(data.role !== "admin"){
+return {
+allowed:false,
+message:"An samu admin document, amma role ɗinsa ba admin ba ne."
+};
+}
+
+return {allowed:true};
+}
+
+async function checkCurrentUser(user){
+if(checking) return;
+checking = true;
+
+try{
+const result = await verifyAdmin(user);
+
+if(!result.allowed){
+showAccessError(result.message,user);
 return;
 }
 
-try {
-const allowed = await checkAdmin(user);
+showOnly(dashboard);
+document.getElementById("adminEmail").textContent =
+"Logged in as: " + user.email;
 
-if (!allowed) {
-showError("Ba a ba wannan account izinin Admin ba.");
-await auth.signOut();
-return;
-}
-
-dashboard.style.display = "block";
 await loadPayments();
 
-} catch (error) {
-showError("An samu matsala wajen tabbatar da Admin: " + error.message);
+}catch(error){
+showAccessError(
+"Firebase ya kasa tabbatar da Admin.\nError: " +
+error.code + "\n" + error.message,
+user
+);
+}finally{
+checking = false;
 }
-});
+}
 
-document.getElementById("loginBtn").addEventListener("click", async () => {
-loginError.textContent = "";
-const email = document.getElementById("email").value.trim();
-const password = document.getElementById("password").value;
-
-if (!email || !password) {
-loginError.textContent = "Cika Email da Password.";
+auth.onAuthStateChanged(user=>{
+if(!user){
+showOnly(loginBox);
+document.getElementById("loginError").textContent = "";
 return;
 }
 
-try {
-await auth.signInWithEmailAndPassword(email, password);
-} catch (error) {
-loginError.textContent = "Login bai yi nasara ba: " + error.message;
+checkCurrentUser(user);
+});
+
+document.getElementById("loginForm").addEventListener("submit",async event=>{
+event.preventDefault();
+
+const email = document.getElementById("email").value.trim();
+const password = document.getElementById("password").value;
+const btn = document.getElementById("loginBtn");
+const error = document.getElementById("loginError");
+
+error.textContent = "";
+btn.disabled = true;
+btn.textContent = "Signing in...";
+
+try{
+await auth.signInWithEmailAndPassword(email,password);
+}catch(e){
+error.textContent =
+"Login Error: " + e.code + "\n" + e.message;
+}finally{
+btn.disabled = false;
+btn.textContent = "Login";
 }
 });
 
-async function loadPayments() {
+async function loadPayments(){
 const table = document.getElementById("paymentsTable");
 const count = document.getElementById("pendingCount");
 
 table.innerHTML = "<tr><td colspan='6'>Loading...</td></tr>";
-document.getElementById("dashboardMessage").textContent = "";
+document.getElementById("paymentError").textContent = "";
+document.getElementById("paymentMessage").textContent = "";
 
-try {
+try{
 const snapshot = await db.collection("payments")
-.where("status", "==", "pending")
+.where("status","==","pending")
 .get();
 
 count.textContent = snapshot.size;
 
-if (snapshot.empty) {
-table.innerHTML = "<tr><td colspan='6'>Babu pending payment a yanzu.</td></tr>";
+if(snapshot.empty){
+table.innerHTML =
+"<tr><td colspan='6'>Babu pending payment a yanzu.</td></tr>";
 return;
 }
 
 table.innerHTML = "";
 
-snapshot.forEach(doc => {
+snapshot.forEach(doc=>{
 const data = doc.data();
 const row = document.createElement("tr");
 
-function cell(value) {
-const td = document.createElement("td");
-td.textContent = value == null ? "—" : String(value);
-row.appendChild(td);
-}
+const values = [
+data.studentEmail || data.email || data.studentId || "—",
+data.amount == null ? "—" : "₦" + data.amount,
+data.method || "—",
+data.reference || "—",
+data.paymentDate || "—",
+data.status || "pending"
+];
 
-cell(data.studentEmail || data.email || data.studentId || "—");
-cell(data.amount == null ? "—" : "₦" + data.amount);
-cell(data.method || "—");
-cell(data.reference || "—");
-cell(data.paymentDate || "—");
-cell(data.status || "pending");
+values.forEach(value=>{
+const td = document.createElement("td");
+td.textContent = String(value);
+row.appendChild(td);
+});
 
 table.appendChild(row);
 });
 
-} catch (error) {
-table.innerHTML = "<tr><td colspan='6'>An kasa loda bayanai.</td></tr>";
-document.getElementById("dashboardMessage").textContent =
-"Firebase error: " + error.message;
+document.getElementById("paymentMessage").textContent =
+"An loda bayanai cikin nasara.";
+
+}catch(error){
+table.innerHTML =
+"<tr><td colspan='6'>Ba a iya loda bayanan ba.</td></tr>";
+
+document.getElementById("paymentError").textContent =
+"Payment Error: " + error.code + "\n" + error.message;
 }
 }
 
-document.getElementById("refreshBtn").addEventListener("click", loadPayments);
+document.getElementById("refreshBtn").onclick = async ()=>{
+const user = auth.currentUser;
+if(!user) return;
 
-document.getElementById("logoutBtn").addEventListener("click", async () => {
+const result = await verifyAdmin(user);
+if(!result.allowed){
+showAccessError(result.message,user);
+return;
+}
+await loadPayments();
+};
+
+document.getElementById("retryBtn").onclick = async ()=>{
+const user = auth.currentUser;
+if(user) await checkCurrentUser(user);
+};
+
+async function logout(){
 await auth.signOut();
-});
+}
+
+document.getElementById("logoutBtn").onclick = logout;
+document.getElementById("accessLogout").onclick = logout;
 
 </script>
 </body>
 </html>
-
