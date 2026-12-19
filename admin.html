@@ -166,8 +166,7 @@ message:"Ba a sami admins document na wannan UID ba. A duba UID ɗin account ɗi
 
 const data = adminDoc.data();
 
-if(data.role !== "admin"){
-return {
+if(String(data.role || "").trim().toLowerCase() !== "admin"){
 allowed:false,
 message:"An samu admin document, amma role ɗinsa ba admin ba ne."
 };
