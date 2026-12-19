@@ -120,3 +120,122 @@ window.HG_COURSES = {
       ],
       "summary": "This course introduces computer systems, hardware, software, data, files and operating systems. Students learn the basic principles of computer operation and responsible computer use."
     },
+    {
+      "title": "Computer Hardware",
+      "description": "Explains the purpose and relationship of internal components, peripherals, maintenance and troubleshooting.",
+      "level": "Foundation",
+      "duration": "4 weeks",
+      "objectives": [
+        "Identify major computer hardware components.",
+        "Explain the functions of internal computer components.",
+        "Understand memory and storage devices.",
+        "Recognize basic hardware maintenance practices."
+      ],
+      "lessons": [
+        {
+          "title": "The Motherboard and Processor",
+          "explanation": "The motherboard is the main circuit board that connects the processor, memory, storage and expansion devices. The central processing unit (CPU) executes instructions and coordinates operations. Its performance depends on architecture, clock behaviour, number of cores and the workload. Components must be compatible with the motherboard and power supply. The motherboard provides communication pathways that allow different components to exchange information.",
+          "keyTerms": [
+            {
+              "term": "Motherboard",
+              "meaning": "The main circuit board connecting important computer components."
+            },
+            {
+              "term": "CPU",
+              "meaning": "The central processing unit that executes instructions."
+            },
+            {
+              "term": "Core",
+              "meaning": "A processing unit within a CPU capable of executing instructions."
+            }
+          ],
+          "example": "When a computer opens an application, the CPU processes its instructions while the motherboard connects the CPU with RAM and storage.",
+          "activity": "Draw a simple computer motherboard and label the CPU, RAM slots and storage connections.",
+          "questions": [
+            {
+              "question": "What is a motherboard?",
+              "answer": "It is the main circuit board that connects computer components."
+            },
+            {
+              "question": "What is the main function of the CPU?",
+              "answer": "The CPU executes instructions and coordinates computer operations."
+            }
+          ]
+        },
+        {
+          "title": "Memory and Storage",
+          "explanation": "RAM temporarily holds data and instructions currently being used; its contents are normally lost when power is removed. Storage devices such as solid-state drives and hard disk drives keep files for long-term use. RAM affects multitasking, while storage capacity and speed affect how much data can be kept and how quickly it can be accessed. Cache memory is a small, fast memory used to help the processor access frequently needed data.",
+          "keyTerms": [
+            {
+              "term": "RAM",
+              "meaning": "Temporary working memory used by a computer."
+            },
+            {
+              "term": "HDD",
+              "meaning": "A hard disk drive used for long-term data storage."
+            },
+            {
+              "term": "SSD",
+              "meaning": "A solid-state drive that stores data using flash memory."
+            }
+          ],
+          "example": "When a student edits a document, the computer uses RAM while the document is open and saves the document on an SSD or HDD.",
+          "activity": "Create a comparison table showing three differences between RAM and storage.",
+          "questions": [
+            {
+              "question": "What is RAM?",
+              "answer": "RAM is temporary memory used to hold data and instructions currently in use."
+            },
+            {
+              "question": "What is the difference between HDD and SSD?",
+              "answer": "An HDD stores information on magnetic disks, while an SSD uses flash memory."
+            }
+          ]
+        },
+        {
+          "title": "Peripherals and Maintenance",
+          "explanation": "Peripherals are external or additional devices such as keyboards, printers, webcams and external drives. Correct drivers allow the operating system to communicate with hardware. Safe maintenance includes shutting down before internal work, keeping vents clear, protecting equipment from liquids and static electricity, and using approved power protection. Troubleshooting should begin with symptoms and simple checks. Hardware should be handled carefully to prevent damage.",
+          "keyTerms": [
+            {
+              "term": "Peripheral",
+              "meaning": "An additional device connected to a computer."
+            },
+            {
+              "term": "Driver",
+              "meaning": "Software that allows an operating system to communicate with hardware."
+            },
+            {
+              "term": "Troubleshooting",
+              "meaning": "The process of identifying and resolving a technical problem."
+            }
+          ],
+          "example": "A printer is a peripheral. Its driver helps the computer send printing instructions to it.",
+          "activity": "List five computer peripherals and explain the function of each.",
+          "questions": [
+            {
+              "question": "What is a peripheral?",
+              "answer": "A peripheral is an additional device connected to a computer."
+            },
+            {
+              "question": "Why are drivers important?",
+              "answer": "Drivers allow the operating system to communicate with hardware devices."
+            }
+          ]
+        }
+      ],
+      "finalAssessment": [
+        {
+          "question": "Explain the function of a motherboard.",
+          "answer": "The motherboard connects the CPU, memory, storage and other computer components."
+        },
+        {
+          "question": "Differentiate between RAM and storage.",
+          "answer": "RAM temporarily holds information currently in use, while storage keeps information for long-term use."
+        },
+        {
+          "question": "What is troubleshooting?",
+          "answer": "Troubleshooting is the process of identifying and resolving technical problems."
+        }
+      ],
+      "summary": "This course explains computer hardware, including the motherboard, CPU, RAM, storage devices and peripherals. Students also learn the importance of maintenance and basic troubleshooting."
+    },
