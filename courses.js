@@ -11007,3 +11007,338 @@ window.HG_COURSES = {
       ],
       "summary": "Business Economics explains how economic principles guide business decisions. It covers demand forecasting, production costs, revenue, profit, pricing strategies, productivity, investment and risk management. It teaches business owners how to use resources efficiently, understand customer behaviour, control expenses and evaluate opportunities. These skills are important for establishing, managing and growing sustainable businesses."
     },
+    {
+      "title": "Development Economics",
+      "description": "A comprehensive study of economic development, poverty, inequality, human capital, industrialisation, population growth, sustainable development and economic planning.",
+      "level": "Intermediate",
+      "duration": "4 Weeks",
+      "objectives": [
+        "Understand the meaning and importance of development economics.",
+        "Explain the difference between economic growth and development.",
+        "Understand poverty and income inequality.",
+        "Identify the major barriers to economic development.",
+        "Understand the importance of education and healthcare in development.",
+        "Explain industrialisation and agricultural development.",
+        "Understand population growth and its economic effects.",
+        "Explain sustainable development and the role of government in development planning."
+      ],
+      "lessons": [
+        {
+          "title": "Lesson 1: Meaning and Scope of Development Economics",
+          "explanation": "Development economics is a branch of economics that studies how countries improve their economic performance and the living conditions of their populations. It examines issues such as poverty, unemployment, income inequality, education, healthcare, infrastructure, industrialisation and access to economic opportunities. Development economics is especially concerned with understanding why some countries experience persistent economic challenges and what policies can support long-term improvement. It considers both economic indicators and social conditions. A country cannot be considered fully developed simply because its national income increases; improvements in health, education, security, employment and living standards are also important.",
+          "keyTerms": [
+            {
+              "term": "Development Economics",
+              "meaning": "The branch of economics that studies the economic and social transformation of countries."
+            },
+            {
+              "term": "Economic Development",
+              "meaning": "A broad improvement in people's living standards, opportunities and economic well-being."
+            },
+            {
+              "term": "Living Standard",
+              "meaning": "The level of material comfort and access to goods and services enjoyed by individuals or households."
+            },
+            {
+              "term": "Economic Transformation",
+              "meaning": "A process through which an economy changes its structure, productivity and economic activities."
+            },
+            {
+              "term": "Development Indicator",
+              "meaning": "A measurable factor used to assess progress in economic and social development."
+            }
+          ],
+          "example": "When a local government improves roads, schools, healthcare facilities, water supply and employment opportunities, it contributes to the economic and social development of its community.",
+          "activity": "Identify five indicators that can be used to assess the development of a local government area. Explain why each indicator matters.",
+          "questions": [
+            {
+              "question": "What is development economics?",
+              "answer": "It is the branch of economics that studies how countries improve economic performance and people's living conditions."
+            },
+            {
+              "question": "Mention four areas studied in development economics.",
+              "answer": "Poverty, education, healthcare and income inequality."
+            },
+            {
+              "question": "Why is economic development broader than economic growth?",
+              "answer": "Because development includes improvements in living standards, education, healthcare and opportunities, not just increased economic output."
+            }
+          ]
+        },
+        {
+          "title": "Lesson 2: Poverty, Income Inequality and Unemployment",
+          "explanation": "Poverty is a condition in which individuals or households lack sufficient resources to meet essential needs such as food, shelter, clothing, healthcare and education. Income inequality refers to the unequal distribution of income among individuals or groups in a society. Unemployment occurs when people who are available for work and actively seeking employment cannot find jobs. These challenges are connected and can affect economic development. Poverty may reduce access to education and healthcare, while unemployment can limit household income. High income inequality may also restrict access to economic opportunities. Governments and development organisations can address these challenges through education, job creation, social protection, infrastructure and policies that improve access to productive opportunities.",
+          "keyTerms": [
+            {
+              "term": "Poverty",
+              "meaning": "A condition in which people lack sufficient resources to meet essential needs."
+            },
+            {
+              "term": "Income Inequality",
+              "meaning": "The unequal distribution of income among individuals or groups."
+            },
+            {
+              "term": "Absolute Poverty",
+              "meaning": "A condition where people cannot meet a basic minimum standard of essential needs."
+            },
+            {
+              "term": "Relative Poverty",
+              "meaning": "A condition in which people's resources are significantly below the typical standard of living in their society."
+            },
+            {
+              "term": "Social Protection",
+              "meaning": "Policies and programmes designed to reduce economic hardship and protect vulnerable people."
+            },
+            {
+              "term": "Unemployment",
+              "meaning": "A situation where people who are available for work and actively seeking jobs cannot find employment."
+            }
+          ],
+          "example": "A community with limited employment opportunities may experience low household incomes. Improving vocational training and access to jobs can help reduce poverty and strengthen the local economy.",
+          "activity": "Identify three possible causes of poverty in a community and suggest practical development programmes that could address them.",
+          "questions": [
+            {
+              "question": "What is poverty?",
+              "answer": "Poverty is a condition where people lack sufficient resources to meet essential needs."
+            },
+            {
+              "question": "What is income inequality?",
+              "answer": "It is the unequal distribution of income among individuals or groups in a society."
+            },
+            {
+              "question": "Mention three ways to reduce poverty.",
+              "answer": "Improving education, creating employment opportunities and expanding access to essential services."
+            }
+          ]
+        },
+        {
+          "title": "Lesson 3: Human Capital Development",
+          "explanation": "Human capital refers to the knowledge, skills, abilities, experience and health that enable people to contribute productively to the economy. Investment in human capital is important because educated, skilled and healthy people can perform their work more effectively. Education improves literacy, technical knowledge and problem-solving abilities. Healthcare helps people maintain their physical and mental well-being, while vocational training prepares individuals for specific occupations. Governments, businesses and families all contribute to human capital development through education, training and healthcare investment. A strong human capital base can support innovation, productivity, entrepreneurship and long-term economic development.",
+          "keyTerms": [
+            {
+              "term": "Human Capital",
+              "meaning": "The knowledge, skills, abilities and health that contribute to people's productivity."
+            },
+            {
+              "term": "Vocational Training",
+              "meaning": "Practical training that prepares people for specific occupations or technical work."
+            },
+            {
+              "term": "Literacy",
+              "meaning": "The ability to read and write with understanding."
+            },
+            {
+              "term": "Skill Development",
+              "meaning": "The process of improving practical and professional abilities."
+            },
+            {
+              "term": "Productivity",
+              "meaning": "The amount of output produced relative to the resources used."
+            }
+          ],
+          "example": "A young person who receives training in computer programming, business management or electrical installation gains skills that may improve employment and entrepreneurship opportunities.",
+          "activity": "Identify five skills that can improve employment opportunities in your community. Explain how educational institutions can help people develop those skills.",
+          "questions": [
+            {
+              "question": "What is human capital?",
+              "answer": "Human capital refers to people's knowledge, skills, abilities, experience and health."
+            },
+            {
+              "question": "Why is education important to economic development?",
+              "answer": "Education develops knowledge, skills and problem-solving abilities that can improve productivity and opportunities."
+            },
+            {
+              "question": "What is vocational training?",
+              "answer": "It is practical training that prepares people for specific occupations or technical work."
+            }
+          ]
+        },
+        {
+          "title": "Lesson 4: Agriculture, Industrialisation and Infrastructure",
+          "explanation": "Agriculture, industrialisation and infrastructure are important contributors to economic development. Agriculture provides food, raw materials, employment and income for many households. Industrialisation involves expanding and improving manufacturing and other industrial activities. It can create employment, increase production, encourage technological development and add value to raw materials. Infrastructure includes roads, electricity, water supply, telecommunications, transport systems and other essential facilities. Reliable infrastructure helps businesses operate efficiently and connects producers to markets. Development is stronger when agriculture, manufacturing, services and infrastructure support one another. For example, agricultural products can supply raw materials to food-processing industries, while roads and electricity support transportation and production.",
+          "keyTerms": [
+            {
+              "term": "Agricultural Development",
+              "meaning": "Improvement in agricultural productivity, technology, production systems and market access."
+            },
+            {
+              "term": "Industrialisation",
+              "meaning": "The development and expansion of manufacturing and industrial activities."
+            },
+            {
+              "term": "Infrastructure",
+              "meaning": "Essential physical and organisational facilities such as roads, electricity and water systems."
+            },
+            {
+              "term": "Manufacturing",
+              "meaning": "The process of transforming raw materials into finished or semi-finished products."
+            },
+            {
+              "term": "Value Addition",
+              "meaning": "Increasing the value of a product through processing, improvement, packaging or other activities."
+            }
+          ],
+          "example": "Farmers produce tomatoes, food-processing companies turn them into packaged products, and transport businesses distribute those products to markets. This creates economic connections between agriculture, industry and services.",
+          "activity": "Choose one agricultural product in your area and explain how it can be processed into other products. Identify the infrastructure required to support the process.",
+          "questions": [
+            {
+              "question": "What is industrialisation?",
+              "answer": "Industrialisation is the development and expansion of manufacturing and industrial activities."
+            },
+            {
+              "question": "Mention three benefits of agricultural development.",
+              "answer": "It improves food production, creates employment and provides raw materials for industries."
+            },
+            {
+              "question": "What is value addition?",
+              "answer": "Value addition is the process of increasing a product's value through processing, packaging or improvement."
+            },
+            {
+              "question": "Give four examples of infrastructure.",
+              "answer": "Roads, electricity, water supply systems and telecommunications networks."
+            }
+          ]
+        },
+        {
+          "title": "Lesson 5: Population Growth and Economic Development",
+          "explanation": "Population growth refers to an increase in the number of people living in a particular area over time. Population changes are influenced by births, deaths and migration. Population growth can create opportunities by increasing the available workforce, expanding markets and encouraging demand for goods and services. However, when population growth occurs faster than the expansion of employment, education, housing, healthcare and infrastructure, it can place pressure on public services and resources. The economic effects of population growth depend on factors such as productivity, skills, age structure, employment opportunities and government planning. A well-educated and productive population can contribute positively to economic development.",
+          "keyTerms": [
+            {
+              "term": "Population Growth",
+              "meaning": "An increase in the number of people living in a particular area over time."
+            },
+            {
+              "term": "Birth Rate",
+              "meaning": "The number of live births per 1,000 people in a population during a year."
+            },
+            {
+              "term": "Death Rate",
+              "meaning": "The number of deaths per 1,000 people in a population during a year."
+            },
+            {
+              "term": "Migration",
+              "meaning": "The movement of people from one place to another to live temporarily or permanently."
+            },
+            {
+              "term": "Dependency Ratio",
+              "meaning": "A measure comparing the dependent population with the working-age population."
+            },
+            {
+              "term": "Demographic Structure",
+              "meaning": "The composition of a population according to characteristics such as age and sex."
+            }
+          ],
+          "example": "A growing town may attract new businesses because more people need food, housing, transport and other services. However, the town also needs sufficient schools, hospitals, roads and employment opportunities.",
+          "activity": "Explain three opportunities and three challenges that population growth may create for a developing community.",
+          "questions": [
+            {
+              "question": "What is population growth?",
+              "answer": "It is an increase in the number of people living in a particular area over time."
+            },
+            {
+              "question": "Mention three factors that influence population change.",
+              "answer": "Births, deaths and migration."
+            },
+            {
+              "question": "How can population growth support business development?",
+              "answer": "It can expand the customer base, increase demand and provide a larger workforce."
+            }
+          ]
+        },
+        {
+          "title": "Lesson 6: Sustainable Development and Development Planning",
+          "explanation": "Sustainable development means meeting the needs of the present without compromising the ability of future generations to meet their own needs. It recognises that economic progress, social well-being and environmental protection are connected. Development planning involves identifying community needs, setting priorities, allocating resources and monitoring programmes designed to improve living conditions. Governments can support sustainable development by investing in education, healthcare, clean energy, infrastructure, responsible agriculture and environmental protection. Businesses can contribute through responsible production, fair employment practices and efficient resource use. Citizens also play a role by protecting public facilities, participating in community activities and supporting responsible use of natural resources.",
+          "keyTerms": [
+            {
+              "term": "Sustainable Development",
+              "meaning": "Development that meets present needs without reducing the ability of future generations to meet their own needs."
+            },
+            {
+              "term": "Development Planning",
+              "meaning": "The process of identifying development needs, setting priorities and organising resources to achieve development goals."
+            },
+            {
+              "term": "Environmental Protection",
+              "meaning": "Actions taken to conserve natural resources and reduce environmental damage."
+            },
+            {
+              "term": "Renewable Energy",
+              "meaning": "Energy obtained from sources that are naturally replenished, such as sunlight and wind."
+            },
+            {
+              "term": "Sustainable Agriculture",
+              "meaning": "Agricultural practices that support long-term food production while protecting natural resources."
+            },
+            {
+              "term": "Monitoring and Evaluation",
+              "meaning": "The process of tracking development activities and assessing whether they achieve their intended results."
+            }
+          ],
+          "example": "A community that invests in solar electricity, clean water, education and responsible farming supports development while protecting resources for future generations.",
+          "activity": "Prepare a simple development plan for your community. Identify three important projects, their expected benefits and how their progress could be monitored.",
+          "questions": [
+            {
+              "question": "What is sustainable development?",
+              "answer": "It is development that meets present needs without compromising the ability of future generations to meet their own needs."
+            },
+            {
+              "question": "What is development planning?",
+              "answer": "It is the process of identifying needs, setting priorities and organising resources to achieve development goals."
+            },
+            {
+              "question": "Mention three areas that support sustainable development.",
+              "answer": "Economic progress, social well-being and environmental protection."
+            },
+            {
+              "question": "Why is monitoring and evaluation important?",
+              "answer": "It helps determine whether development programmes are progressing and achieving their intended results."
+            }
+          ]
+        }
+      ],
+      "finalAssessment": [
+        {
+          "question": "Define development economics.",
+          "answer": "Development economics studies how countries improve their economies and the living conditions of their populations."
+        },
+        {
+          "question": "Differentiate between economic growth and economic development.",
+          "answer": "Economic growth refers to an increase in real economic output, while economic development includes broader improvements in living standards and social well-being."
+        },
+        {
+          "question": "What is poverty?",
+          "answer": "Poverty is a condition in which people lack sufficient resources to meet essential needs."
+        },
+        {
+          "question": "Explain income inequality.",
+          "answer": "Income inequality refers to the unequal distribution of income among individuals or groups."
+        },
+        {
+          "question": "What is human capital?",
+          "answer": "Human capital consists of people's knowledge, skills, abilities, experience and health."
+        },
+        {
+          "question": "Mention four benefits of industrialisation.",
+          "answer": "It can create employment, increase production, encourage technological development and add value to raw materials."
+        },
+        {
+          "question": "Explain how infrastructure supports economic development.",
+          "answer": "Infrastructure improves transportation, communication, electricity, water supply and the ability of businesses to operate efficiently."
+        },
+        {
+          "question": "Mention three factors that influence population change.",
+          "answer": "Births, deaths and migration."
+        },
+        {
+          "question": "Define sustainable development.",
+          "answer": "Sustainable development meets present needs without compromising the ability of future generations to meet their own needs."
+        },
+        {
+          "question": "Mention three responsibilities of government in economic development.",
+          "answer": "Government can provide infrastructure, support education and healthcare, and create policies that encourage productive economic activities."
+        }
+      ],
+      "summary": "Development Economics examines how countries improve economic performance and people's quality of life. It covers poverty, income inequality, unemployment, human capital, agriculture, industrialisation, infrastructure and population growth. It also explains sustainable development and development planning. The subject teaches that successful development requires investment in people, productive industries, essential services and responsible management of natural resources."
+    }
+  ]
+};
