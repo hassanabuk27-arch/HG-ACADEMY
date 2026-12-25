@@ -962,7 +962,43 @@ function showPage(id) {
 }
 
 /* COURSE MATERIALS */
+/* FACULTY DISPLAY */
+function renderFacultyLists() {
+  const faculties = Array.isArray(window.HG_ACADEMY_STRUCTURE)
+    ? window.HG_ACADEMY_STRUCTURE
+    : [];
 
+  const makeCard = (faculty) => {
+    const departments = Array.isArray(faculty.departments)
+      ? faculty.departments : [];
+
+    const courses = Array.isArray(faculty.courses)
+      ? faculty.courses : [];
+
+    return '<article class="faculty-card">' +
+      '<h3>' + safe(faculty.name || "Faculty") + '</h3>' +
+      '<p>' + safe(faculty.description || "") + '</p>' +
+      (faculty.notice
+        ? '<p class="small">' + safe(faculty.notice) + '</p>' : '') +
+      (departments.length
+        ? '<p><strong>Departments:</strong> ' +
+          departments.map(safe).join(", ") + '</p>' : '') +
+      (courses.length
+        ? '<p><strong>Courses:</strong> ' +
+          courses.map(safe).join(", ") + '</p>' : '') +
+      '</article>';
+  };
+
+  const html = faculties.length
+    ? faculties.map(makeCard).join("")
+    : '<div class="empty">Faculty information is temporarily unavailable.</div>';
+
+  ["homeFacultyGrid", "allFacultyList", "studentFacultyList"]
+    .forEach(id => {
+      const target = $(id);
+      if (target) target.innerHTML = html;
+    });
+}
 function getCourseData() {
   return window.HG_COURSES || window.courses || {};
 }
@@ -1334,22 +1370,8 @@ function getCourseData() {
 
 }
 
-function courseEntries() {
-
-
-  return [];
 
 }
-
-
-    
-  
-
-  
-
-
-
-  
 
 /* FIREBASE */
 
