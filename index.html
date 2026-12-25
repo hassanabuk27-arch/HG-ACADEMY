@@ -961,7 +961,6 @@ function showPage(id) {
   if(id==="admin"&&isAdmin)loadAdminPayments();
 }
 
-/* COURSE MATERIALS */
 /* FACULTY DISPLAY */
 function renderFacultyLists() {
   const faculties = Array.isArray(window.HG_ACADEMY_STRUCTURE)
@@ -1361,17 +1360,6 @@ function openIndividualCourse(index) {
   viewer.scrollIntoView({ behavior: "smooth" });
 }
 
-
-/* COURSE MATERIALS */
-
-function getCourseData() {
-
-  return window.HG_COURSES || window.courses || {};
-
-}
-
-
-}
 
 /* FIREBASE */
 
