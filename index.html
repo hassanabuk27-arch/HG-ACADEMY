@@ -961,197 +961,370 @@ function showPage(id) {
   if(id==="admin"&&isAdmin)loadAdminPayments();
 }
 
-/* FACULTIES */
+/* COURSE MATERIALS */
 
-const FACULTIES = [
-
-{
-name:"Faculty of Technology",
-icon:"💻",
-description:"Digital technology, computing and innovation.",
-departments:[
-"Computer Science",
-"Software Development",
-"Web Development",
-"Artificial Intelligence",
-"Data Analytics",
-"Cybersecurity Awareness",
-"Information Technology"
-]
-},
-
-{
-name:"Faculty of Business & Entrepreneurship",
-icon:"💼",
-description:"Business creation, development and innovation.",
-departments:[
-"Entrepreneurship",
-"Business Development",
-"Marketing",
-"International Business",
-"Small Business Management",
-"Business Innovation"
-]
-},
-
-{
-name:"Faculty of Management",
-icon:"📊",
-description:"Leadership, administration and organisational management.",
-departments:[
-"Business Administration",
-"Human Resource Management",
-"Public Administration",
-"Project Management",
-"Organisational Leadership",
-"Operations Management"
-]
-},
-
-{
-name:"Faculty of Financial Studies",
-icon:"📈",
-description:"Accounting, finance and financial education.",
-departments:[
-"Accounting Fundamentals",
-"Financial Management",
-"Banking Studies",
-"Investment Education",
-"Financial Planning",
-"Risk Management"
-]
-},
-
-{
-name:"Faculty of Personal & Professional Development",
-icon:"🎯",
-description:"Personal growth, communication and career development.",
-departments:[
-"Personal Development",
-"Professional Communication",
-"Career Development",
-"Leadership Development",
-"Emotional Intelligence",
-"Workplace Skills"
-]
-},
-
-{
-name:"Faculty of Medicine",
-icon:"🩺",
-description:"Educational study of health sciences and public health.",
-departments:[
-"Medical Sciences",
-"Anatomy",
-"Physiology",
-"Public Health Education",
-"Medical Laboratory Education",
-"Health Education"
-]
-},
-
-{
-name:"Faculty of Law",
-icon:"⚖️",
-description:"Legal education, justice and legal systems.",
-departments:[
-"Common Law",
-"Islamic Law",
-"International Law",
-"Human Rights",
-"Criminal Justice Studies",
-"Legal Research"
-]
-},
-
-{
-name:"Faculty of Agriculture",
-icon:"🌱",
-description:"Agricultural science, food systems and agribusiness.",
-departments:[
-"Crop Science",
-"Animal Science",
-"Agricultural Economics",
-"Soil Science",
-"Agricultural Extension",
-"Agribusiness Management"
-]
-},
-
-{
-name:"Faculty of Pharmacy",
-icon:"💊",
-description:"Educational study of pharmaceutical sciences.",
-departments:[
-"Pharmaceutical Sciences",
-"Pharmacology",
-"Pharmaceutics",
-"Pharmaceutical Chemistry",
-"Drug Safety Education",
-"Clinical Pharmacy Studies"
-]
+function getCourseData() {
+  return window.HG_COURSES || window.courses || {};
 }
 
-];
+function courseEntries() {
+  const data = getCourseData();
 
-function renderFacultyCards(targetId,compact=false) {
-
-  const target=$(targetId);
-
-  if(!target)return;
-
-  target.innerHTML=FACULTIES.map(f=>`
-
-  <article class="${compact?"card":"faculty-card"}">
-
-    <div class="faculty-icon">${f.icon}</div>
-
-    <h3>${safe(f.name)}</h3>
-
-    <p>${safe(f.description)}</p>
-
-    ${
-      compact
-      ? `<span class="pill">${f.departments.length} learning areas</span>`
-      : `<strong>Departments / Areas</strong>
-         <p>${f.departments.map(safe).join(" • ")}</p>`
-    }
-
-  </article>
-
-  `).join("");
-
-}
-
-function renderFacultyLists() {
-
-  renderFacultyCards("homeFacultyGrid",true);
-
-  renderFacultyCards("allFacultyList",false);
-
-  const list=$("studentFacultyList");
-
-  if(list) {
-
-    list.innerHTML=FACULTIES.map(f=>`
-
-    <div class="faculty-card">
-
-      <h3>${f.icon} ${safe(f.name)}</h3>
-
-      <p>${safe(f.description)}</p>
-
-      <span class="small">
-      ${f.departments.length} departments / areas
-      </span>
-
-    </div>
-
-    `).join("");
-
+  if (Array.isArray(data)) {
+    return data.map((c, i) => ({
+      key: c.key || c.title || ("Course " + (i + 1)),
+      value: c
+    }));
   }
 
+  if (data && typeof data === "object") {
+    return Object.entries(data).filter(([, v]) =>
+      Array.isArray(v) ||
+      Array.isArray(v?.courses) ||
+      Array.isArray(v?.modules) ||
+      Array.isArray(v?.lessons)
+    );
+  }
+
+  return [];
 }
+
+function courseArray(value) {
+  if (Array.isArray(value)) return value;
+  if (Array.isArray(value?.courses)) return value.courses;
+  if (Array.isArray(value?.modules)) return value.modules;
+  if (Array.isArray(value?.lessons)) return [value];
+  return [];
+}
+
+function getActualCourses() {
+  return courseEntries()
+    .map(([key, value]) => ({
+      key,
+      items: courseArray(value)
+    }))
+    .filter(x => x.items.length);
+}
+
+/* FACULTY AND DEPARTMENT IDENTIFICATION */
+
+function courseFacultyInfo(groupKey) {
+  const key = String(groupKey || "").toLowerCase();
+
+  if (key.includes("computer") || key.includes("technology"))
+    return {
+      faculty: "Faculty of Technology",
+      facultyCode: "FOT",
+      prefix: "HGT"
+    };
+
+  if (key.includes("agriculture"))
+    return {
+      faculty: "Faculty of Agriculture",
+      facultyCode: "FAG",
+      prefix: "HGA"
+    };
+
+  if (key.includes("nursing") || key.includes("medicine"))
+    return {
+      faculty: "Faculty of Medicine",
+      facultyCode: "FMD",
+      prefix: "HGMED"
+    };
+
+  if (key.includes("pharmacy"))
+    return {
+      faculty: "Faculty of Pharmacy",
+      facultyCode: "FPH",
+      prefix: "HGPHA"
+    };
+
+  if (key.includes("economic") || key.includes("finance"))
+    return {
+      faculty: "Faculty of Financial Studies",
+      facultyCode: "FFS",
+      prefix: "HGF"
+    };
+
+  if (key.includes("management"))
+    return {
+      faculty: "Faculty of Management",
+      facultyCode: "FOM",
+      prefix: "HGM"
+    };
+
+  if (key.includes("personal") || key.includes("career"))
+    return {
+      faculty: "Faculty of Personal & Professional Development",
+      facultyCode: "FPP",
+      prefix: "HGP"
+    };
+
+  return {
+    faculty: "Faculty of Business & Entrepreneurship",
+    facultyCode: "FBE",
+    prefix: "HGB"
+  };
+}
+
+function departmentCodeFor(groupKey, title) {
+  const info = courseFacultyInfo(groupKey);
+  const t = String(title || "").toLowerCase();
+
+  let number = 1;
+
+  if (info.facultyCode === "FOT") {
+    if (/html|css|web|javascript/.test(t)) number = 3;
+    else if (/python|software|programming/.test(t)) number = 2;
+    else if (/artificial intelligence/.test(t)) number = 4;
+    else if (/data|analytics/.test(t)) number = 5;
+    else if (/cyber|security/.test(t)) number = 6;
+    else if (/network/.test(t)) number = 7;
+  }
+
+  if (info.facultyCode === "FAG") {
+    if (/animal|poultry|fish|fisheries|aquaculture/.test(t)) number = 2;
+    else if (/soil|irrigation/.test(t)) number = 4;
+    else if (/business|agribusiness/.test(t)) number = 6;
+  }
+
+  if (info.facultyCode === "FMD") {
+    if (/anatomy/.test(t)) number = 2;
+    else if (/physiology/.test(t)) number = 3;
+    else if (/public health|community health/.test(t)) number = 4;
+    else if (/laboratory|research/.test(t)) number = 5;
+    else if (/nursing|patient care/.test(t)) number = 6;
+  }
+
+  if (info.facultyCode === "FPH") {
+    if (/pharmacology/.test(t)) number = 2;
+    else if (/pharmaceutics/.test(t)) number = 3;
+    else if (/chemistry/.test(t)) number = 4;
+    else if (/safety|drug/.test(t)) number = 5;
+  }
+
+  if (info.facultyCode === "FFS") {
+    if (/account/.test(t)) number = 1;
+    else if (/bank/.test(t)) number = 3;
+    else if (/investment/.test(t)) number = 4;
+    else if (/risk/.test(t)) number = 6;
+    else number = 2;
+  }
+
+  return info.facultyCode + "-" +
+    String(number).padStart(2, "0");
+}
+
+/* STUDENT COURSE LIST */
+
+window._hgCourseGroups = [];
+window._hgCourseList = [];
+
+function renderPublishedCourses() {
+  const target = $("studentCourseList");
+  if (!target) return;
+
+  const groups = getActualCourses();
+
+  if (!groups.length) {
+    target.innerHTML =
+      '<div class="empty">No course materials published yet.</div>';
+    return;
+  }
+
+  window._hgCourseGroups = groups;
+  window._hgCourseList = [];
+
+  const counters = {};
+  const cards = [];
+
+  groups.forEach((group, groupIndex) => {
+    const info = courseFacultyInfo(group.key);
+
+    group.items.forEach((course, courseIndex) => {
+      const title = course.title ||
+        course.name ||
+        ("Course " + (courseIndex + 1));
+
+      counters[info.prefix] =
+        (counters[info.prefix] || 100) + 1;
+
+      const code = course.courseCode ||
+        info.prefix + counters[info.prefix];
+
+      const department = course.departmentCode ||
+        departmentCodeFor(group.key, title);
+
+      const lessons = Array.isArray(course.lessons)
+        ? course.lessons.length
+        : 0;
+
+      const id = window._hgCourseList.length;
+
+      window._hgCourseList.push({
+        groupIndex,
+        courseIndex,
+        title,
+        code,
+        department,
+        faculty: info.faculty,
+        facultyCode: info.facultyCode
+      });
+
+      cards.push(
+        '<article class="course-item">' +
+        '<span class="pill approved">' + safe(code) + '</span>' +
+        '<h4>' + safe(title) + '</h4>' +
+        '<p><strong>Faculty:</strong> ' +
+        safe(info.faculty) + ' (' + safe(info.facultyCode) + ')</p>' +
+        '<p><strong>Department Code:</strong> ' +
+        safe(department) + '</p>' +
+        '<p>' + lessons + ' lesson(s) available.</p>' +
+        '<button class="btn btn-dark" onclick="openIndividualCourse(' +
+        id + ')">Open Course</button>' +
+        '</article>'
+      );
+    });
+  });
+
+  target.innerHTML = cards.join("");
+}
+
+/* LESSON DISPLAY */
+
+function renderLesson(item, index) {
+  if (typeof item === "string") {
+    return '<article class="lesson"><h4>Lesson ' +
+      (index + 1) + '</h4><p>' + safe(item) +
+      '</p></article>';
+  }
+
+  if (!item || typeof item !== "object") return "";
+
+  const title = item.title ||
+    item.name ||
+    item.topic ||
+    ("Lesson " + (index + 1));
+
+  let body = "";
+
+  ["explanation", "description", "content", "notes", "summary"]
+    .forEach(field => {
+      if (item[field]) {
+        body += '<section class="lesson-section"><h5>' +
+          safe(field) + '</h5><p>' +
+          safe(item[field]) + '</p></section>';
+      }
+    });
+
+  if (Array.isArray(item.objectives)) {
+    body += '<h5>Learning Objectives</h5><ul>' +
+      item.objectives.map(x => '<li>' + safe(x) + '</li>').join("") +
+      '</ul>';
+  }
+
+  if (Array.isArray(item.keyTerms)) {
+    body += '<h5>Key Terms</h5>' +
+      item.keyTerms.map(x =>
+        '<p><strong>' + safe(x.term) + ':</strong> ' +
+        safe(x.meaning) + '</p>'
+      ).join("");
+  }
+
+  if (item.example) {
+    body += '<section class="lesson-section"><h5>Practical Example</h5><p>' +
+      safe(item.example) + '</p></section>';
+  }
+
+  if (item.activity || item.practical) {
+    body += '<section class="lesson-section"><h5>Practical Activity</h5><p>' +
+      safe(item.activity || item.practical) + '</p></section>';
+  }
+
+  if (Array.isArray(item.questions)) {
+    body += '<h5>Knowledge Check</h5>' +
+      item.questions.map((q, i) =>
+        '<article class="lesson"><p><strong>Question ' +
+        (i + 1) + ':</strong> ' + safe(q.question || q) +
+        '</p><details><summary>Reveal Answer</summary><p>' +
+        safe(q.answer || q.explanation || "Discuss with your instructor.") +
+        '</p></details></article>'
+      ).join("");
+  }
+
+  return '<article class="lesson"><h4>' +
+    safe(title) + '</h4>' + body + '</article>';
+}
+
+/* OPEN INDIVIDUAL COURSE */
+
+function openIndividualCourse(index) {
+  const meta = window._hgCourseList[index];
+  if (!meta) return;
+
+  const group = window._hgCourseGroups[meta.groupIndex];
+  const course = group && group.items[meta.courseIndex];
+
+  if (!course) return;
+
+  const viewer = $("courseViewer");
+  const content = $("courseContent");
+
+  viewer.classList.remove("hidden");
+
+  let html =
+    '<div class="notice">' +
+    '<strong>Course Code:</strong> ' + safe(meta.code) +
+    '<br><strong>Department Code:</strong> ' + safe(meta.department) +
+    '<br><strong>Faculty Code:</strong> ' + safe(meta.facultyCode) +
+    '</div>';
+
+  html += '<h2>' + safe(course.title || meta.title) + '</h2>';
+  html += '<p>' + safe(course.description || "") + '</p>';
+
+  html += '<p><strong>Level:</strong> ' +
+    safe(course.level || "Foundation") +
+    ' | <strong>Duration:</strong> ' +
+    safe(course.duration || "To be announced") + '</p>';
+
+  if (Array.isArray(course.objectives)) {
+    html += '<h3>Learning Objectives</h3><ul>' +
+      course.objectives.map(x => '<li>' + safe(x) + '</li>').join("") +
+      '</ul>';
+  }
+
+  html += '<h3>Course Lessons</h3>';
+
+  const lessons = Array.isArray(course.lessons)
+    ? course.lessons
+    : [];
+
+  html += lessons.length
+    ? lessons.map((lesson, i) => renderLesson(lesson, i)).join("")
+    : '<p class="empty">Detailed lessons are being prepared.</p>';
+
+  if (Array.isArray(course.finalAssessment)) {
+    html += '<h3>Final Assessment</h3>';
+
+    course.finalAssessment.forEach((q, i) => {
+      html += '<article class="lesson"><h4>Question ' +
+        (i + 1) + '</h4><p>' +
+        safe(q.question || q) +
+        '</p><details><summary>Show Answer</summary><p>' +
+        safe(q.answer || q.explanation || "Instructor assessment.") +
+        '</p></details></article>';
+    });
+  }
+
+  if (course.summary) {
+    html += '<h3>Course Summary</h3><p>' +
+      safe(course.summary) + '</p>';
+  }
+
+  content.innerHTML = html;
+  viewer.scrollIntoView({ behavior: "smooth" });
+}
+
 
 /* COURSE MATERIALS */
 
@@ -1163,177 +1336,20 @@ function getCourseData() {
 
 function courseEntries() {
 
-  const data=getCourseData();
-
-  if(Array.isArray(data)) {
-
-    return data.map((c,i)=>({
-      key:c.key||c.title||("Course "+(i+1)),
-      value:c
-    }));
-
-  }
-
-  if(data && typeof data==="object") {
-
-    return Object.entries(data).filter(([,v])=>
-      Array.isArray(v) ||
-      Array.isArray(v?.courses) ||
-      Array.isArray(v?.modules) ||
-      Array.isArray(v?.lessons)
-    );
-
-  }
 
   return [];
 
 }
 
-function courseArray(value) {
 
-  if(Array.isArray(value))return value;
+    
+  
 
-  if(Array.isArray(value?.courses))return value.courses;
+  
 
-  if(Array.isArray(value?.modules))return value.modules;
 
-  if(Array.isArray(value?.lessons))return [value];
 
-  return [];
-
-}
-
-function getActualCourses() {
-
-  return courseEntries()
-    .map(([key,value])=>({
-      key,
-      items:courseArray(value)
-    }))
-    .filter(x=>x.items.length);
-
-}
-
-function renderPublishedCourses() {
-
-  const target=$("studentCourseList");
-
-  if(!target)return;
-
-  const available=getActualCourses();
-
-  if(!available.length) {
-
-    target.innerHTML=`
-    <div class="empty">
-    No detailed course materials have been published yet.
-    Please check again later.
-    </div>`;
-
-    return;
-
-  }
-
-  window._hgCourseGroups=available;
-
-  target.innerHTML=available.map((group,index)=>`
-
-    <div class="course-item">
-
-      <span class="pill approved">Materials available</span>
-
-      <h4>${safe(group.key)}</h4>
-
-      <p>${group.items.length} learning unit(s) available.</p>
-
-      <button class="btn btn-dark"
-      onclick="openCourseGroup(${index})">
-      Open Course
-      </button>
-
-    </div>
-
-  `).join("");
-
-}
-
-function renderLesson(item,index) {
-
-  if(typeof item==="string") {
-
-    return `
-    <article class="lesson">
-    <h4>Lesson ${index+1}</h4>
-    <p>${safe(item)}</p>
-    </article>`;
-
-  }
-
-  if(!item||typeof item!=="object")return "";
-
-  const title=item.title||item.name||item.topic||`Lesson ${index+1}`;
-
-  let body="";
-
-  [
-    "description",
-    "content",
-    "notes",
-    "objectives",
-    "summary",
-    "example",
-    "activity",
-    "keyTerms",
-    "questions",
-    "finalAssessment"
-  ].forEach(k=>{
-
-    const val=item[k];
-
-    if(val==null)return;
-
-    body+=`
-    <p>
-    <strong>${safe(k.replace(/([A-Z])/g," $1"))}:</strong>
-    ${safe(Array.isArray(val)?val.join(" • "):
-    (typeof val==="object"?JSON.stringify(val):val))}
-    </p>`;
-
-  });
-
-  const nested=Array.isArray(item.lessons)
-    ?item.lessons.map((v,i)=>renderLesson(v,i)).join("")
-    :"";
-
-  return `
-  <article class="lesson">
-  <h4>${safe(title)}</h4>
-  ${body}
-  ${nested}
-  </article>`;
-
-}
-
-function openCourseGroup(index) {
-
-  const group=(window._hgCourseGroups||[])[index];
-
-  if(!group)return;
-
-  const viewer=$("courseViewer");
-
-  const content=$("courseContent");
-
-  viewer.classList.remove("hidden");
-
-  content.innerHTML=`
-  <h2>${safe(group.key)}</h2>
-  <p class="small">Published learning materials</p>
-  `+group.items.map((lesson,i)=>renderLesson(lesson,i)).join("");
-
-  viewer.scrollIntoView({behavior:"smooth"});
-
-}
+  
 
 /* FIREBASE */
 
