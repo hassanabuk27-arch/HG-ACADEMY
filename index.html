@@ -2006,12 +2006,15 @@ function friendlyError(error) {
 
 /* START APPLICATION */
 
-$("year").textContent=new Date().getFullYear();
+$("year").textContent = new Date().getFullYear();
 
-renderFacultyLists();
+try {
+  renderFacultyLists();
+} catch (error) {
+  console.error("Faculty display error:", error);
+}
 
 initFirebase();
-
 </script>
 
 </body>
